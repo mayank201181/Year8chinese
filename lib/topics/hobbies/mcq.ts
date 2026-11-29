@@ -551,8 +551,8 @@ export const mcqPapers: Paper[] = [
         question: "Fill in the three blanks in order using **会**, **能**, and **可以**:\n**小丽很 ___ 唱歌，一分钟 ___ 唱完这首快歌。老师，晚会的时候她 ___ 唱这首歌吗？**",
         options: [
           "可以 / 会 / 能",
-          "能 / 可以 / 会",
-          "会 / 可以 / 能",
+          "可以 / 能 / 会",
+          "能 / 会 / 可以",
           "会 / 能 / 可以",
         ],
         answerIndex: 3,
@@ -1750,7 +1750,7 @@ export const mcqPapers: Paper[] = [
         question: "Which sentence accurately says **'I have been learning tennis for four years (and I am still learning it now)'**?",
         options: [
           "我以前学了四年网球。",
-          "我学网球四年了。",
+          "我学了网球四年了。",
           "我四年学了网球了。",
           "我已经学了四年网球了。",
         ],
@@ -1760,7 +1760,7 @@ export const mcqPapers: Paper[] = [
           "To guarantee the speaker STILL plays today, look for DOUBLE 了 (学了…了)!",
         ],
         explanation:
-          "**我已经学了四年网球了。** nails both rules: duration **四年** sits between **学了** and **网球**, and **double 了** confirms the action continues into the present! Single **了** with **以前** implies a finished past period, while *学网球四年了* and *四年学了网球了* misplace the duration.",
+          "**我已经学了四年网球了。** nails both rules: duration **四年** sits between **学了** and **网球**, and **double 了** confirms the action continues into the present! Single **了** with **以前** implies a finished past period, while *学了网球四年了* and *四年学了网球了* misplace the duration.",
       },
       {
         id: "hobbies-m5-q18",

@@ -306,7 +306,7 @@ export const morePapers: Paper[] = [
         guideRef: "restaurant-review",
         marks: 5,
         question:
-          "**IGCSE 0547 Extended Comparison Essay — 80–130 Characters (5 marks)**\nYour Mandarin class is debating **《在家吃饭好，还是出去吃饭好？》** (*Is it better to eat at home or eat out?*). Write a balanced piece in Mandarin covering:\n- Why you sometimes enjoy **出去吃饭** at a **餐厅** or **小贩中心** (variety, lively atmosphere **热闹**, delicious **特色菜**);\n- Two drawbacks of eating out too often (e.g. queueing **排队**, **贵**, or food being too **油腻 / 太咸**);\n- Your overall opinion and how often your family eats out.",
+          "**IGCSE 0547 Extended Comparison Essay — 80–140 Characters (5 marks)**\nYour Mandarin class is debating **《在家吃饭好，还是出去吃饭好？》** (*Is it better to eat at home or eat out?*). Write a balanced piece in Mandarin covering:\n- Why you sometimes enjoy **出去吃饭** at a **餐厅** or **小贩中心** (variety, lively atmosphere **热闹**, delicious **特色菜**);\n- Two drawbacks of eating out too often (e.g. queueing **排队**, **贵**, or food being too **油腻 / 太咸**);\n- Your overall opinion and how often your family eats out.",
         modelAnswer:
           "我觉得在家吃饭和出去吃饭各有好处。周末我喜欢跟家人一起出去吃饭，因为餐厅和小贩中心很热闹，还可以吃到北京烤鸭、小笼包等各种美味的特色菜。虽然出去吃饭很方便，但是有时候人太多要排队，而且有些饭馆的菜太油腻、太咸，价格也比较贵。妈妈在家做的饭更清淡、更有营养。所以我们平时在家吃晚饭，每个星期六才出去吃一次！",
         markScheme: [
@@ -535,16 +535,16 @@ export const morePapers: Paper[] = [
         guideRef: "paying-the-bill",
         marks: 4,
         question:
-          "**Settling the Bill, Checking Change & Packing Leftovers (4 marks)**\nAt a Beijing restaurant, your dishes cost **74元** and drinks cost **14元** (**88元** in total), and your family cannot finish the roast duck. Write a **4-line Mandarin dialogue** covering:\n1. You calling the waiter to pay the bill and asking how much it is altogether;\n2. You asking whether you can pay by **card OR mobile payment** (use **还是**);\n3. The waiter replying politely that they **only accept cash**, stating the total (**88元**), and giving the exact change (**找您…**) after you pay with **100元**;\n4. You explaining you cannot finish and asking the waiter to **pack up the roast duck** (**打包**).",
+          "**Settling the Bill, Checking Change & Packing Leftovers (4 marks)**\nAt a Beijing restaurant, your dishes cost **74元** and drinks cost **14元** (**88元** in total), and your family cannot finish the roast duck. Write a **4-line Mandarin dialogue** covering:\n1. You calling the waiter to pay the bill and asking how much it is altogether;\n2. You asking whether you should pay by **card OR mobile payment** (use **还是**);\n3. The waiter replying politely that they **only accept cash**, stating the total (**88元**), and giving the exact change (**找您…**) after you pay with **100元**;\n4. You explaining you cannot finish and asking the waiter to **pack up the roast duck** (**打包**).",
         modelAnswer:
-          "客人：服务员，买单！请问一共多少钱？\n客人：请问这里可以刷卡还是用手机支付？\n服务员：不好意思，我们只收现金。一共八十八块，您给我一百块，找您十二块。\n客人：谢谢！烤鸭我们吃不完，请帮我们把剩下的烤鸭打包。",
+          "客人：服务员，买单！请问一共多少钱？\n客人：请问我们刷卡还是用手机支付？\n服务员：不好意思，我们只收现金。一共八十八块，您给我一百块，找您十二块。\n客人：谢谢！烤鸭我们吃不完，请帮我们把剩下的烤鸭打包。",
         markScheme: [
           {
             point: "Calls to settle the bill (服务员，买单 / 结账) and asks the total (请问一共多少钱).",
             keywords: ["买单", "结账", "一共多少钱", "mǎidān", "jiézhàng", "yīgòng"],
           },
           {
-            point: "Uses 还是 accurately to ask about card vs mobile payment (可以刷卡还是用手机支付).",
+            point: "Uses 还是 accurately to ask about card vs mobile payment (刷卡还是用手机支付).",
             keywords: ["刷卡", "还是", "手机支付", "扫码", "shuākǎ", "háishi", "shǒujī"],
           },
           {
@@ -571,7 +571,7 @@ export const morePapers: Paper[] = [
         guideRef: "paying-the-bill",
         marks: 4,
         question:
-          "**Rainy-Day Delivery Message to a Penpal — 60–90 Characters (4 marks)**\nIt is pouring with rain (**下大雨**) on Friday evening, so instead of walking to the **小贩中心** to **打包**, your family orders **外卖** on a phone app. Write a Mandarin message to your penpal in Beijing including:\n1. Why you chose to **点外卖** at home tonight instead of going out;\n2. Two dishes and two drinks your family ordered, using exact classifiers;\n3. How much the order cost altogether (**一共…**) and how your parent paid (**手机支付 / 扫码 / 刷卡**);\n4. One advantage AND one disadvantage of ordering **外卖** using **虽然…但是…**.",
+          "**Rainy-Day Delivery Message to a Penpal — 90–120 Characters (4 marks)**\nIt is pouring with rain (**下大雨**) on Friday evening, so instead of walking to the **小贩中心** to **打包**, your family orders **外卖** on a phone app. Write a Mandarin message to your penpal in Beijing including:\n1. Why you chose to **点外卖** at home tonight instead of going out;\n2. Two dishes and two drinks your family ordered, using exact classifiers;\n3. How much the order cost altogether (**一共…**) and how your parent paid (**手机支付 / 扫码 / 刷卡**);\n4. One advantage AND one disadvantage of ordering **外卖** using **虽然…但是…**.",
         modelAnswer:
           "今天星期五晚上外面下大雨，所以我们不想去小贩中心排队打包，就在家点外卖了！我们点了两份海南鸡饭、一盘炒青菜和两杯冰柠檬茶，一共花了二十四新币，爸爸用手机支付付了钱。虽然点外卖非常方便，不用出门排队，但是要付配送费，而且菜送到家的时候没有在餐厅吃那么新鲜热乎。",
         markScheme: [
@@ -607,7 +607,7 @@ export const morePapers: Paper[] = [
         guideRef: "restaurant-review",
         marks: 5,
         question:
-          "**IGCSE 0547 Constructive 1-Star Restaurant Review — 80–120 Characters (5 marks)**\nNot every restaurant visit is five stars! Write a polite, realistic Mandarin review describing a **disappointing meal** at a newly opened restaurant last weekend. Include:\n- **When**, **where**, and **with whom** you went (accurate STPV order + **一家**);\n- How long you had to **queue** (splitting separable **排队**!) and one criticism of the **环境** (e.g. dirty or noisy);\n- Two dishes/soups you ordered and **two negative taste criticisms** (e.g. **太咸 / 太油腻 / 太辣 / 不新鲜** — remember **不好喝** for soup!);\n- One comment on the **service** (**服务**) or **price** (**贵**);\n- A balanced closing verdict using **虽然…但是…** and **对…不满意**, saying whether you will return.",
+          "**IGCSE 0547 Constructive 1-Star Restaurant Review — 120–160 Characters (5 marks)**\nNot every restaurant visit is five stars! Write a polite, realistic Mandarin review describing a **disappointing meal** at a newly opened restaurant last weekend. Include:\n- **When**, **where**, and **with whom** you went (accurate STPV order + **一家**);\n- How long you had to **queue** (splitting separable **排队**!) and one criticism of the **环境** (e.g. dirty or noisy);\n- Two dishes/soups you ordered and **two negative taste criticisms** (e.g. **太咸 / 太油腻 / 太辣 / 不新鲜** — remember **不好喝** for soup!);\n- One comment on the **service** (**服务**) or **price** (**贵**);\n- A balanced closing verdict using **虽然…但是…** and **对…不满意**, saying whether you will return.",
         modelAnswer:
           "上个星期六晚上，我跟家人一起去商场新开的一家饭馆吃晚饭。我们在门口排了四十分钟的队才有座位，而且里面的环境又吵又不够干净。我们点了一盘炒虾和一碗酸辣汤，可是炒虾太油腻，酸辣汤也太咸了，一点儿也不好喝！另外，服务员上菜非常慢，这顿饭却花了一百多新币，实在太贵了。虽然餐厅的位置很方便，但是我对这里的菜和服务都很不满意，下次不会再去了。",
         markScheme: [
@@ -647,7 +647,7 @@ export const morePapers: Paper[] = [
         guideRef: "restaurant-review",
         marks: 5,
         question:
-          "**IGCSE 0547 Guided Recommendation — Comparing Two Venues (90–130 Characters, 5 marks)**\nYour exchange student friend from Beijing asks whether to have dinner tonight at an **Orchard Road food court (食阁)** or a **seafood restaurant at East Coast Park (东海岸公园海鲜餐厅)**. Write a Mandarin reply comparing BOTH places:\n1. Introduce both options clearly using **乌节路的食阁** and **东海岸公园的一家海鲜餐厅**;\n2. Praise the **食阁** using **又…又…** (e.g. **又便宜又好吃**) and name one dish + drink with accurate **好吃 / 好喝**;\n3. Praise the **海鲜餐厅** using **不但…而且…** with **TWO DIFFERENT SUBJECTS** (remember where **不但** must stand!);\n4. Compare the two venues' prices or atmospheres using **比** (WITHOUT using **很** before the adjective!);\n5. Give a clear final recommendation (**我向你推荐…**) and explain why your friend will be **满意**.",
+          "**IGCSE 0547 Guided Recommendation — Comparing Two Venues (130–180 Characters, 5 marks)**\nYour exchange student friend from Beijing asks whether to have dinner tonight at an **Orchard Road food court (食阁)** or a **seafood restaurant at East Coast Park (东海岸公园海鲜餐厅)**. Write a Mandarin reply comparing BOTH places:\n1. Introduce both options clearly using **乌节路的食阁** and **东海岸公园的一家海鲜餐厅**;\n2. Praise the **食阁** using **又…又…** (e.g. **又便宜又好吃**) and name one dish + drink with accurate **好吃 / 好喝**;\n3. Praise the **海鲜餐厅** using **不但…而且…** with **TWO DIFFERENT SUBJECTS** (remember where **不但** must stand!);\n4. Compare the two venues' prices or atmospheres using **比** (WITHOUT using **很** before the adjective!);\n5. Give a clear final recommendation (**我向你推荐…**) and explain why your friend will be **满意**.",
         modelAnswer:
           "如果你想在新加坡吃晚饭，乌节路的食阁和东海岸公园的一家海鲜餐厅都很不错！乌节路的食阁非常热闹，那里的海南鸡饭又便宜又好吃，冰甘蔗汁也很好喝。东海岸公园的海鲜餐厅更适合慢慢聊天：不但那里的清蒸鱼和炒虾非常新鲜、清淡，而且服务员也非常热情，环境又大又干净！虽然海鲜餐厅比食阁贵得多，但是因为你第一次来新加坡看海，我向你推荐去东海岸公园的海鲜餐厅，你一定会对这顿晚饭非常满意！",
         markScheme: [

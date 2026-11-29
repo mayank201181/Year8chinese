@@ -884,7 +884,7 @@ export const practice: TopicPractice = {
           guideRef: "sick-leave-note",
           marks: 5,
           question:
-            "**IGCSE 0547 Extended Diary Entry — The Day I Fell Ill (生病日记 · 100–130 characters):**\nWrite a diary entry in Mandarin about a day you fell ill in Singapore. Include:\n- Why you fell ill (e.g. tropical rain or freezing mall air-conditioning);\n- Your symptoms;\n- Going to the clinic (**诊所**) with a family member and what the doctor did;\n- How you feel now after taking medicine and resting;\n- What healthy habit you plan to keep in future.",
+            "**IGCSE 0547 Extended Diary Entry — The Day I Fell Ill (生病日记 · 100–140 characters):**\nWrite a diary entry in Mandarin about a day you fell ill in Singapore. Include:\n- Why you fell ill (e.g. tropical rain or freezing mall air-conditioning);\n- Your symptoms;\n- Going to the clinic (**诊所**) with a family member and what the doctor did;\n- How you feel now after taking medicine and resting;\n- What healthy habit you plan to keep in future.",
           hints: [
             "Sequence your story clearly with 昨天… → 今天早上… → 吃了药以后，现在… → 以后我要…",
             "Show off STPV word order, 因为…所以…, and 好多了!",

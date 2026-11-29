@@ -1165,7 +1165,7 @@ export const mcqPapers: Paper[] = [
           "Words like 身体 (shēntǐ), 喉咙 (hóulóng), and 牙齿 (yáchǐ) keep full tones on their second syllable!",
         ],
         explanation:
-          "**头发** (*tóufa*), **耳朵** (*ěrduo*), **鼻子** (*bízi*), and **肚子** (*dùzi*) all end in an unstressed neutral tone. A common trap is assuming *every* two-character body noun ends in a neutral tone, whereas **身体** (*shēntǐ*), **喉咙** (*hóulóng*), and **手臂** (*shǒubì*) retain full tones.",
+          "**头发** (*tóufa*), **耳朵** (*ěrduo*), **鼻子** (*bízi*), and **肚子** (*dùzi*) all end in an unstressed neutral tone. A common trap is assuming *every* two-character body noun ends in a neutral tone, whereas **身体** (*shēntǐ*), **皮肤** (*pífū*), and **手臂** (*shǒubì*) retain full tones.",
       },
       {
         id: "illness-m4-q07",
@@ -2072,7 +2072,7 @@ export const mcqPapers: Paper[] = [
           "Does a tongue literally have a 'head'?",
         ],
         explanation:
-          "In **舌头** (*shétou*, tongue) — just like **木头** (wood) or **石头** (stone) — **头** functions as an unstressed noun suffix, so it drops to a neutral tone rather than keeping 2nd tone *tóu* ('head'). Assuming all 2nd-tone characters turn neutral after another 2nd tone is false (e.g. **喉咙** *hóulóng* keeps both 2nd tones!).",
+          "In **舌头** (*shétou*, tongue) — just like **木头** (wood) or **石头** (stone) — **头** functions as an unstressed noun suffix, so it drops to a neutral tone rather than keeping 2nd tone *tóu* ('head'). Assuming all 2nd-tone characters turn neutral after another 2nd tone is false (e.g. **头疼** *tóuténg* keeps both 2nd tones!).",
       },
       {
         id: "illness-m6-q16",

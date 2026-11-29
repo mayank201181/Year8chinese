@@ -441,6 +441,8 @@ export const practice: TopicPractice = {
               "今天比昨天凉快",
               "今天比昨天凉快得多",
               "今天比昨天更凉快",
+              "今天比昨天凉快一点儿",
+              "今天比昨天凉快一点",
               "Jīntiān bǐ zuótiān liángkuai",
             ],
             display: "今天比昨天凉快。",

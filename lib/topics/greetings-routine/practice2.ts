@@ -360,7 +360,7 @@ export const morePapers: Paper[] = [
         guideRef: "introducing-yourself",
         marks: 5,
         question:
-          "**IGCSE 0547 Speech Script (~90–120 Chinese characters) — Welcome Speech to Visiting Beijing Students:**\nA group of Year 8 students from Beijing is visiting your school in Singapore! Write a short welcome speech introducing yourself, your family, and a typical Singapore school day. Include:\n- A polite greeting to teachers and classmates (**老师们、同学们**), plus your name and age;\n- Your nationality and where your family lives in Singapore;\n- Your family members and pets;\n- Your school-day routine (when lessons start, when school finishes, and what you do after school);\n- A warm welcome to Singapore (**欢迎你们来新加坡！**).",
+          "**IGCSE 0547 Speech Script (~110–150 Chinese characters) — Welcome Speech to Visiting Beijing Students:**\nA group of Year 8 students from Beijing is visiting your school in Singapore! Write a short welcome speech introducing yourself, your family, and a typical Singapore school day. Include:\n- A polite greeting to teachers and classmates (**老师们、同学们**), plus your name and age;\n- Your nationality and where your family lives in Singapore;\n- Your family members and pets;\n- Your school-day routine (when lessons start, when school finishes, and what you do after school);\n- A warm welcome to Singapore (**欢迎你们来新加坡！**).",
         hints: [
           "Open with 老师们、同学们，大家好！ to sound like a genuine assembly speaker.",
           "Link clauses smoothly with 可是, 还, 先…然后…, and 放学以后.",
@@ -687,7 +687,7 @@ export const morePapers: Paper[] = [
         guideRef: "introducing-yourself",
         marks: 5,
         question:
-          "**IGCSE 0547 Penpal Profile Card (~90–110 Chinese characters, 5 marks):**\nYou are joining a Year 8 penpal exchange connecting students in Singapore with a partner school in Chengdu (**成都**). Write your self-introduction profile card covering **all five** bullets using natural connectors (**可是 / 还 / 先…然后… / …以后**):\n- A friendly greeting, your surname (**姓**), full name (**叫**), age, and Year 8;\n- Your nationality and where you live in Singapore;\n- Your family headcount (**口人**), family members (**、/和**), and pets (**养/只** or **没有**);\n- Both your morning and evening routine with at least **3 clock times** (including at least one **半** or **刻**);\n- A polite sign-off (**认识你们我很高兴**) plus a bounce-back question using **呢** (*ne*).",
+          "**IGCSE 0547 Penpal Profile Card (~110–140 Chinese characters, 5 marks):**\nYou are joining a Year 8 penpal exchange connecting students in Singapore with a partner school in Chengdu (**成都**). Write your self-introduction profile card covering **all five** bullets using natural connectors (**可是 / 还 / 先…然后… / …以后**):\n- A friendly greeting, your surname (**姓**), full name (**叫**), age, and Year 8;\n- Your nationality and where you live in Singapore;\n- Your family headcount (**口人**), family members (**、/和**), and pets (**养/只** or **没有**);\n- Both your morning and evening routine with at least **3 clock times** (including at least one **半** or **刻**);\n- A polite sign-off (**认识你们我很高兴**) plus a bounce-back question using **呢** (*ne*).",
         hints: [
           "Follow the 5-part blueprint: Greeting & Name → Profile → Family & Pets → STPV Routine → Sign-off + 你呢？",
           "Double-check your final draft against all 5 bullets and scan for zero-tolerance traps: no 是 before 岁/高兴, no *不有*, no 在 before times, and include 和我 in your family list!",

@@ -669,7 +669,7 @@ export const mcqPapers: Paper[] = [
           "Now add 20 minutes to 06:45!",
         ],
         explanation:
-          "**早上七点零五分 (07:05)** — **六点三刻** is 06:45 (three 15-minute quarters). Adding 20 minutes gives 07:05, which in Mandarin requires **零** (*líng*) before single-digit minutes: **七点零五分**.",
+          "**早上七点零五分 (07:05)** — **六点三刻** is 06:45 (three 15-minute quarters). Adding 20 minutes gives 07:05, which is commonly written with **零** (*líng*) before single-digit minutes: **七点零五分**.",
       },
       {
         id: "greetings-routine-m2-q14",
@@ -741,7 +741,7 @@ export const mcqPapers: Paper[] = [
           "Because clocks in ancient Beijing were shaped like miniature swords.",
           "Because 刻 splits one hour into ten equal slices of 6 minutes each.",
           "Because the knife radical warns you to subtract minutes using 差.",
-          "Because ancient water clocks carved 96 notches into a ruler, each notch marking 15 minutes.",
+          "Because water clocks marked time with notches carved (刻) on an indicator rod; after the Qing calendar reform a day had 96 刻, so each 刻 = 15 minutes.",
         ],
         answerIndex: 3,
         hints: [
@@ -749,7 +749,7 @@ export const mcqPapers: Paper[] = [
           "How many 15-minute quarters are in a 24-hour day (24 × 4)?",
         ],
         explanation:
-          "**Ancient water clocks carved 96 notches into a ruler, each notch marking 15 minutes** (24 hours × 4 quarters = 96 **刻**). The knife radical **刂** shows 'carving' a mark. A common mistake is thinking **刻** means 10 minutes or only pairs with **差**.",
+          "**Water clocks marked time with notches carved (刻) on an indicator rod; after the Qing calendar reform a day had 96 刻, so each 刻 = 15 minutes** (24 hours × 4 quarters = 96 **刻**). The knife radical **刂** shows 'carving' a mark. A common mistake is thinking **刻** means 10 minutes or only pairs with **差**.",
       },
       {
         id: "greetings-routine-m2-q18",
@@ -937,7 +937,7 @@ export const mcqPapers: Paper[] = [
           "Remember that 上课 is separable, allowing 中文 (Chinese) to sit neatly between 上 and 课!",
         ],
         explanation:
-          "**我们上午八点半上中文课。** correctly inserts **中文** inside separable **上课** after the big-to-small time **上午八点半**. ***七点早饭*** forgets the verb **吃**, and ***去回家*** wrongly adds **去** before **回家**.",
+          "**我们上午八点半上中文课。** correctly inserts **中文** inside separable **上课** after the big-to-small time **上午八点半**. ***七点早饭*** forgets the verb **吃**, ***在床睡觉*** needs the locative **上** (**在床上睡觉**), and ***去回家*** wrongly adds **去** before **回家**.",
       },
       {
         id: "greetings-routine-m3-q07",
@@ -1842,12 +1842,12 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "clock-times",
-        question: "A pupil wants to write **6:05 am** in Mandarin and writes ***早上六点五分***. What key character is missing for natural clock-time Mandarin?",
+        question: "A pupil wants to write **6:05 am** without the word 分 and writes ***早上六点五***. What is missing so it cannot be misread as 6:50?",
         options: [
           "The character 半 (bàn) right after 点.",
           "The preposition 在 (zài) right before 早上.",
           "The character 刻 (kè) instead of 分.",
-          "The zero placeholder 零 (líng) between 点 and 五分 → 早上六点零五分.",
+          "The zero placeholder 零 (líng) → 早上六点零五 (or 早上六点零五分 / 六点五分).",
         ],
         answerIndex: 3,
         hints: [
@@ -1855,7 +1855,7 @@ export const mcqPapers: Paper[] = [
           "Recall how Mandarin reads :05 in 六点___五分.",
         ],
         explanation:
-          "**The zero placeholder 零 (líng) is needed between 点 and 五分 → 早上六点零五分** (*zǎoshang liù diǎn líng wǔ fēn*). Dropping **零** for single-digit minutes (:01–:09) is a frequent slip, while adding **在** before time would introduce a grammar error.",
+          "Without **分**, single-digit minutes need **零** (**六点零五**); **六点五** sounds like 6:50. With **分**, both **六点五分** and **六点零五分** are correct. Adding **在** before time would introduce a grammar error.",
       },
       {
         id: "greetings-routine-m5-q12",
@@ -1955,7 +1955,7 @@ export const mcqPapers: Paper[] = [
           "Check what stands right after 在 in each sentence: is it a PLACE or a CLOCK TIME?",
         ],
         explanation:
-          "**我妹妹每天在晚上九点睡觉。** is the broken sentence because it places **在** directly before a time phrase (**晚上九点**). **在** is valid before places like **在学校** (at school), but NEVER before clock times — the correct version is **我妹妹每天晚上九点睡觉。**",
+          "**我妹妹每天在晚上九点睡觉。** is the broken sentence because it places **在** directly before a time phrase (**晚上九点**). **在** is valid before places like **在学校** (at school), but in everyday routine sentences a clock time goes straight before the verb without **在** — the correct version is **我妹妹每天晚上九点睡觉。**",
       },
       {
         id: "greetings-routine-m5-q17",
@@ -2284,7 +2284,7 @@ export const mcqPapers: Paper[] = [
           "16:50 + 10 min = 17:00; add the remaining 5 minutes and remember 零 for :05!",
         ],
         explanation:
-          "**下午五点零五分 (17:05)** — 16:50 + 15 minutes crosses 17:00 to reach 17:05, which takes **零** before single-digit minutes (**五点零五分**). **下午差五分五点** is 16:55 (only +5 minutes), and **五点十五分** adds 25 minutes instead of 15.",
+          "**下午五点零五分 (17:05)** — 16:50 + 15 minutes crosses 17:00 to reach 17:05, which is usually written with **零** before single-digit minutes (**五点零五分**). **下午差五分五点** is 16:55 (only +5 minutes), and **五点十五分** adds 25 minutes instead of 15.",
       },
       {
         id: "greetings-routine-m6-q13",

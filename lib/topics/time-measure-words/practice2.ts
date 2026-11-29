@@ -323,7 +323,7 @@ export const morePapers: Paper[] = [
           "Put flight/train duration AFTER 坐飞机要… or 坐了….",
         ],
         modelAnswer:
-          "你好！去年十二月十号星期四，我和家人一起去北京旅行，我们在北京住了十天，十二月二十号星期天回新加坡。从新加坡坐飞机去北京要六个半小时。在北京，我买了两件毛衣、一条围巾、三本中文故事书和四张明信片。那两件毛衣非常暖和！明年八月你有空吗？我们一起去上海玩一个星期，怎么样？",
+          "你好！去年十二月十号星期三，我和家人一起去北京旅行，我们在北京住了十天，十二月二十号星期六回新加坡。从新加坡坐飞机去北京要六个半小时。在北京，我买了两件毛衣、一条围巾、三本中文故事书和四张明信片。那两件毛衣非常暖和！明年八月你有空吗？我们一起去上海玩一个星期，怎么样？",
         markScheme: [
           { point: "Gives departure/return dates and weekdays in Big → Small order.", keywords: ["月", "号", "日", "星期"] },
           { point: "States stay duration accurately (e.g. 十天 without 个, or 两个星期 with 个).", keywords: ["住", "天", "星期"] },

@@ -536,7 +536,7 @@ export const practice: TopicPractice = {
           guideRef: "together-invitations",
           marks: 5,
           question:
-            "**IGCSE 0547 Roleplay / Short Message Task (5 marks)**\nWrite a short message in Mandarin (40–60 characters) inviting your friend **大伟 (Dàwěi)** out this weekend. Include ALL five points:\n1. Ask if Dawei is free this Saturday afternoon (**有空**).\n2. Invite him to go watch a film together (**一起去看电影**).\n3. Use a polite tag question (**好吗** or **怎么样**).\n4. Suggest meeting at 2 p.m. at the MRT station entrance (**下午两点在地铁站门口见面**).\n5. Add what you plan to do after the film (e.g. eat ice cream or chat).",
+            "**IGCSE 0547 Roleplay / Short Message Task (5 marks)**\nWrite a short message in Mandarin (50–70 characters) inviting your friend **大伟 (Dàwěi)** out this weekend. Include ALL five points:\n1. Ask if Dawei is free this Saturday afternoon (**有空**).\n2. Invite him to go watch a film together (**一起去看电影**).\n3. Use a polite tag question (**好吗** or **怎么样**).\n4. Suggest meeting at 2 p.m. at the MRT station entrance (**下午两点在地铁站门口见面**).\n5. Add what you plan to do after the film (e.g. eat ice cream or chat).",
           modelAnswer:
             "大伟，你好！你这个星期六下午有空吗？我们一起去电影院看电影，怎么样？我们下午两点在地铁站门口见面吧！看完电影以后，我打算跟你一起去吃冰淇淋和聊天。",
           markScheme: [
@@ -712,7 +712,7 @@ export const practice: TopicPractice = {
           answer: {
             type: "text",
             accept: [
-              "我有时候看书有时候听音乐",
+              "我有时候看书有时候听音乐","我有时候看书，有时候听音乐","有时候我看书，有时候听音乐",
               "有时候我看书有时候我听音乐",
               "有时候我看书有时候听音乐",
               "Wǒ yǒushíhou kàn shū, yǒushíhou tīng yīnyuè",
@@ -921,7 +921,7 @@ export const practice: TopicPractice = {
           guideRef: "together-invitations",
           marks: 5,
           question:
-            "**IGCSE 0547 Polite Refusal & Counter-Invitation Task (5 marks)**\nYour friend **美美 (Měiměi)** texted inviting you to go window-shopping on Orchard Road this Saturday morning (**星期六上午**). Write a polite 45–65 character reply in Mandarin covering ALL five points:\n1. Apologise politely (**不好意思**).\n2. Explain why you are busy on Saturday morning (e.g. piano lesson / Chinese class / visiting grandparents).\n3. Say when you ARE free instead (e.g. Saturday afternoon or Sunday, using **有空**).\n4. Propose going together at that new time using **一起** and **怎么样** or **好吗**.\n5. Suggest a meeting place (**在…见面**).",
+            "**IGCSE 0547 Polite Refusal & Counter-Invitation Task (5 marks)**\nYour friend **美美 (Měiměi)** texted inviting you to go window-shopping on Orchard Road this Saturday morning (**星期六上午**). Write a polite 50–70 character reply in Mandarin covering ALL five points:\n1. Apologise politely (**不好意思**).\n2. Explain why you are busy on Saturday morning (e.g. piano lesson / Chinese class / visiting grandparents).\n3. Say when you ARE free instead (e.g. Saturday afternoon or Sunday, using **有空**).\n4. Propose going together at that new time using **一起** and **怎么样** or **好吗**.\n5. Suggest a meeting place (**在…见面**).",
           modelAnswer:
             "美美，真不好意思！这个星期六上午我有事，因为我要上钢琴课。星期天下午我有空，我们星期天下午一起去乌节路逛街，怎么样？我们两点在乌节路地铁站门口见面吧！",
           markScheme: [
@@ -960,9 +960,9 @@ export const practice: TopicPractice = {
           guideRef: "frequency-adverbs",
           marks: 5,
           question:
-            "**IGCSE 0547 Family Leisure Survey Paragraph (5 marks)**\nWrite an 80–110 character article in Mandarin comparing what different members of your family do in their free time (**空闲时间 / 周末**). Include:\n1. At least **three** different frequency adverbs from **总是, 常常/经常, 有时候, 很少, 从不**.\n2. One counted frequency expression using **次** (e.g. **一个星期两次**).\n3. At least three family members and distinct leisure activities.\n4. One activity the whole family plans (**打算 / 准备**) to do together (**一起**) next weekend (**下个周末**).\n5. Why you enjoy family weekends.",
+            "**IGCSE 0547 Family Leisure Survey Paragraph (5 marks)**\nWrite an 90–120 character article in Mandarin comparing what different members of your family do in their free time (**空闲时间 / 周末**). Include:\n1. At least **three** different frequency adverbs from **总是, 常常/经常, 有时候, 很少, 从不**.\n2. One counted frequency expression using **次** (e.g. **一个星期两次**).\n3. At least three family members and distinct leisure activities.\n4. One activity the whole family plans (**打算 / 准备**) to do together (**一起**) next weekend (**下个周末**).\n5. Why you enjoy family weekends.",
           modelAnswer:
-            "周末的时候，我们一家人有很多不同的活动。爸爸平时很忙，周末总是去公园跑步，一个星期跑三次。妈妈常常跟朋友去商场买东西，很少看电视。我有时候在家上网听音乐，有时候去图书馆看书，从不睡懒觉。下个周末我们一家人打算一起去东海岸公园野餐，我觉得周末跟家人在一起非常开心！",
+            "周末的时候，我们一家人有很多不同的活动。爸爸平时很忙，周末总是去公园跑步，一个星期跑两次。妈妈常常跟朋友去商场买东西，很少看电视。我有时候在家上网听音乐，有时候去图书馆看书，从不睡懒觉。下个周末我们一家人打算一起去东海岸公园野餐，我觉得周末跟家人在一起非常开心！",
           markScheme: [
             {
               point: "Uses at least three distinct frequency adverbs accurately before verbs.",

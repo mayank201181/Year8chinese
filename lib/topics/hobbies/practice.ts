@@ -113,7 +113,7 @@ export const practice: TopicPractice = {
       difficulty: "core",
       guideRef: "ability-hui-neng",
       question: "Choose the right modal verb: **我学了三年中文，所以我 ___ 说一点儿中文。**",
-      options: ["可以", "得", "别", "会"],
+      options: ["对", "得", "别", "会"],
       answerIndex: 3,
       hints: [
         "Speaking Mandarin is a skill acquired through learning (学了三年).",
@@ -487,13 +487,13 @@ export const practice: TopicPractice = {
           guideRef: "cca-hobby-profile",
           marks: 5,
           question:
-            "**IGCSE 0547 Short Essay — My School CCA Life in Singapore (我的课外活动 · 90–130 characters):**\nWrite an article for your school magazine introducing your CCAs (**课外活动**) at school in Singapore. You MUST include:\n- Which CCA(s) or club(s) you joined this year;\n- When, where, and with whom you practise each week;\n- How long you have been learning this sport or skill (**已经学了…年了**);\n- A memorable match or performance;\n- Why you think CCAs are valuable for students.",
+            "**IGCSE 0547 Short Essay — My School CCA Life in Singapore (我的课外活动 · 110–150 characters):**\nWrite an article for your school magazine introducing your CCAs (**课外活动**) at school in Singapore. You MUST include:\n- Which CCA(s) or club(s) you joined this year;\n- When, where, and with whom you practise each week;\n- How long you have been learning this sport or skill (**已经学了…年了**);\n- A memorable match or performance;\n- Why you think CCAs are valuable for students.",
           hints: [
             "Showcase STPV + 跟…一起 + duration (练习两个小时).",
             "End with 不但…而且… (e.g. 不但能锻炼身体，而且可以交很多新朋友)!",
           ],
           modelAnswer:
-            "在新加坡的学校，课外活动非常丰富。今年我参加了学校的羽毛球队和华乐团。每个星期二和星期四放学以后，我都跟队友一起在体育馆练习两个小时羽毛球。我从九岁开始学打羽毛球，到现在已经学了四年了，打得还不错！上个月我们参加了一场校际比赛，还赢了第二名。我觉得参加课外活动很有意义，不但能锻炼身体、放松心情，而且可以交很多志同道合的新朋友！",
+            "在新加坡的学校，课外活动非常丰富。今年我参加了学校的羽毛球队和华乐团。每个星期二和星期四放学以后，我都跟队友一起在体育馆练习两个小时羽毛球。我从九岁开始学打羽毛球，到现在已经学了四年了，打得还不错！上个月我们参加了一场校际比赛，还得了第二名。我觉得参加课外活动很有意义，不但能锻炼身体、放松心情，而且可以交很多志同道合的新朋友！",
           markScheme: [
             {
               point: "States which school CCA(s)/club(s) were joined using 参加 + 课外活动/队/团/俱乐部.",
@@ -766,7 +766,7 @@ export const practice: TopicPractice = {
             "Check your 得 sentence carefully: 爸爸做饭做得很好吃 or 哥哥篮球打得很好.",
           ],
           modelAnswer:
-            "我们一家人都有不同的爱好。爸爸最喜欢运动，他每个周末都去东海岸公园骑自行车，还会打网球。妈妈对拍照和做饭很感兴趣，她做的中国菜做得非常好吃！姐姐比较安静，喜欢在家弹钢琴和看书。我最喜欢跟同学一起在运动场踢足球，因为既好玩又能锻炼身体。",
+            "我们一家人都有不同的爱好。爸爸最喜欢运动，他每个周末都去东海岸公园骑自行车，还会打网球。妈妈对拍照和做饭很感兴趣，她做中国菜做得非常好吃！姐姐比较安静，喜欢在家弹钢琴和看书。我最喜欢跟同学一起在运动场踢足球，因为既好玩又能锻炼身体。",
           markScheme: [
             {
               point: "Uses at least two distinct, accurate sport collocations (打… / 踢足球 / 骑自行车 / 游泳 / 跑步).",
@@ -842,7 +842,7 @@ export const practice: TopicPractice = {
       difficulty: "challenge",
       guideRef: "creative-music-hobbies",
       question:
-        "**Polyphone Triple Puzzle (多音字):** Read this sentence aloud: **我最喜欢音乐课，因为拉二胡让我觉得很快乐！** What are the exact Pinyin readings of the two **乐** characters and **好** if we replace **最喜欢** with **爱好是**?",
+        "**Polyphone Triple Puzzle (多音字):** Read this sentence aloud: **我最喜欢音乐课，因为拉二胡让我觉得很快乐！** What are the exact Pinyin readings of the two **乐** characters and of **好** in **爱好** (as in 我的爱好是拉二胡)?",
       options: [
         "音乐 = yīnyuè, 快乐 = kuàilè, 爱好 = àihào",
         "音乐 = yīnlè, 快乐 = kuàiyuè, 爱好 = àihǎo",

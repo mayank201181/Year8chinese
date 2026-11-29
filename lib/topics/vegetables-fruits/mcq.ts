@@ -1334,7 +1334,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "fruits-vocab",
-        question: "Which single measure word accurately fills **BOTH** blanks in this sentence?\n**天热的时候，我喜欢吃一___冰西瓜，晚上妈妈还做了一___麻婆豆腐。**",
+        question: "Which single measure word accurately fills **BOTH** blanks in this sentence?\n**天热的时候，我喜欢吃一___冰西瓜，晚上妈妈还买了一___豆腐做麻婆豆腐。**",
         options: [
           "串 (chuàn)",
           "根 (gēn)",
@@ -1347,7 +1347,7 @@ export const mcqPapers: Paper[] = [
           "This versatile classifier also pulls double duty as spoken yuan/dollars.",
         ],
         explanation:
-          "**块** (*kuài*) fits both **一块冰西瓜** (a slice of chilled watermelon) and **一块麻婆豆腐 / 一块豆腐** (a block/piece of tofu). Choosing **根** (long thin sticks like bananas/cucumbers) or **颗** (tiny berries) mismatches the chunky shape.",
+          "**块** (*kuài*) fits both **一块冰西瓜** (a slice of chilled watermelon) and **一块豆腐** (a block of tofu). Choosing **根** (long thin sticks like bananas/cucumbers) or **颗** (tiny berries) mismatches the chunky shape.",
       },
       {
         id: "vegetables-fruits-m4-q13",

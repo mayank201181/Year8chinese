@@ -500,7 +500,7 @@ export const morePapers: Paper[] = [
         guideRef: "ongoing-zhengzai",
         marks: 3,
         question:
-          "Translate these **three** contrasting Mandarin sentences (in Simplified characters or toned Pinyin), showing accurate control of **正在…呢**, **着**, and **没在**:\n1. *'Older sister is putting on a red jacket right now.'* (active motion using **姐姐**, **正在…呢**, **穿**, **红衣服** or **红衬衫**)\n2. *'Older sister is wearing a red shirt today.'* (steady state using **姐姐**, **今天**, **穿着**, **一件红衬衫**)\n3. *'Older sister isn't watching TV in the living room right now.'* (negated ongoing using **姐姐**, **没在**, **客厅**, **看电视**)",
+          "Translate these **three** contrasting Mandarin sentences (in Simplified characters or toned Pinyin), showing accurate control of **正在…呢**, **着**, and **没在**:\n1. *'Older sister is putting on a red shirt right now.'* (active motion using **姐姐**, **正在…呢**, **穿**, **红衬衫**)\n2. *'Older sister is wearing a red shirt today.'* (steady state using **姐姐**, **今天**, **穿着**, **一件红衬衫**)\n3. *'Older sister isn't watching TV in the living room right now.'* (negated ongoing using **姐姐**, **没在**, **客厅**, **看电视**)",
         hints: [
           "Sentence 1 captures active physical motion (**正在穿…呢**, NO **是** and NO **了**!), whereas Sentence 2 captures a steady resulting state (**穿着一件红衬衫**).",
           "Sentence 3 negates an ongoing action with **没在 + Place + Verb** (**姐姐现在没在客厅看电视**) — drop **呢** and NEVER write *不正在*!",

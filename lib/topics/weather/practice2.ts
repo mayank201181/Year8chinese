@@ -452,21 +452,21 @@ export const morePapers: Paper[] = [
         guideRef: "temperature-degree",
         marks: 3,
         question:
-          "**Temperature Error Surgery (Spot & Fix Three Classic Traps):**\nEach sentence below contains **one** common Year 8 temperature mistake. Rewrite all three sentences accurately in Simplified Chinese and state the rule for each fix:\n1. *今天新加坡的气温很大，三十三度。*\n2. *今天二十四度，不太热了，很舒服。*\n3. *哈尔滨今天的气温在左右零下八度。*",
+          "**Temperature Error Surgery (Spot & Fix Three Classic Traps):**\nEach sentence below contains **one** common Year 8 temperature mistake. Rewrite all three sentences accurately in Simplified Chinese and state the rule for each fix:\n1. *今天新加坡的气温很大，三十三度。*\n2. *今天二十四度，没太热，很舒服。*\n3. *哈尔滨今天的气温在左右零下八度。*",
         hints: [
           "Check sentence 1: does Mandarin describe **气温** (air temperature) as *大 / 小* or **高 / 低**?",
           "Check sentence 2: what happens to **了** when **太 + Adjective** is negated as **不太…**? Check sentence 3: does **左右** sit BEFORE or AFTER **零下八度**?",
         ],
         modelAnswer:
-          "1. **今天新加坡的气温很高，三十三度。** — Temperatures (**气温 / 温度**) are described as **高** (high) or **低** (low), never *大 / 小*.\n2. **今天二十四度，不太热，很舒服。** — Negated **不太 + Adjective** ('not too…') drops **了** completely.\n3. **哈尔滨今天的气温在零下八度左右。** — **左右** ('around / approximately') always sits **after** the complete number + **度** phrase.",
+          "1. **今天新加坡的气温很高，三十三度。** — Temperatures (**气温 / 温度**) are described as **高** (high) or **低** (low), never *大 / 小*.\n2. **今天二十四度，不太热，很舒服。** — Adjectives (and 不太 + Adjective) are negated with **不**, never **没**.\n3. **哈尔滨今天的气温在零下八度左右。** — **左右** ('around / approximately') always sits **after** the complete number + **度** phrase.",
         markScheme: [
           {
             point: "Replaces 很大 with 很高 and notes that 气温 / 温度 takes 高 / 低 rather than 大 / 小.",
             keywords: ["很高", "高", "低", "气温", "hěn gāo", "qìwēn"],
           },
           {
-            point: "Drops 了 to write 不太热 and explains that negated 不太 + Adjective omits 了.",
-            keywords: ["不太热", "drop", "了", "bú tài rè", "negative"],
+            point: "Replaces 没太热 with 不太热 and explains that adjectives are negated with 不, never 没.",
+            keywords: ["不太热", "不", "没", "bú tài rè", "adjective"],
           },
           {
             point: "Moves 左右 directly after 零下八度 (零下八度左右) and explains 左右 follows number + 度.",

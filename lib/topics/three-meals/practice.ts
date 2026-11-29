@@ -516,7 +516,7 @@ export const practice: TopicPractice = {
           question:
             "**IGCSE 0547 Roleplay Preparation (5 marks)**\nYour Taiwanese pen-pal asks about your school-day meals in Singapore. Answer all five prompts in complete Mandarin sentences:\n1. What time you eat breakfast (**早饭**).\n2. Two things you eat or drink for breakfast.\n3. Where you eat lunch (**午饭**) on school days.\n4. Your favourite lunch dish (with an accurate measure word).\n5. Who cooks dinner (**晚饭**) in your family.",
           modelAnswer:
-            "我每天早上六点半吃早饭。我早饭吃烤面包和一个鸡蛋，还喝一杯牛奶。我星期一到星期五在学校食堂吃午饭。我最喜欢吃一盘海南鸡饭。每天晚上妈妈做晚饭。",
+            "我每天早上六点半吃早饭。我早饭吃烤面包和一个鸡蛋，还喝一杯牛奶。我星期一到星期五在学校食堂吃午饭。我最喜欢的午饭是一盘海南鸡饭。每天晚上妈妈做晚饭。",
           markScheme: [
             {
               point: "States breakfast time before 吃早饭 (e.g. 六点半吃早饭 / 七点吃早饭).",
@@ -1061,7 +1061,7 @@ export const practice: TopicPractice = {
       difficulty: "challenge",
       guideRef: "healthy-balanced-diet",
       question:
-        "**Proverb Completion**: Complete the famous 12-character Chinese healthy-eating saying:\n**早饭要吃好，午饭要吃饱，晚饭要吃 ____。**\nWrite the missing single character in Hanzi or toned Pinyin.",
+        "**Proverb Completion**: Complete the famous 15-character Chinese healthy-eating saying:\n**早饭要吃好，午饭要吃饱，晚饭要吃 ____。**\nWrite the missing single character in Hanzi or toned Pinyin.",
       answer: {
         type: "text",
         accept: ["少", "shǎo"],

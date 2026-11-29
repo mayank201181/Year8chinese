@@ -609,7 +609,7 @@ export const practice: TopicPractice = {
           guideRef: "introducing-yourself",
           marks: 5,
           question:
-            "**IGCSE 0547 Directed Writing (~80–100 Chinese characters):**\nWrite an email (**自我介绍**) to your new exchange buddy in Shanghai (**上海**). You MUST cover all five bullet points:\n- Your name, age, and nationality;\n- Where you live in Singapore and what school year you are in;\n- Your family members and any pets;\n- Your morning and afternoon school-day timetable (at least 3 clock times);\n- A friendly closing question for your buddy.",
+            "**IGCSE 0547 Directed Writing (~100–130 Chinese characters):**\nWrite an email (**自我介绍**) to your new exchange buddy in Shanghai (**上海**). You MUST cover all five bullet points:\n- Your name, age, and nationality;\n- Where you live in Singapore and what school year you are in;\n- Your family members and any pets;\n- Your morning and afternoon school-day timetable (at least 3 clock times);\n- A friendly closing question for your buddy.",
           hints: [
             "Open warmly with 你好！ and group related facts with commas instead of starting every sentence with 我.",
             "Include at least two connectors such as 可是, 还, 先…然后…, or 放学以后!",
@@ -975,7 +975,7 @@ export const practice: TopicPractice = {
           guideRef: "family-pets",
           marks: 5,
           question:
-            "**IGCSE 0547 Blog Post (~80–100 Chinese characters) — 我的一家人 (My Family):**\nWrite a short blog post introducing your family and your family's daily routine in Singapore. Cover:\n- How many people are in your family and who they are;\n- Your sibling's (or cousin's/parent's) age or nationality;\n- Whether your family keeps any pets;\n- What time your family eats breakfast or dinner together;\n- Why you like your family (**我爱我家 / 我们很高兴**).",
+            "**IGCSE 0547 Blog Post (~80–110 Chinese characters) — 我的一家人 (My Family):**\nWrite a short blog post introducing your family and your family's daily routine in Singapore. Cover:\n- How many people are in your family and who they are;\n- Your sibling's (or cousin's/parent's) age or nationality;\n- Whether your family keeps any pets;\n- What time your family eats breakfast or dinner together;\n- Why you like your family (**我爱我家 / 我们很高兴**).",
           hints: [
             "Use 口人 for family total, 个 for specific siblings, and 只 for pets.",
             "Include 跟家人一起 (together with my family) before 吃早饭 or 吃晚饭 for authentic Year 8 style!",
@@ -1099,7 +1099,7 @@ export const practice: TopicPractice = {
       difficulty: "challenge",
       guideRef: "daily-routine",
       question:
-        "**Separable Verb Cipher:**\nIn Mandarin, **上课** (*shàngkè*, attend class) splits open to form **上中文课** (*attend Chinese class*), and **睡觉** (*shuìjiào*, sleep) splits open to insert **午** (*wǔ*, noon) as **睡午觉** (*take an afternoon/midday nap*). Following the exact same separable verb-object rule on **吃早饭**, write the 4-character phrase meaning **'eat what meal?'** using **什么** (*shénme*) + **饭** (*fàn*):",
+        "**Separable Verb Cipher:**\nIn Mandarin, **上课** (*shàngkè*, attend class) splits open to form **上中文课** (*attend Chinese class*), and **睡觉** (*shuìjiào*, sleep) splits open to insert **午** (*wǔ*, noon) as **睡午觉** (*take an afternoon/midday nap*). Following the exact same separable verb-object rule on **吃饭**, write the 4-character phrase meaning **'eat what meal?'** using **什么** (*shénme*) + **饭** (*fàn*):",
       answer: {
         type: "text",
         accept: ["吃什么饭", "chī shénme fàn"],

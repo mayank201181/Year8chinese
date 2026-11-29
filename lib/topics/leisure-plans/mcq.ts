@@ -250,7 +250,7 @@ export const mcqPapers: Paper[] = [
         question: "Choose the ONLY sentence whose time marker, aspect particle, and negation all match without contradiction:",
         options: [
           "上个周末我打算去了电影院看电影。",
-          "这个周末我跟姐姐去了乌节路逛街。",
+          "下个周末我跟姐姐去了乌节路逛街。",
           "上个周末因为下大雨，所以我没去公园散步。",
           "上个周末我没有去了图书馆看书。",
         ],
@@ -260,7 +260,7 @@ export const mcqPapers: Paper[] = [
           "Remember two strict bans: future **打算** never pairs with completed **了**, and past negative **没/没有** NEVER co-occurs with **了**!",
         ],
         explanation:
-          "**上个周末因为下大雨，所以我没去公园散步。** is 100% grammatical: past **上个周末** is negated cleanly with **没去** (no **了**). Combining **打算** with **去了**, using **去了** for an upcoming **这个周末** plan, or writing *没有去了* are classic IGCSE aspect errors.",
+          "**上个周末因为下大雨，所以我没去公园散步。** is 100% grammatical: past **上个周末** is negated cleanly with **没去** (no **了**). Combining **打算** with **去了**, using **去了** with future **下个周末**, or writing *没有去了* are classic IGCSE aspect errors.",
       },
       {
         id: "leisure-plans-m1-q16",
@@ -1619,7 +1619,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "free-time-activities",
-        question: "In Mandarin, weekdays count **星期一** through **星期六**. Which pair gives the **TWO** standard valid words for **Sunday**?",
+        question: "In Mandarin, the days are numbered **星期一** (Monday) through **星期六** (Saturday). Which pair gives the **TWO** standard valid words for **Sunday**?",
         options: [
           "星期七 and 星期八",
           "星期六 and 星期七",

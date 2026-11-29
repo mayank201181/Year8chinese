@@ -548,7 +548,7 @@ export const practice: TopicPractice = {
           guideRef: "restaurant-review",
           marks: 5,
           question:
-            "**IGCSE 0547 Article / Review — 80–130 Characters (5 marks)**\nWrite a review for your school magazine about a recent meal out with your family at a **restaurant** or **Singapore hawker centre (小贩中心)**. Include:\n- **When**, **where**, and **with whom** you went (STPV order);\n- What the **ambience (环境)** and **service (服务)** were like;\n- What dishes/drinks you ordered and how they **tasted** (use at least **two flavour words**);\n- How much it cost / how you paid, and whether you **recommend (推荐)** it.",
+            "**IGCSE 0547 Article / Review — 80–140 Characters (5 marks)**\nWrite a review for your school magazine about a recent meal out with your family at a **restaurant** or **Singapore hawker centre (小贩中心)**. Include:\n- **When**, **where**, and **with whom** you went (STPV order);\n- What the **ambience (环境)** and **service (服务)** were like;\n- What dishes/drinks you ordered and how they **tasted** (use at least **two flavour words**);\n- How much it cost / how you paid, and whether you **recommend (推荐)** it.",
           modelAnswer:
             "上个星期六晚上，我跟爸爸妈妈一起去牛车水的小贩中心吃晚饭。虽然周末那里非常热闹，还要排队，但是环境很干净。我们点了两盘海南鸡饭、一条蒸鱼、一盘酸甜猪肉和三杯冰甘蔗汁。鸡饭真香，酸甜猪肉又酸又甜，果汁也很好喝！这顿饭一共只花了三十新币，爸爸扫码付了钱。小贩中心的美食不但便宜，而且美味，我非常推荐大家去！",
           markScheme: [
@@ -862,7 +862,7 @@ export const practice: TopicPractice = {
           question:
             "**IGCSE 0547 Short Note Task — Hosting Exchange Students (4 marks)**\nFour students from Britain are visiting Tanglin and you are booking lunch at a Chinese restaurant. Write a polite note in Mandarin to the restaurant manager explaining:\n1. What day and time you are coming, and how many people (**8 people**, polite);\n2. That one student is **vegetarian (吃素)** and another is **allergic to peanuts (花生)**;\n3. What flavours the guests like (e.g. **酸甜 / 清淡**) and that dishes should **not be too spicy**;\n4. Asking the manager to **recommend two signature dishes (特色菜)**.",
           modelAnswer:
-            "经理您好！这个星期六中午十二点半，我们一共有八位客人想来贵餐厅吃午饭。我们当中有两位英国同学：一位吃素，另一位对花生过敏。大家都喜欢吃酸甜或者清淡的菜，请不要做得太辣。请问您可以给我们推荐两道特色菜吗？谢谢！",
+            "经理您好！这个星期六中午十二点半，我们一共有八位客人想来贵餐厅吃午饭。我们当中有四位英国同学，其中一位吃素，另一位对花生过敏。大家都喜欢吃酸甜或者清淡的菜，请不要做得太辣。请问您可以给我们推荐两道特色菜吗？谢谢！",
           markScheme: [
             {
               point: "States day/time in big-to-small order and party size politely (八位 / 八个人).",
@@ -895,7 +895,7 @@ export const practice: TopicPractice = {
           guideRef: "paying-the-bill",
           marks: 5,
           question:
-            "**IGCSE 0547 Diary Entry — 80–130 Characters (5 marks)**\nWrite a Mandarin diary entry about celebrating a family member's birthday at a restaurant last weekend. Include:\n- Who the birthday was for and which restaurant you went to;\n- How you ordered (e.g. **菜单** or **扫码点菜**) and at least **three dishes/drinks** you shared;\n- What happened when **paying the bill (买单 / 结账)** and packing leftovers (**打包**);\n- How everyone felt at the end of the evening.",
+            "**IGCSE 0547 Diary Entry — 100–150 Characters (5 marks)**\nWrite a Mandarin diary entry about celebrating a family member's birthday at a restaurant last weekend. Include:\n- Who the birthday was for and which restaurant you went to;\n- How you ordered (e.g. **菜单** or **扫码点菜**) and at least **three dishes/drinks** you shared;\n- What happened when **paying the bill (买单 / 结账)** and packing leftovers (**打包**);\n- How everyone felt at the end of the evening.",
           modelAnswer:
             "十月十八日 星期日 晴\n今天是爷爷的生日，晚上我们全家人去一家有名的中餐馆吃晚饭。那家饭馆既干净又热闹，服务员很热情。爸爸用手机扫码点了五道菜：北京烤鸭、清蒸鱼、酸甜虾、炒青菜和一大碗鸡汤。蒸鱼很清淡、很新鲜，鸡汤也非常好喝！因为菜太多了，我们吃不完，就请服务员把剩下的烤鸭打包。最后妈妈去柜台刷卡结账，全家人对这顿生日晚餐都非常满意！",
           markScheme: [
@@ -938,7 +938,7 @@ export const practice: TopicPractice = {
       difficulty: "challenge",
       guideRef: "entering-seating",
       question:
-        "**Character Minimal-Pair Puzzle**: Which sentence uses EVERY homophone pair (**坐/座**, **买/菜**, **位/味**) with 100% accuracy?",
+        "**Character Minimal-Pair Puzzle**: Which sentence uses EVERY confusable pair (**坐/座**, **买单/菜单**, **位/味**) with 100% accuracy?",
       options: [
         "四位客人找到座位坐下，看了菜单点菜，觉得味道很好，最后去买单。",
         "四味客人找到坐位座下，看了买单点菜，觉得位道很好，最后去菜单。",

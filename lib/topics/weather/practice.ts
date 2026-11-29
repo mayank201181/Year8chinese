@@ -1046,7 +1046,7 @@ export const practice: TopicPractice = {
       difficulty: "challenge",
       guideRef: "weather-conditions",
       question:
-        "**Tone Sandhi Chain Puzzle:**\nIn **我有一把好雨伞** (*I have a good umbrella*), look at the five consecutive 3rd-tone characters in dictionary citation form: **我 (wǒ) 有 (yǒu) … 把 (bǎ) 好 (hǎo) 雨 (yǔ) 伞 (sǎn)**, broken by **一** in the middle! Focus just on **好雨伞** (*good umbrella*, grouped semantically as **好 + [雨伞]**). How are the tones of **好雨伞** spoken naturally?",
+        "**Tone Sandhi Chain Puzzle:**\nIn **我有一把好雨伞** (*I have a good umbrella*), look at the six 3rd-tone characters in dictionary citation form: **我 (wǒ) 有 (yǒu) … 把 (bǎ) 好 (hǎo) 雨 (yǔ) 伞 (sǎn)**, broken by **一** in the middle! Focus just on **好雨伞** (*good umbrella*, grouped semantically as **好 + [雨伞]**). How are the tones of **好雨伞** spoken naturally?",
       options: [
         "hǎo yúsǎn (3rd / half-3rd + 2nd + 3rd)",
         "háo yū sān (2nd + 1st + 1st)",

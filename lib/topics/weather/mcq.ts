@@ -451,7 +451,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "temperature-degree",
         question: "How do you say **'not too hot'** in Mandarin (for example, describing a pleasant 25°C day)?",
         options: [
-          "不太热了",
+          "太不热",
           "没太热了",
           "不是太热吗",
           "不太热",
@@ -462,7 +462,7 @@ export const mcqPapers: Paper[] = [
           "When **太 + Adjective** is negated as **不太…**, do you keep or drop **了**?",
         ],
         explanation:
-          "**不太热** (*bú tài rè*, not too hot) drops **了**! **太热了** uses **了** for an emphatic positive exclamation, whereas negated **不太 + Adjective** never takes **了**.",
+          "**不太热** (*bú tài rè*, not too hot) is the plain description. (**不太热了** would add a change of state, 'no longer so hot'.)",
       },
       {
         id: "weather-m2-q05",
@@ -1889,7 +1889,7 @@ export const mcqPapers: Paper[] = [
           "Check rule 2: **太** (*tài*) is a 4th-tone syllable — what tone does **不** shift to before a 4th tone?",
         ],
         explanation:
-          "**不太冷** (*bú tài lěng*) nails both rules at once: negating **太…了** drops **了** completely, and **不** shifts from 4th tone to **2nd tone** directly before 4th-tone **太** (*bú tài*). Keeping **了** (*不太冷了* ✗) or negating adjectives with **没** (*没太冷* ✗) are two top Year 8 traps.",
+          "**不太冷** (*bú tài lěng*) nails both rules at once: for a plain description, **不太冷** drops the **了** of **太…了** (adding **了** would mean 'no longer so cold'), and **不** shifts to 2nd tone before 4th-tone **太** (*bú tài*). Writing *bù tài* or negating adjectives with **没** (*没太冷* ✗) are two top Year 8 traps.",
       },
       {
         id: "weather-m5-q18",
@@ -1984,7 +1984,7 @@ export const mcqPapers: Paper[] = [
           "今天伦敦不有雾。",
           "今天伦敦没有雾。",
           "今天伦敦不是下雾。",
-          "今天伦敦没雾了。",
+          "今天伦敦雾没有。",
         ],
         answerIndex: 1,
         hints: ["The verb **有** (*yǒu*, to have) is ALWAYS negated with **没** (*méi*), NEVER **不** (*bù*)!"],

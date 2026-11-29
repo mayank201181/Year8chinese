@@ -1523,7 +1523,7 @@ export const mcqPapers: Paper[] = [
           "Which sentence uses **或者** (*huòzhě*, or) **correctly**?",
         options: [
           "你午饭想吃鸡饭或者炒面？",
-          "你明天去游泳或者去打篮球吗？",
+          "你明天想去游泳或者去打篮球？",
           "小明或者小红都是八年级学生。",
           "明天下午我们可以去图书馆看书或者去公园散步。",
         ],

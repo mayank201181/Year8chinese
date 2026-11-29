@@ -1453,20 +1453,20 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "er-vs-liang",
-        question: "In Singapore, you wait for **Bus No. 22**. According to the guide's rule for bus, phone, and room numbers, how is **Bus 22** read aloud?",
+        question: "In Singapore, you wait for **Bus No. 22**. How is **Bus 22** normally read aloud?",
         options: [
           "两两路 (liǎng liǎng lù)",
           "二十两路 (èrshíliǎng lù)",
           "两十二路 (liǎngshí'èr lù)",
-          "二二路 (èr èr lù)",
+          "二十二路 (èrshí'èr lù)",
         ],
         answerIndex: 3,
         hints: [
-          "Bus routes, phone numbers, and room numbers are read digit by digit!",
-          "Digits in codes ALWAYS use 二 (èr), never 两!",
+          "A two-digit bus route is usually read as an ordinary number.",
+          "Inside the number 22, both digits use 二 (èr), never 两!",
         ],
         explanation:
-          "**二二路 (èr èr lù)** reads bus route `2-2` digit by digit using **二** (never **两**). All three distractors illegally sneak **两** into a route number or multi-digit numeral.",
+          "**二十二路 (èrshí'èr lù)** reads a two-digit bus route as an ordinary number, keeping **二** in every slot of 22 (never **两**). All three distractors illegally sneak **两** into a route number or multi-digit numeral.",
       },
       {
         id: "time-measure-words-m4-q13",
@@ -1934,7 +1934,7 @@ export const mcqPapers: Paper[] = [
           "Remember: 两个小时, 两个月, and 两个星期 all KEEP 个!",
         ],
         explanation:
-          "**年 · 天 · 分钟** (*years, days, minutes*) are self-measuring and NEVER take **个** (**三年, 五天, 二十分钟**). By contrast, **小时** (**两个小时**), **月** (**两个月**), and **星期** (**两个星期**) require **个** when counting durations!",
+          "**年 · 天 · 分钟** (*years, days, minutes*) are self-measuring and NEVER take **个** (**三年, 五天, 二十分钟**). By contrast, **月** requires **个** for durations (**两个月**), and **小时 / 星期** normally take **个** (**两个小时, 两个星期**; 两小时 is also acceptable).",
       },
       {
         id: "time-measure-words-m5-q16",

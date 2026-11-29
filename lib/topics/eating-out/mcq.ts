@@ -736,7 +736,7 @@ export const mcqPapers: Paper[] = [
           "Compare the correct change (**33元**) with what the cashier handed back (**23元**).",
         ],
         explanation:
-          "100 − 67 = **33元** (**三十三块**), so handing back 23元 is **10元 short**! Students frequently fall for the quick mental-math trap of subtracting 6 from 9 instead of borrowing properly (getting 23 instead of 33).",
+          "100 − 67 = **33元** (**三十三块**), so handing back 23元 is **10元 short**! Students who mis-borrow when subtracting 67 from 100 often get 23 instead of the correct 33.",
       },
     ],
   },
@@ -1305,12 +1305,12 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "paying-the-bill",
-        question: "You want to ask the cashier *'Can I pay by card OR by mobile payment?'* Which Mandarin question uses the right word for 'or'?",
+        question: "The cashier wants you to CHOOSE one method and asks: *'Are you paying by card or by mobile payment?'* Which question uses the right word for 'or'?",
         options: [
-          "请问可以刷卡或者用手机支付吗？",
-          "请问可以刷卡和用手机支付？",
-          "请问可以刷卡还是用手机支付？",
-          "请问可以刷卡但是用手机支付？",
+          "您刷卡或者用手机支付？",
+          "您刷卡和用手机支付？",
+          "您刷卡还是用手机支付？",
+          "您刷卡但是用手机支付？",
         ],
         answerIndex: 2,
         hints: [
@@ -1318,7 +1318,7 @@ export const mcqPapers: Paper[] = [
           "Also notice that an **A 还是 B** choice question does NOT end with **吗**.",
         ],
         explanation:
-          "Alternative questions ('pay by card OR mobile payment?') MUST use **还是** (*háishi*): **请问可以刷卡还是用手机支付？** Using **或者** with **吗** is a classic learner trap — **或者** belongs in statements or yes/no questions, whereas **还是** asks the listener to choose between two options.",
+          "When the speaker asks the listener to CHOOSE between two options, Mandarin uses **还是** (*háishi*): **您刷卡还是用手机支付？** **或者** means 'or' in statements and in yes/no questions with **吗** (e.g. **这里可以刷卡或者用手机支付吗？** 'Can I pay by card or mobile here?'), but it cannot form a choice question.",
       },
       {
         id: "eating-out-m4-q13",
@@ -1438,7 +1438,7 @@ export const mcqPapers: Paper[] = [
           "Eliminate any sentence that breaks even ONE of those four rules!",
         ],
         explanation:
-          "**姐姐吃素，不吃肉；这碗西红柿鸡蛋汤少放了盐，非常清淡好喝。** avoids every single trap: no **是** before **吃素**, **少放** before **盐**, and **好喝** for soup (**汤**). Each distractor sneaks in classic IGCSE errors such as *是吃素*, *汤很好吃*, *甜酸鱼*, or *不但…但是*.",
+          "**姐姐吃素，不吃肉；这碗西红柿鸡蛋汤少放了盐，非常清淡好喝。** avoids every single trap: no **是** before **吃素**, **少放** before **盐**, and **好喝** for soup (**汤**). Each distractor sneaks in classic IGCSE errors such as *是吃素*, *汤很好吃*, or *不但…但是*.",
       },
       {
         id: "eating-out-m4-q19",
@@ -1569,7 +1569,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 2,
         hints: ["Don't translate **热** literally as temperature! Think of a bustling hawker centre full of energy."],
         explanation:
-          "**热闹** (*rènao*, neutral second tone) means 'lively, bustling, full of vibrant energy' — a positive or neutral ambience word for hawker centres and weekend restaurants. A classic trap is translating **热** literally as 'hot weather' or confusing **热闹** with **热情** (warm and friendly staff).",
+          "**热闹** (*rènao*, with **闹** in the neutral tone) means 'lively, bustling, full of vibrant energy' — a positive or neutral ambience word for hawker centres and weekend restaurants. A classic trap is translating **热** literally as 'hot weather' or confusing **热闹** with **热情** (warm and friendly staff).",
       },
       {
         id: "eating-out-m5-q06",

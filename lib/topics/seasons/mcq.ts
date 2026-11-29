@@ -871,7 +871,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "four-seasons",
-        question: "Which city in southwest China is nicknamed **春城** (*Spring City*) because its climate is **四季如春** (18–22°C all year)?",
+        question: "Which city in southwest China is nicknamed **春城** (*Spring City*) because its climate is **四季如春** (mild all year, roughly 10–20°C)?",
         options: [
           "哈尔滨 (Harbin)",
           "北京 (Beijing)",
@@ -1668,7 +1668,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: ["Look for China's capital city with **四季分明** contrasted directly with equatorial Singapore (1° north)!"],
         explanation:
-          "**北京** (*Běijīng*) sits at 40° north with four sharply distinct seasons (**四季分明**): scorching summers around 35°C and freezing dry winters around −10°C. **新加坡** stays 26–33°C all year, while **昆明** stays mild (~18–22°C, **四季如春**).",
+          "**北京** (*Běijīng*) sits at 40° north with four sharply distinct seasons (**四季分明**): scorching summers around 35°C and freezing dry winters around −10°C. **新加坡** stays 26–33°C all year, while **昆明** stays mild (roughly 10–20°C all year, **四季如春**).",
       },
       {
         id: "seasons-m5-q06",
@@ -2130,12 +2130,12 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "core",
         guideRef: "clothing-chuan-dai",
-        question: "Why are **一件白色的衬衫** and **一件白衬衫** both natural in Mandarin, whereas *一件白色衬衫* (dropping **的** after two-character **白色**) is flagged as an exam mistake?",
+        question: "Which statement about **一件白色的衬衫**, **一件白色衬衫** and **一件白衬衫** is accurate?",
         options: [
-          "Because 衬衫 cannot be white in Chinese grammar",
-          "Because 的 is only allowed with shoes and trousers, never shirts",
-          "Because two-character colour words (白色 / 红色 / 蓝色) require 的 before a clothing noun, whereas a single-character colour (白 / 红 / 蓝) can attach directly",
-          "Because 一件 can only precede a one-character colour word",
+          "Only 一件白衬衫 is correct, because 白色 can never modify clothing",
+          "的 is only allowed with shoes and trousers, never shirts",
+          "All three are correct: a single-character colour attaches directly (白衬衫), while a two-character colour may take 的 (白色的衬衫) or attach directly (白色衬衫)",
+          "一件 can only precede a one-character colour word",
         ],
         answerIndex: 2,
         hints: [
@@ -2143,7 +2143,7 @@ export const mcqPapers: Paper[] = [
           "Check the guide's Exam Mistakes list: *Forgetting **的** between a two-character colour and a clothing noun*!",
         ],
         explanation:
-          "Two-character colour modifiers (**白色的, 红色的, 蓝色的**) require **的** before the clothing noun (**一件白色的衬衫**), while single-character colours can attach directly (**一件白衬衫**, **一条黑裤子**). Dropping **的** after a two-character colour (*一件白色衬衫*) sounds clipped and loses accuracy marks.",
+          "Single-character colours attach directly to the clothing noun (**一件白衬衫**, **一条黑裤子**). Two-character colours may take **的** (**一件白色的衬衫**) or attach directly (**一件白色衬衫**) — both are standard Mandarin.",
       },
       {
         id: "seasons-m6-q10",

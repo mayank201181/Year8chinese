@@ -350,7 +350,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "healthy-balanced-diet",
         question:
-          "According to the traditional twelve-character Chinese saying **早饭要吃好，午饭要吃饱，晚饭要吃少**, how should you eat **dinner** compared with **lunch**?",
+          "According to the traditional fifteen-character Chinese saying **早饭要吃好，午饭要吃饱，晚饭要吃少**, how should you eat **dinner** compared with **lunch**?",
         options: [
           "Eat dinner until completely stuffed, just like lunch",
           "Keep dinner relatively light and modest in portion",
@@ -1354,7 +1354,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "drinks-containers",
         question:
           "At dinner you have **一碗西红柿鸡蛋汤** (a bowl of tomato-egg soup) and **一杯冰豆浆** (a glass of iced soya milk). Which SINGLE Mandarin verb pairs naturally with BOTH items?",
-        options: ["喝 (hē)", "吃 (chī)", "炒 (chǎo)", "拿 (ná)"],
+        options: ["喝 (hē)", "吃 (chī)", "炒 (chǎo)", "蒸 (zhēng)"],
         answerIndex: 0,
         hints: [
           "**豆浆** is a liquid beverage, and how does Mandarin treat **汤** (*tāng*, soup)?",

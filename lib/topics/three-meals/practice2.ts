@@ -365,7 +365,7 @@ export const morePapers: Paper[] = [
           "Remember **两** (never **二**) before **个** (**两个包子**), plus **一杯豆浆** and **一碗牛肉面**.",
         ],
         modelAnswer:
-          "1. 小明早上七点早饭吃两个包子，喝一杯豆浆。(*Xiǎomíng zǎoshang qī diǎn zǎofàn chī liǎng gè bāozi, hē yī bēi dòujiāng.*)\n2. 他中午在学校午饭吃一碗牛肉面。(*Tā zhōngwǔ zài xuéxiào wǔfàn chī yī wǎn niúròumiàn.*)\n3. 他晚上在家晚饭吃米饭和蒸鱼。(*Tā wǎnshang zài jiā wǎnfàn chī mǐfàn hé zhēng yú.*)",
+          "1. 小明早上七点吃早饭，他吃两个包子，喝一杯豆浆。(*Xiǎomíng zǎoshang qī diǎn chī zǎofàn, tā chī liǎng gè bāozi, hē yī bēi dòujiāng.*)\n2. 他中午在学校吃午饭，吃一碗牛肉面。(*Tā zhōngwǔ zài xuéxiào chī wǔfàn, chī yī wǎn niúròumiàn.*)\n3. 他晚上在家吃晚饭，吃米饭和蒸鱼。(*Tā wǎnshang zài jiā chī wǎnfàn, chī mǐfàn hé zhēng yú.*)",
         markScheme: [
           {
             point: "States 7:00 breakfast accurately with 早上七点 before 吃/喝, 两个包子, and 喝一杯豆浆 (no 给早饭).",
@@ -637,7 +637,7 @@ export const morePapers: Paper[] = [
           "Place **用筷子 / 用勺子** BEFORE the action verb (**吃 / 喝**), and remember **谢谢阿姨，我已经吃饱了，你们慢用！** at the close.",
         ],
         modelAnswer:
-          "我：阿姨好！我走过来，现在饿了，也很渴。\n我：请问，我可以喝一杯热绿茶吗？\n阿姨：当然可以！来，晚饭准备好了，菜不多，大家多吃一点儿，请慢用！\n我：谢谢阿姨！我用一双筷子吃了蒸鱼和炒青菜，还用勺子喝了一碗西红柿鸡蛋汤，真好吃！\n我：谢谢阿姨，我已经吃饱了，你们慢用！\n(*Wǒ: Āyí hǎo! Wǒ zǒu guòlái, xiànzài è le, yě hěn kě. Qǐngwèn, wǒ kěyǐ hē yī bēi rè lǜchá ma? Āyí: Dāngrán kěyǐ! Lái, wǎnfàn zhǔnbèi hǎo le, cài bù duō, dàjiā duō chī yīdiǎnr, qǐng mànyòng! Wǒ: Xièxie āyí! Wǒ yòng yī shuāng kuàizi chī le zhēng yú hé chǎo qīngcài, hái yòng sháozi hē le yī wǎn xīhóngshì jīdàn tāng, zhēn hǎochī! Xièxie āyí, wǒ yǐjīng chībǎo le, nǐmen mànyòng!*)",
+          "我：阿姨好！我刚走路过来，现在饿了，也很渴。\n我：请问，我可以喝一杯热绿茶吗？\n阿姨：当然可以！来，晚饭准备好了，菜不多，大家多吃一点儿，请慢用！\n我：谢谢阿姨！我用一双筷子吃了蒸鱼和炒青菜，还用勺子喝了一碗西红柿鸡蛋汤，真好吃！\n我：谢谢阿姨，我已经吃饱了，你们慢用！\n(*Wǒ: Āyí hǎo! Wǒ gāng zǒulù guòlái, xiànzài è le, yě hěn kě. Qǐngwèn, wǒ kěyǐ hē yī bēi rè lǜchá ma? Āyí: Dāngrán kěyǐ! Lái, wǎnfàn zhǔnbèi hǎo le, cài bù duō, dàjiā duō chī yīdiǎnr, qǐng mànyòng! Wǒ: Xièxie āyí! Wǒ yòng yī shuāng kuàizi chī le zhēng yú hé chǎo qīngcài, hái yòng sháozi hē le yī wǎn xīhóngshì jīdàn tāng, zhēn hǎochī! Xièxie āyí, wǒ yǐjīng chībǎo le, nǐmen mànyòng!*)",
         markScheme: [
           {
             point: "Greets 阿姨 politely and expresses hunger and thirst without 是 (饿了 / 很饿 and 很渴 / 渴了).",

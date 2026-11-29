@@ -272,7 +272,7 @@ export const mcqPapers: Paper[] = [
           "Does **昨天天气很冷** describe a change, or just how yesterday felt?",
         ],
         explanation:
-          "Sentence-final **了** after an bare adjective (**天冷了**, **我饿了**) announces a **new state** (*it has turned cold!*). Static descriptions modified by **很** (**昨天天气很冷**) take no **了**.",
+          "Sentence-final **了** after a bare adjective (**天冷了**, **我饿了**) announces a **new state** (*it has turned cold!*). Static descriptions modified by **很** (**昨天天气很冷**) take no **了**.",
       },
       {
         id: "tenses-particles-m1-q15",
@@ -1464,7 +1464,7 @@ export const mcqPapers: Paper[] = [
           "Now look at **爷爷累了** (*bare Adj + sentence-final 了*, with NO **很**) — that is Job 2 of **了**!",
         ],
         explanation:
-          "The sentence showcases BOTH jobs of **了** side by side: **走了两个小时** marks a completed bounded duration (Job 1), and **爷爷累了** announces the new state *'Grandpa has gotten tired'* (Job 2). Learners often confuse bare **累了** (change of state ✓) with **很累了** (static **很 + Adj** ✗).",
+          "The sentence showcases BOTH jobs of **了** side by side: **走了两个小时** marks a completed bounded duration (Job 1), and **爷爷累了** announces the new state *'Grandpa has gotten tired'* (Job 2). Note: in a plain static description of a past day (e.g. **昨天天气很热**), do not add **了**.",
       },
       {
         id: "tenses-particles-m4-q12",

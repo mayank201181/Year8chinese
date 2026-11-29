@@ -1194,7 +1194,7 @@ export const practice: TopicPractice = {
       difficulty: "challenge",
       guideRef: "ongoing-zhengzai",
       question:
-        "**Three Particles on One Verb!** Match the exact English meanings of **穿** (*wear/put on*) with **了**, **过**, **着**, and **正在**:\n1. **他正在穿毛衣呢。**\n2. **他穿着一件毛衣。**\n3. **他以前没穿过毛衣！** (e.g. growing up in tropical Singapore!)",
+        "**Three Particles on One Verb!** Match the exact English meanings of **穿** (*wear/put on*) with **正在**, **着**, and **过**:\n1. **他正在穿毛衣呢。**\n2. **他穿着一件毛衣。**\n3. **他以前没穿过毛衣！** (e.g. growing up in tropical Singapore!)",
       options: [
         "(1) He wore a jumper; (2) He will wear a jumper; (3) He hates jumpers.",
         "(1) He is pulling a jumper on right now; (2) He has a jumper on; (3) He has never worn a jumper in his life!",

@@ -253,7 +253,7 @@ export const morePapers: Paper[] = [
         guideRef: "sports-verbs",
           marks: 5,
         question:
-          "**Weekend Sport Diary — A Morning at East Coast Park (东海岸公园运动记 · 80–110 characters):**\nWrite a short diary entry in Mandarin about going to **东海岸公园** (*East Coast Park*) last Sunday with your family or friends to do sports. Include:\n1. When you went and who went with you (**跟…一起**);\n2. How the weather was that morning;\n3. At least **two** sports/activities you did there (using accurate verbs like **骑自行车, 跑步, 打沙滩排球, 散步**);\n4. How long you exercised for;\n5. How you felt afterwards.",
+          "**Weekend Sport Diary — A Morning at East Coast Park (东海岸公园运动记 · 80–120 characters):**\nWrite a short diary entry in Mandarin about going to **东海岸公园** (*East Coast Park*) last Sunday with your family or friends to do sports. Include:\n1. When you went and who went with you (**跟…一起**);\n2. How the weather was that morning;\n3. At least **two** sports/activities you did there (using accurate verbs like **骑自行车, 跑步, 打沙滩排球, 散步**);\n4. How long you exercised for;\n5. How you felt afterwards.",
         hints: [
           "Remember completed-action 了 for last Sunday (上个星期天)!",
           "Show off a separable verb duration like 跑了半个小时步 or 骑了一个小时自行车.",
@@ -292,7 +292,7 @@ export const morePapers: Paper[] = [
         guideRef: "likes-degrees",
         marks: 5,
         question:
-          "**IGCSE 0547 Opinion Essay — Sports vs Quiet Hobbies (运动爱好与安静的爱好 · 100–130 characters):**\nYour Mandarin teacher asks the class: *Should Year 8 students spend their free time only on active sports, or also have quiet hobbies like music and reading?* Write a balanced short essay in Mandarin that:\n- Explains why **sports** (**运动**) are important for teenagers;\n- Explains why **quiet/creative hobbies** (**听音乐、弹琴、看书、画画**) also matter;\n- Gives **your own** personal combination of one active hobby and one quiet hobby;\n- Uses **不但…而且…** AND **对…感兴趣**;\n- Sums up your advice for classmates.",
+          "**IGCSE 0547 Opinion Essay — Sports vs Quiet Hobbies (运动爱好与安静的爱好 · 100–140 characters):**\nYour Mandarin teacher asks the class: *Should Year 8 students spend their free time only on active sports, or also have quiet hobbies like music and reading?* Write a balanced short essay in Mandarin that:\n- Explains why **sports** (**运动**) are important for teenagers;\n- Explains why **quiet/creative hobbies** (**听音乐、弹琴、看书、画画**) also matter;\n- Gives **your own** personal combination of one active hobby and one quiet hobby;\n- Uses **不但…而且…** AND **对…感兴趣**;\n- Sums up your advice for classmates.",
         hints: [
           "Balance both sides cleanly: 一方面，运动…；另一方面，安静的爱好…",
           "Make sure both 不但…而且… and 对…感兴趣 appear naturally!",
@@ -563,14 +563,14 @@ export const morePapers: Paper[] = [
         guideRef: "creative-music-hobbies",
         marks: 4,
         question:
-          "**Multitasking & Comparative Hobby Paragraph (4 marks · 55–85 characters):**\nWrite a cohesive short paragraph in Mandarin comparing **your** favourite quiet or creative hobby with a **friend's** hobby. You MUST include:\n1. One **一边…一边…** sentence describing two simultaneous leisure actions (e.g. listening to music while drawing, reading, or cooking);\n2. One **比** comparison or **没有…那么…** sentence comparing preferences or skill;\n3. One **不但…而且…** justification explaining why your hobby is worthwhile;\n4. Accurate collocations and **zero** clause-level **和** errors.",
+          "**Multitasking & Comparative Hobby Paragraph (4 marks · 80–110 characters):**\nWrite a cohesive short paragraph in Mandarin comparing **your** favourite quiet or creative hobby with a **friend's** hobby. You MUST include:\n1. One **一边…一边…** sentence describing two simultaneous leisure actions (e.g. listening to music while drawing, reading, or cooking);\n2. One **比** comparison or **没有…那么…** sentence comparing preferences or skill;\n3. One **不但…而且…** justification explaining why your hobby is worthwhile;\n4. Accurate collocations and **zero** clause-level **和** errors.",
         hints: [
           "Open with your multitasking sentence: 我空的时候喜欢一边听音乐，一边画画。",
           "Compare smoothly without adding 很 to 比: 我的好朋友比我更喜欢看书 / 我没有他那么喜欢下棋。",
           "Finish with a two-part reason: 画画不但很有意思，而且可以让我放松心情。",
         ],
         modelAnswer:
-          "我空的时候最喜欢一边听流行音乐，一边画画。我的好朋友小明没有我那么喜欢画画，他比我更喜欢阅读中文故事书。我觉得画画不但非常有意思，而且在考试以后可以让我放松心情。星期六下午我常常跟他一起去图书馆，我看书，他画画，大家都很开心！",
+          "我空的时候最喜欢一边听流行音乐，一边画画。我的好朋友小明没有我那么喜欢画画，他比我更喜欢阅读中文故事书。我觉得画画不但非常有意思，而且在考试以后可以让我放松心情。星期六下午我常常跟他一起去图书馆，我画画，他看书，大家都很开心！",
         markScheme: [
           {
             point: "Uses 一边 + Verb 1，一边 + Verb 2 naturally for two simultaneous ongoing leisure activities.",
@@ -599,7 +599,7 @@ export const morePapers: Paper[] = [
         guideRef: "likes-degrees",
         marks: 5,
         question:
-          "**IGCSE 0547 Blog Post — A Hobby I Used to Dislike (以前不喜欢，现在很喜欢 · 90–120 characters):**\nWrite a short blog post in Mandarin about a sport or creative hobby that you **used to dislike or find boring**, yet **now really enjoy**. Make sure you include:\n1. Which hobby you used to dislike (**以前不太喜欢 / 讨厌**) and why (**没意思 / 又热又累 / 太难**);\n2. Who introduced you to it or how your attitude changed (**后来 / 自从…以后 / 跟…一起**);\n3. How long you have been doing it up to now (**已经学了 / 练了…了**);\n4. How well you perform it now using an accurate **得** (*de*) complement;\n5. Why you are now very interested in it (**对…很感兴趣** + **因为…**).",
+          "**IGCSE 0547 Blog Post — A Hobby I Used to Dislike (以前不喜欢，现在很喜欢 · 110–140 characters):**\nWrite a short blog post in Mandarin about a sport or creative hobby that you **used to dislike or find boring**, yet **now really enjoy**. Make sure you include:\n1. Which hobby you used to dislike (**以前不太喜欢 / 讨厌**) and why (**没意思 / 又热又累 / 太难**);\n2. Who introduced you to it or how your attitude changed (**后来 / 自从…以后 / 跟…一起**);\n3. How long you have been doing it up to now (**已经学了 / 练了…了**);\n4. How well you perform it now using an accurate **得** (*de*) complement;\n5. Why you are now very interested in it (**对…很感兴趣** + **因为…**).",
         hints: [
           "Contrast past and present cleanly: 以前我很讨厌…，觉得…；后来 / 自从…以后，我现在越来越喜欢…了！",
           "Show off double 了 for ongoing duration: 我从十二岁开始学…，到现在已经学了两年了。",
@@ -639,14 +639,14 @@ export const morePapers: Paper[] = [
         guideRef: "cca-hobby-profile",
         marks: 5,
         question:
-          "**IGCSE 0547 School Newsletter Report — An Unforgettable CCA Event (难忘的课外活动经历 · 100–130 characters):**\nWrite a short report in Mandarin for your school newsletter about an unforgettable inter-school sports match (**一场校际比赛**) OR Chinese Orchestra / band concert (**一场音乐会**). You MUST include:\n1. When and where the event happened (obeying **STPV** word order and using the classifier **场**);\n2. How your team or orchestra prepared beforehand (including a **post-verbal duration** like **练习两个小时**);\n3. What happened during the match or concert and the result (**虽然…但是…**, **赢了 / 演得非常好**);\n4. At least one accurate use of **会 / 能 / 可以** in context;\n5. What you gained from the CCA experience using **不但…而且…**.",
+          "**IGCSE 0547 School Newsletter Report — An Unforgettable CCA Event (难忘的课外活动经历 · 130–180 characters):**\nWrite a short report in Mandarin for your school newsletter about an unforgettable inter-school sports match (**一场校际比赛**) OR Chinese Orchestra / band concert (**一场音乐会**). You MUST include:\n1. When and where the event happened (obeying **STPV** word order and using the classifier **场**);\n2. How your team or orchestra prepared beforehand (including a **post-verbal duration** like **练习两个小时**);\n3. What happened during the match or concert and the result (**虽然…但是…**, **赢了 / 演得非常好**);\n4. At least one accurate use of **会 / 能 / 可以** in context;\n5. What you gained from the CCA experience using **不但…而且…**.",
         hints: [
-          "Open cleanly with STPV + classifier 场: 上个月星期五下午，我们校队在学校体育馆参加了一场精彩的校际篮球比赛。",
+          "Open cleanly with STPV + classifier 场: 上个月的一个星期五下午，我们校队在学校体育馆参加了一场精彩的校际篮球比赛。",
           "Keep practice duration AFTER 练习: 比赛以前，我跟队友每个星期二和星期四都练习两个小时篮球。",
           "Weave in 会/能/可以 naturally (e.g. 虽然我以前不太会配合，可是现在能跟队友打得很好) and wrap up with 不但…而且…!",
         ],
         modelAnswer:
-          "上个月星期五下午，我们校队在学校体育馆参加了一场精彩的校际羽毛球比赛。为了准备这场比赛，我跟队友每个星期二和星期四放学以后都在体育馆练习两个小时羽毛球。比赛的时候对手非常强，虽然一开始我很紧张，但是大家互相鼓励，最后我们赢了第一名！以前我不太会打双打，可是认真训练以后，现在能跟队友配合得很好。参加校队不但锻炼了我的身体，而且让我明白了团队合作的重要性，真是太难忘了！",
+          "上个月的一个星期五下午，我们校队在学校体育馆参加了一场精彩的校际羽毛球比赛。为了准备这场比赛，我跟队友每个星期二和星期四放学以后都在体育馆练习两个小时羽毛球。比赛的时候对手非常强，虽然一开始我很紧张，但是大家互相鼓励，最后我们得了第一名！以前我不太会打双打，可是认真训练以后，现在能跟队友配合得很好。参加校队不但锻炼了我的身体，而且让我明白了团队合作的重要性，真是太难忘了！",
         markScheme: [
           {
             point: "Sets time, venue, and event cleanly in STPV order using classifier 场 (一场…比赛 / 音乐会).",

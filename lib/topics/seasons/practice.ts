@@ -496,7 +496,7 @@ export const practice: TopicPractice = {
           guideRef: "clothing-chuan-dai",
           marks: 5,
           question:
-            "**IGCSE 0547 Holiday Packing Message (约50–70字):**\nYour pen-pal from Shanghai is visiting Singapore for the first time next month and asks what clothes to pack! Write a helpful message in Simplified Chinese covering ALL FIVE points:\n1. Describe Singapore's year-round climate (**一年四季都很热 / 潮湿**).\n2. Mention afternoon rain and advise packing an umbrella (**带一把雨伞**).\n3. Recommend everyday outdoor clothes using **穿** + accurate classifiers (**件 / 条 / 双**).\n4. Recommend one accessory using **戴** (e.g. **太阳镜 / 帽子**).\n5. Warn about chilly indoor air-conditioning (**空调**) and suggest packing **一件外套**!",
+            "**IGCSE 0547 Holiday Packing Message (约90–120字):**\nYour pen-pal from Shanghai is visiting Singapore for the first time next month and asks what clothes to pack! Write a helpful message in Simplified Chinese covering ALL FIVE points:\n1. Describe Singapore's year-round climate (**一年四季都很热 / 潮湿**).\n2. Mention afternoon rain and advise packing an umbrella (**带一把雨伞**).\n3. Recommend everyday outdoor clothes using **穿** + accurate classifiers (**件 / 条 / 双**).\n4. Recommend one accessory using **戴** (e.g. **太阳镜 / 帽子**).\n5. Warn about chilly indoor air-conditioning (**空调**) and suggest packing **一件外套**!",
           hints: [
             "Separate **穿** (T恤衫, 短裤, 凉鞋/运动鞋) cleanly from **戴** (一顶帽子 / 一副太阳镜) and **带** (一把雨伞 / 一件外套).",
             "Check every measure word: **件** (tops/jackets), **条** (shorts/trousers), **双** (shoes), **顶** (hat), **副** (sunglasses), **把** (umbrella).",
@@ -535,7 +535,7 @@ export const practice: TopicPractice = {
           guideRef: "describing-favourite-season",
           marks: 6,
           question:
-            "**IGCSE 0547 Extended Essay (90–130 characters):**\nWrite an article titled **《我最喜欢的季节》** (*My Favourite Season*). Include:\n- A comparison between Singapore's climate and a four-season country/city (**北京 / 日本 / 英国**)\n- Which season is your favourite and at least two reasons why\n- What clothes and accessories (**穿** + **戴** + colours + classifiers) you wear in that season\n- What seasonal activities you do or plan to do (**打算…**)",
+            "**IGCSE 0547 Extended Essay (90–140 characters):**\nWrite an article titled **《我最喜欢的季节》** (*My Favourite Season*). Include:\n- A comparison between Singapore's climate and a four-season country/city (**北京 / 日本 / 英国**)\n- Which season is your favourite and at least two reasons why\n- What clothes and accessories (**穿** + **戴** + colours + classifiers) you wear in that season\n- What seasonal activities you do or plan to do (**打算…**)",
           hints: [
             "Follow the 4-step blueprint: Singapore's **四季如夏** → contrast with **四季分明** using **跟…不一样** or **比** → **我最喜欢的季节是…，因为…** → outfits (**穿…戴…**) & activities!",
             "Drop in an idiom like **春暖花开** or **秋高气爽** and pair **虽然…但是…** for top language marks.",
@@ -839,7 +839,7 @@ export const practice: TopicPractice = {
           guideRef: "seasonal-activities",
           marks: 5,
           question:
-            "**IGCSE 0547 Diary Entry — Preparing for a Winter Trip (约50–70字):**\nTomorrow your family is flying from Singapore to **哈尔滨** (*Harbin*) for the December school holidays! Write a diary entry in Simplified Chinese covering ALL FIVE points:\n1. Where you are flying tomorrow and with whom (**跟家人一起去…**).\n2. Contrast Harbin's December weather/temperature with Singapore's.\n3. What you are packing in your suitcase right now (**正在收拾行李箱…带…**).\n4. Name at least **two clothes** (**穿**) and **two accessories** (**戴**) with classifiers.\n5. Two winter activities you plan to do there (**滑雪 / 堆雪人 / 看冰灯**).",
+            "**IGCSE 0547 Diary Entry — Preparing for a Winter Trip (约90–120字):**\nTomorrow your family is flying from Singapore to **哈尔滨** (*Harbin*) for the December school holidays! Write a diary entry in Simplified Chinese covering ALL FIVE points:\n1. Where you are flying tomorrow and with whom (**跟家人一起去…**).\n2. Contrast Harbin's December weather/temperature with Singapore's.\n3. What you are packing in your suitcase right now (**正在收拾行李箱…带…**).\n4. Name at least **two clothes** (**穿**) and **two accessories** (**戴**) with classifiers.\n5. Two winter activities you plan to do there (**滑雪 / 堆雪人 / 看冰灯**).",
           hints: [
             "Use **正在收拾行李箱呢** for packing right now, and contrast **新加坡三十度** with **哈尔滨零下二十度**!",
             "Include classifiers like **一件羽绒服、两条牛仔裤、一顶帽子、一双手套** and end with **打算去滑雪和堆雪人**.",
@@ -878,7 +878,7 @@ export const practice: TopicPractice = {
           guideRef: "describing-favourite-season",
           marks: 5,
           question:
-            "**IGCSE 0547 School Fashion & Uniform Column (80–120 characters):**\nWrite a short piece for the Tanglin student newsletter comparing **what you wear on school days** (**穿校服**) versus **what you wear at the weekend** in Singapore, and what outfit you wish you could wear if Singapore had autumn or winter! Cover:\n1. Weekday uniform items & colours (**校服 / 衬衫 / 短裤 / 裙子 / 皮鞋 / 袜子**).\n2. Weekend casual outfit on Orchard Road or at Sentosa.\n3. One accessory you wear (**戴手表 / 太阳镜 / 帽子**).\n4. Why you dress differently at weekends.\n5. What autumn/winter outfit you would love to try (**如果…就…**).",
+            "**IGCSE 0547 School Fashion & Uniform Column (80–130 characters):**\nWrite a short piece for the Tanglin student newsletter comparing **what you wear on school days** (**穿校服**) versus **what you wear at the weekend** in Singapore, and what outfit you wish you could wear if Singapore had autumn or winter! Cover:\n1. Weekday uniform items & colours (**校服 / 衬衫 / 短裤 / 裙子 / 皮鞋 / 袜子**).\n2. Weekend casual outfit on Orchard Road or at Sentosa.\n3. One accessory you wear (**戴手表 / 太阳镜 / 帽子**).\n4. Why you dress differently at weekends.\n5. What autumn/winter outfit you would love to try (**如果…就…**).",
           hints: [
             "Contrast **星期一到星期五穿校服…** with **周末我喜欢穿…** using colours + **的** + classifiers!",
             "Finish with an imaginative **如果新加坡有秋天/冬天，我就穿一件大衣和戴一条围巾！**",

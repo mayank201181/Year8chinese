@@ -273,7 +273,7 @@ export const morePapers: Paper[] = [
         guideRef: "four-seasons",
         marks: 5,
         question:
-          "**IGCSE 0547 Postcard from Beijing in Autumn (约50–70字):**\nImagine you are on a Tanglin school exchange trip in **北京** in October (**十月**)! Write a message home to your parents in Singapore covering ALL FIVE points:\n1. What season it is in Beijing right now and how the air/sky feels (**秋天 / 秋高气爽 / 凉快**).\n2. Compare Beijing's weather right now with Singapore's (**比新加坡…**).\n3. What clothes & accessories you are wearing today (**穿…戴…** + classifiers).\n4. Where you went today and what you saw (**去香山爬山 / 看红叶**).\n5. How you feel about this season!",
+          "**IGCSE 0547 Postcard from Beijing in Autumn (约90–110字):**\nImagine you are on a Tanglin school exchange trip in **北京** in October (**十月**)! Write a message home to your parents in Singapore covering ALL FIVE points:\n1. What season it is in Beijing right now and how the air/sky feels (**秋天 / 秋高气爽 / 凉快**).\n2. Compare Beijing's weather right now with Singapore's (**比新加坡…**).\n3. What clothes & accessories you are wearing today (**穿…戴…** + classifiers).\n4. Where you went today and what you saw (**去香山爬山 / 看红叶**).\n5. How you feel about this season!",
         hints: [
           "Use **北京现在是秋天，秋高气爽，比新加坡凉快得多** to cover Points 1 and 2 cleanly!",
           "Describe your outfit with **穿一件毛衣、一条牛仔裤和一双运动鞋，戴一条围巾**, then add **去爬山看红叶**.",
@@ -312,7 +312,7 @@ export const morePapers: Paper[] = [
         guideRef: "describing-favourite-season",
         marks: 6,
         question:
-          "**IGCSE 0547 Comparative Speech Script (90–130 characters):**\nWrite a speech for your Mandarin class titled **《新加坡与中国的四季和穿着》** (*Seasons & Clothing in Singapore vs China*). Include:\n- Why Singapore's wardrobe stays nearly the same all year (**一年四季如夏**)\n- How people in northern China change outfits across **春夏秋冬**\n- Accurate contrast of **穿**, **戴** and **带**, plus at least **three different classifiers** (**件, 条, 双, 顶, 副**)\n- Which climate you prefer living or holidaying in, using **虽然…但是…** and **因为…所以…**!",
+          "**IGCSE 0547 Comparative Speech Script (130–170 characters):**\nWrite a speech for your Mandarin class titled **《新加坡与中国的四季和穿着》** (*Seasons & Clothing in Singapore vs China*). Include:\n- Why Singapore's wardrobe stays nearly the same all year (**一年四季如夏**)\n- How people in northern China change outfits across **春夏秋冬**\n- Accurate contrast of **穿**, **戴** and **带**, plus at least **three different classifiers** (**件, 条, 双, 顶, 副**)\n- Which climate you prefer living or holidaying in, using **虽然…但是…** and **因为…所以…**!",
         hints: [
           "Organise into two crisp paragraphs: Paragraph 1 on Singapore (**穿T恤衫、短裤，戴太阳镜，带雨伞**), Paragraph 2 on China's four seasons (**四季分明：春天…冬天穿羽绒服、戴帽子和手套**).",
           "Close with **虽然…但是…** and **因为…所以…** to state your personal verdict!",
@@ -550,7 +550,7 @@ export const morePapers: Paper[] = [
           "Use **带** for packing the suitcase (**收拾行李箱**), then match **穿** (**T恤衫 / 短裤 / 毛衣 / 大衣 / 运动鞋**) and **戴** (**太阳镜 / 帽子 / 围巾**) with exact classifiers (**件 / 条 / 双 / 顶 / 副**).",
         ],
         modelAnswer:
-          "六月放假的时候，表哥去北京旅行，表姐去悉尼旅行，两个地方的天气很不一样！六月北京是夏天，非常炎热，跟新加坡一样热，所以表哥行李箱里带了三件T恤衫、两条短裤和一副太阳镜，打算去公园吃冰淇淋。可是六月悉尼是冬天，比新加坡冷得多，所以表姐带了一件大衣、一件毛衣、两条牛仔裤和一条围巾，穿暖和以后去海边散步！",
+          "六月北京是夏天，非常炎热；悉尼却是冬天，比新加坡冷得多。表哥带了三件T恤衫和两条短裤，戴一副太阳镜去公园吃冰淇淋。表姐带了一件大衣，戴一条围巾去海边散步！",
         markScheme: [
           {
             point: "Clearly contrasts June summer heat in Beijing (夏天 / 炎热) with June winter chill in Sydney (冬天 / 冷).",
@@ -614,7 +614,7 @@ export const morePapers: Paper[] = [
         guideRef: "describing-favourite-season",
         marks: 5,
         question:
-          "**IGCSE 0547 Guided Writing — Shopping on Orchard Road for a Ski Trip (约65–85字, 5 marks):**\nYour family plans to fly to **日本** (*Japan*) to ski in December, so today you went shopping on **乌节路** (*Orchard Road*). Write a diary entry or message in Simplified Chinese covering ALL FIVE points:\n1. Why you went to **乌节路** to buy winter clothes (mention Singapore has no winter and your December Japan ski plan).\n2. Describe trying on a winter garment using **不大不小，很合适** plus a colour + **的**.\n3. List at least **two garments** (**件 / 条 / 双**) and **one accessory** (**戴** + **顶 / 条 / 双 / 副**).\n4. Make one **比** comparison (e.g. warmth, thickness, or price — without **很**!).\n5. Close with a **虽然…，但是…** sentence reflecting on your shopping trip!",
+          "**IGCSE 0547 Guided Writing — Shopping on Orchard Road for a Ski Trip (约130–170字, 5 marks):**\nYour family plans to fly to **日本** (*Japan*) to ski in December, so today you went shopping on **乌节路** (*Orchard Road*). Write a diary entry or message in Simplified Chinese covering ALL FIVE points:\n1. Why you went to **乌节路** to buy winter clothes (mention Singapore has no winter and your December Japan ski plan).\n2. Describe trying on a winter garment using **不大不小，很合适** plus a colour + **的**.\n3. List at least **two garments** (**件 / 条 / 双**) and **one accessory** (**戴** + **顶 / 条 / 双 / 副**).\n4. Make one **比** comparison (e.g. warmth, thickness, or price — without **很**!).\n5. Close with a **虽然…，但是…** sentence reflecting on your shopping trip!",
         hints: [
           "Cover Points 1 & 2 with: **因为新加坡没有冬天，十二月我们全家打算去日本滑雪，所以我今天去乌节路买冬天的衣服。我试了一件红色的羽绒服，不大不小，很合适！**",
           "For Points 3–5, add **一条蓝色的牛仔裤、一双靴子** plus **戴一顶帽子和一条围巾**, compare warmth with **羽绒服比毛衣暖和得多**, and finish with **虽然冬天的衣服有点儿贵，但是我非常高兴！**",
@@ -659,7 +659,7 @@ export const morePapers: Paper[] = [
           "Audit your draft before finishing: check **都** after **一年四季**, check **一条牛仔裤** (never *双*), check **戴** on accessories, and verify BOTH halves of **如果…就…** and **虽然…但是…**!",
         ],
         modelAnswer:
-          "大家知道，新加坡一年四季都很热，从来不下雪，所以我们每天只穿一件T恤衫、一条短裤和一双运动鞋。如果新加坡气候四季分明，生活就会很不一样！春天春暖花开，不冷也不热，我们全家可以去植物园野餐、看花；秋天秋高气爽，一点儿也不潮湿，最适合跟朋友一起骑自行车、看红叶。到了冬天，如果新加坡下大雪，我就穿一件红色的羽绒服、一条蓝色的牛仔裤和一双厚靴子，戴一顶帽子、一条围巾和一双手套，在公园里堆雪人！虽然我很想在新加坡看见真正的雪，但是冬天太冷了，出门穿那么多衣服不太方便，所以我还是更喜欢一年四季如夏的新加坡，放假的时候再去北京或者哈尔滨旅行滑雪吧！",
+          "新加坡一年四季都很热，从来不下雪。如果新加坡四季分明，生活就会很不一样！春天春暖花开，我们可以去植物园野餐、看花；秋天秋高气爽，最适合爬山、看红叶。冬天我就穿一件红色的羽绒服和一双厚靴子，戴一顶帽子和一条围巾，在公园堆雪人！虽然我很想看雪，但是冬天太冷了，所以我还是更喜欢四季如夏的新加坡。",
         markScheme: [
           {
             point: "Contrasts real Singapore's tropical climate (一年四季都很热 / 四季如夏 / 从来不下雪) with imagined 四季分明.",

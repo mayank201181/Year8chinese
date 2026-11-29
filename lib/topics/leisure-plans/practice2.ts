@@ -180,6 +180,8 @@ export const morePapers: Paper[] = [
           type: "text",
           accept: [
             "星期天我打算先做运动再上网",
+            "星期天我打算先做运动，再上网",
+            "我星期天打算先做运动，再上网",
             "我星期天打算先做运动再上网",
             "Xīngqītiān wǒ dǎsuàn xiān zuò yùndòng, zài shàngwǎng",
             "Wǒ xīngqītiān dǎsuàn xiān zuò yùndòng, zài shàngwǎng",
@@ -299,9 +301,9 @@ export const morePapers: Paper[] = [
         guideRef: "making-plans-dasuan",
         marks: 5,
         question:
-          "**IGCSE 0547 School Holiday Plan Email (5 marks)**\nWrite a 50–75 character email in Mandarin to your Chinese teacher explaining your plans for the upcoming one-week school holiday (**下个星期放假**). Cover ALL five points:\n1. Mention that school breaks up next week (**下个星期放假**).\n2. State one study plan using **打算** or **准备** (e.g. reading Chinese books or going to the library).\n3. Sequence two holiday activities using **先…，再 / 然后…**.\n4. Mention an outdoor activity you will do with family (**跟家人一起**) if the weather is good (**如果天气好…就…**).\n5. Express a hope for the holiday (**希望**).",
+          "**IGCSE 0547 School Holiday Plan Email (5 marks)**\nWrite a 60–90 character email in Mandarin to your Chinese teacher explaining your plans for the upcoming one-week school holiday (**下个星期放假**). Cover ALL five points:\n1. Mention that school breaks up next week (**下个星期放假**).\n2. State one study plan using **打算** or **准备** (e.g. reading Chinese books or going to the library).\n3. Sequence two holiday activities using **先…，再 / 然后…**.\n4. Mention an outdoor activity you will do with family (**跟家人一起**) if the weather is good (**如果天气好…就…**).\n5. Express a hope for the holiday (**希望**).",
         modelAnswer:
-          "王老师，您好！下个星期放假，我有空了。我打算每天早上先在家复习一个小时中文，再去图书馆看书。如果周末天气好，我们就跟家人一起去东海岸公园骑自行车和野餐。我希望这个假期过得既充实又开心！",
+          "王老师，您好！下个星期放假，我有空了。我打算每天早上先在家复习一个小时中文，再去图书馆看书。如果周末天气好，我就跟家人一起去东海岸公园骑自行车和野餐。我希望这个假期过得既充实又开心！",
         markScheme: [
           {
             point: "Mentions upcoming school holiday (放假 / 假期).",
@@ -646,7 +648,7 @@ export const morePapers: Paper[] = [
         guideRef: "together-invitations",
         marks: 5,
         question:
-          "**IGCSE 0547 Roleplay Reply — Rescheduling & Planning an Afternoon Out (5 marks):**\nYour classmate **小海 (Xiǎohǎi)** texts inviting you to visit the National Museum (**国家博物馆**) this Sunday morning at 10 a.m. Write a polite, natural 55–75 character reply in Simplified Chinese covering ALL five points:\n1. React warmly, then politely decline Sunday morning (**不好意思 / 真不巧**).\n2. Explain why you cannot make 10 a.m. (e.g. family breakfast, sport, or Chinese revision).\n3. Say when you ARE free (**有空**) and counter-propose going together using **怎么样？** or **好吗？**.\n4. Suggest an exact meeting time and spot (**在…门口见面**).\n5. Add one follow-up activity you plan to do **after** the museum (**参观完以后 / 然后**).",
+          "**IGCSE 0547 Roleplay Reply — Rescheduling & Planning an Afternoon Out (5 marks):**\nYour classmate **小海 (Xiǎohǎi)** texts inviting you to visit the National Museum (**国家博物馆**) this Sunday morning at 10 a.m. Write a polite, natural 60–90 character reply in Simplified Chinese covering ALL five points:\n1. React warmly, then politely decline Sunday morning (**不好意思 / 真不巧**).\n2. Explain why you cannot make 10 a.m. (e.g. family breakfast, sport, or Chinese revision).\n3. Say when you ARE free (**有空**) and counter-propose going together using **怎么样？** or **好吗？**.\n4. Suggest an exact meeting time and spot (**在…门口见面**).\n5. Add one follow-up activity you plan to do **after** the museum (**参观完以后 / 然后**).",
         hints: [
           "Soften the refusal warmly (**小海，不好意思 / 真不巧…**) to preserve **面子**, and never add **吗** after **怎么样**!",
           "Keep STPV word order tight for your meeting spot (**下午两点在博物馆地铁站门口见面**) and finish with a clear post-visit plan (**参观完以后，我们再去…**).",
@@ -685,7 +687,7 @@ export const morePapers: Paper[] = [
         guideRef: "weekend-diary-plan",
         marks: 6,
         question:
-          "**IGCSE 0547 Directed Writing — 《我的周末与计划》 (6 marks):**\nYour school Chinese magazine has invited Year 8 students to write a 95–135 character article titled **《我的周末与计划》** (*My Weekends & Plans*). Write your article in Simplified Chinese covering ALL six bullet points:\n1. Contrast busy weekdays (**平时**) with your weekend free time (**空闲时间 / 周末**), using at least **two** frequency adverbs (e.g. **总是 / 常常 / 有时候 / 很少 / 从不**).\n2. Include one **counted frequency** expression with **次** placed accurately after the verb (e.g. **一个星期两次** or **一个月一次**).\n3. Describe **last weekend** (**上个周末**) using completed **了** (or past negative **没**) and a **虽然…但是…** reflection.\n4. State your plan for **next weekend** (**下个周末**) using **打算** or **准备**, a companion (**跟…一起**), and **先…，再 / 然后…**.\n5. Include a weather condition using **如果…就…** and a Singapore weekend place (**乌节路 / 圣淘沙 / 东海岸公园 / 植物园 / 国家图书馆**).\n6. End with a personal wish (**希望**) for next weekend.",
+          "**IGCSE 0547 Directed Writing — 《我的周末与计划》 (6 marks):**\nYour school Chinese magazine has invited Year 8 students to write a 100–150 character article titled **《我的周末与计划》** (*My Weekends & Plans*). Write your article in Simplified Chinese covering ALL six bullet points:\n1. Contrast busy weekdays (**平时**) with your weekend free time (**空闲时间 / 周末**), using at least **two** frequency adverbs (e.g. **总是 / 常常 / 有时候 / 很少 / 从不**).\n2. Include one **counted frequency** expression with **次** placed accurately after the verb (e.g. **一个星期两次** or **一个月一次**).\n3. Describe **last weekend** (**上个周末**) using completed **了** (or past negative **没**) and a **虽然…但是…** reflection.\n4. State your plan for **next weekend** (**下个周末**) using **打算** or **准备**, a companion (**跟…一起**), and **先…，再 / 然后…**.\n5. Include a weather condition using **如果…就…** and a Singapore weekend place (**乌节路 / 圣淘沙 / 东海岸公园 / 植物园 / 国家图书馆**).\n6. End with a personal wish (**希望**) for next weekend.",
         hints: [
           "Tick off all three aspect rules before finishing: NO **了** on **平时 / 常常**, use **了 / 没** (never *没…了*) on **上个周末**, and NO **了** on **下个周末 + 打算 / 准备**!",
           "Double-check adverb placement: **先** after the subject, **就** after the subject in **如果…，我们就…**, and **两次 / 一次** right after the verb!",
