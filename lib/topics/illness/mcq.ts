@@ -237,6 +237,93 @@ export const mcqPapers: Paper[] = [
         explanation:
           "**一天吃三次，一次吃两片** means 3 × 2 = 6 tablets per day. Over **两天** (2 days), she takes 6 × 2 = 12 tablets in total (**十二片药**). 6 is the single-day trap!",
       },
+      {
+        id: "illness-m1-q16",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "body-parts",
+        question: "Which measure word correctly completes the phrase **一 ___ 牙** ('one tooth')?",
+        options: ["条 (tiáo)", "张 (zhāng)", "双 (shuāng)", "颗 (kē)"],
+        answerIndex: 3,
+        hints: ["Think of the classifier Mandarin uses for small, round, pearly items like teeth, beads, and stars."],
+        explanation:
+          "Mandarin uses **颗** (*kē*) for small round or pearly items, giving **一颗牙** (*yì kē yá*, one tooth). A common student trap is choosing **条** (*tiáo*, for long things like legs), **张** (*zhāng*, for flat surfaces like faces or mouths), or **双** (*shuāng*, for pairs like eyes and hands).",
+      },
+      {
+        id: "illness-m1-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "symptoms-illness",
+        question: "Your classmate looks pale at break time. Which natural Mandarin question asks **'What's the matter with you?'**",
+        options: ["你几岁了？", "你怎么了？", "你去哪儿？", "你吃了吗？"],
+        answerIndex: 1,
+        hints: [
+          "Look for the everyday question word 怎么 ('how / what happened') paired with change-of-state 了.",
+          "Doctors often ask 你哪里不舒服？, while friends usually ask this shorter four-character question.",
+        ],
+        explanation:
+          "**你怎么了？** (*Nǐ zěnme le?*) is the natural everyday way to ask someone 'What's the matter with you?' when they look unwell. Learners sometimes confuse **怎么** ('how/what happened') with **哪儿** ('where' in **你去哪儿？**, 'Where are you going?'). **你几岁了？** asks someone's age, and **你吃了吗？** asks if they have eaten.",
+      },
+      {
+        id: "illness-m1-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "at-the-clinic",
+        question: "In Singapore, what is the practical difference between going to a **诊所** (*zhěnsuǒ*) and going to a **医院** (*yīyuàn*)?",
+        options: [
+          "诊所 is a neighbourhood GP clinic for everyday colds; 医院 is a full hospital",
+          "诊所 is a pharmacy counter; 医院 is a school medical room",
+          "诊所 only treats toothaches; 医院 only prescribes herbal tea",
+          "诊所 is a large hospital; 医院 is a small family clinic",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Think of where families in Singapore usually go first for an ordinary cold (普通感冒).",
+          "院 (courtyard/institution) appears in larger institutions like hospitals.",
+        ],
+        explanation:
+          "**诊所** (*zhěnsuǒ*) means a neighbourhood GP clinic (such as an HDB family clinic), whereas **医院** (*yīyuàn*) means a hospital. A frequent exam trap is reversing the two words or confusing **医院** with **医生** (doctor) and **医药** (medicine).",
+      },
+      {
+        id: "illness-m1-q19",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "modal-advice",
+        question: "The character **休** (*xiū*) in **休息** (*xiūxi*, to rest) is a classic picture-based character. Which two components form **休**?",
+        options: [
+          "疒 (sickness) + 冬 (winter)",
+          "艹 (grass) + 约 (bind)",
+          "口 (mouth) + 天 (sky)",
+          "亻 (person) + 木 (tree)",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Look at the left radical of 休 (a standing figure) and the right-hand component (something shady in a park).",
+          "Picture someone leaning against something outdoors to take a break!",
+        ],
+        explanation:
+          "**休** (*xiū*) combines **亻** (person) on the left with **木** (tree) on the right — picturing a person leaning against a shady tree to rest! Students often mix this up with **疼** (**疒** + **冬**, ache) or **药** (**艹** + **约**, medicine).",
+      },
+      {
+        id: "illness-m1-q20",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "sick-leave-note",
+        question: "At the end of a polite sick-leave email to a teacher, what does **谢谢您的理解！** (*Xièxie nín de lǐjiě!*) mean?",
+        options: [
+          "Please give me my homework tomorrow!",
+          "I am allergic to seafood!",
+          "Thank you for your understanding!",
+          "Wishing you a speedy recovery!",
+        ],
+        answerIndex: 2,
+        hints: [
+          "谢谢您 means 'thank you (respectful)'.",
+          "理解 (lǐjiě) is a polite noun/verb meaning 'understanding'.",
+        ],
+        explanation:
+          "**谢谢您的理解！** (*Xièxie nín de lǐjiě!*) means 'Thank you for your understanding!' and is a high-scoring closing line in an IGCSE **请假条**. A common trap is confusing it with **祝你早日康复！** ('Get well soon!'), which you send to an unwell friend rather than a healthy teacher.",
+      },
     ],
   },
   {
@@ -519,6 +606,106 @@ export const mcqPapers: Paper[] = [
         explanation:
           "**向张老师请两天病假** uses **向** ('from/to' a person in polite requests), puts surname before title (**张老师**), uses **两** before **天**, and inserts **两天病** inside the separable verb **请…假**!",
       },
+      {
+        id: "illness-m2-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "body-parts",
+        question: "Why do the body-part characters **脸** (*liǎn*), **脖子** (*bózi*), **肚子** (*dùzi*), **腿** (*tuǐ*), and **脚** (*jiǎo*) all feature **月** on the left?",
+        options: [
+          "Because those body parts only ache at night under the moon",
+          "Because 月 indicates that a word takes the classifier 条",
+          "Because left-hand 月 in body words is a compressed form of 肉 (ròu, flesh)",
+          "Because 月 is a sound clue showing that every word ends in a neutral tone",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Think back to how ancient Chinese pictographs were compressed when placed on the left side of a character.",
+          "It has nothing to do with the lunar calendar — what are faces, tummies, legs, and feet made of?",
+        ],
+        explanation:
+          "In body-part characters, the left-hand **月** radical (*ròuyuèpáng*) evolved from **肉** (*ròu*, meat/flesh), NOT the moon! Mistaking it for 'moon' or assuming it signals the classifier **条** (notice **脸** uses **张** and **脚** uses **双/只**) is a classic misconception.",
+      },
+      {
+        id: "illness-m2-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "symptoms-illness",
+        question: "Which Mandarin sentence naturally translates **'The sun outside is too strong; I feel a bit dizzy'**?",
+        options: [
+          "外面太阳太大了，我有点儿头晕。",
+          "外面太阳太大了，我头晕有点儿。",
+          "外面太阳太大了，我有头晕。",
+          "外面太阳太大了，我是头晕。",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Check two rules together: never insert 有 or 是 before symptoms, and check where 有点儿 belongs.",
+          "有点儿 ('a bit' for unpleasant states) must stand directly BEFORE 头晕.",
+        ],
+        explanation:
+          "**外面太阳太大了，我有点儿头晕。** (*Wàimiàn tàiyáng tài dà le, wǒ yǒudiǎnr tóuyūn.*) places **有点儿** directly before the symptom **头晕** and omits **有** and **是**. Putting **有点儿** after the symptom (**头晕有点儿**) or translating English 'have/am' with **有**/**是** are the most common traps.",
+      },
+      {
+        id: "illness-m2-q18",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "at-the-clinic",
+        question: "A student tries to say 'I took my medicine after breakfast' in Mandarin and writes *早饭以后我拿药了*. What did they actually say by mistake?",
+        options: [
+          "I prescribed medicine to the doctor after breakfast",
+          "I spilled my warm water after breakfast",
+          "I threw away my tablets after breakfast",
+          "I collected the medicine from the pharmacy after breakfast",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Remember what 拿 (ná) literally means: to pick up or hold with your hand.",
+          "Contrast 拿药 with 吃药 ('eat/swallow medicine').",
+        ],
+        explanation:
+          "**拿药** (*ná yào*) means collecting your prescription bag at the pharmacy counter, NOT swallowing pills! Translating English 'take medicine' literally with **拿** is a classic trap — consuming tablets is always **吃药** (*chī yào*), while prescribing is **开药** (*kāi yào*).",
+      },
+      {
+        id: "illness-m2-q19",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "modal-advice",
+        question: "In the doctor's warning **发烧的时候不要去踢足球** ('Don't go play football when you have a fever'), how is **不要** pronounced according to tone sandhi?",
+        options: [
+          "bù yāo (4th + 1st tone)",
+          "bǔ yào (3rd + 4th tone)",
+          "búyào (2nd + 4th tone)",
+          "bu yào (neutral + 4th tone)",
+        ],
+        answerIndex: 2,
+        hints: [
+          "What tone is 要 (yào)?",
+          "Recall the tone-change rule for 不 (bù) whenever it comes right before another 4th-tone syllable!",
+        ],
+        explanation:
+          "Because **要** (*yào*) is 4th tone, **不** shifts from 4th tone *bù* to rising 2nd tone *bú*, giving **búyào** (the same tone sandhi as **búyòng**, **不用**). Leaving **不** in 4th tone or dropping its tone altogether misses Mandarin's **不** tone-sandhi rule.",
+      },
+      {
+        id: "illness-m2-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "sick-leave-note",
+        question: "Which line from a student's sick-leave note (**请假条**) to **周老师** contains **TWO** serious IGCSE errors?",
+        options: [
+          "尊敬的周老师，您好！我想向您请两天病假。",
+          "周老师，你好！我想向你请二天病假。",
+          "因为我发烧了，所以今天不能来学校上课。",
+          "医生给我开了感冒药，说我得在家多休息。",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Check both the polite pronoun for addressing a teacher AND the Mandarin number for '2' before 天.",
+          "Watch closely for 你 vs 您 and 二 vs 两!",
+        ],
+        explanation:
+          "**周老师，你好！我想向你请二天病假。** commits two classic IGCSE exam mistakes: it uses casual **你** instead of respectful **您** for a teacher, and writes **二天** instead of **两天** before **天**. All other sentences use accurate register, connectors, and modal grammar.",
+      },
     ],
   },
   {
@@ -798,6 +985,1194 @@ export const mcqPapers: Paper[] = [
         ],
         explanation:
           "**要想身体健康，我们应该多吃蔬菜水果，少喝甜的饮料，每天早睡早起。** puts **多** and **少** before **吃** and **喝**, and places time **每天** before **早睡早起**. All three distractors violate pre-verbal modifier or STPV rules.",
+      },
+      {
+        id: "illness-m3-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "body-parts",
+        question: "Compare **我的背很疼** ('My back hurts badly') and **背书包去学校** ('carry a schoolbag on one's back to school'). How does **背** change in tone and meaning?",
+        options: [
+          "bēi (1st tone) means 'back of the body'; bèi (4th tone) means 'carry on the back'",
+          "bèi (4th tone) means 'back of the body'; bēi (1st tone) means 'carry on the back'",
+          "Both phrases pronounce 背 as běi (3rd tone), like 'north'",
+          "bèi is neutral tone in both phrases and always means 'schoolbag'",
+        ],
+        answerIndex: 1,
+        hints: [
+          "背 is a classic Mandarin polyphone: noun vs action verb have different tones!",
+          "The body-part noun takes the falling 4th tone, while the verb 'carry on one's back' takes the high flat 1st tone.",
+        ],
+        explanation:
+          "As a noun meaning 'back of the body', **背** is 4th tone **bèi** (**我的背很疼**); as a verb meaning 'to carry on one's back', it shifts to 1st tone **bēi** (**背书包**). Swapping the two tones or confusing **背** with **北** (*běi*, north) is a common trap.",
+      },
+      {
+        id: "illness-m3-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "symptoms-illness",
+        question: "Read: **昨天体育课跑完步以后，小刚喝了一大瓶冰水，今天全身没力气，而且鼻子不通气。** Which two symptoms does Xiaogang have today?",
+        options: [
+          "A toothache and an injured knee",
+          "A peanut allergy and red eyes",
+          "A high fever and a stomach-ache",
+          "No physical energy/weakness and a blocked nose",
+        ],
+        answerIndex: 3,
+        hints: [
+          "力气 (lìqi) means 'strength / energy', and 没 negates it.",
+          "鼻子 = nose; 不通气 literally means 'air does not pass through'!",
+        ],
+        explanation:
+          "**全身没力气** (*quánshēn méi lìqi*) means having no energy / feeling weak all over, and **鼻子不通气** (*bízi bù tōngqì*) means a blocked/stuffy nose. Watch out not to confuse **没力气** (weak) with **肚子疼** (stomach-ache) just because he drank iced water (**冰水**).",
+      },
+      {
+        id: "illness-m3-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "at-the-clinic",
+        question: "Read the pharmacy label: **盒子里一共有二十四片药。饭后用温水吃，一天三次，一次两片。** For how many full days will one box of this medicine last?",
+        options: ["6 days", "8 days", "4 days", "3 days"],
+        answerIndex: 2,
+        hints: [
+          "First find the daily dose: 一天三次，一次两片 = 3 × 2 tablets per day.",
+          "Now divide the total tablets in the box (二十四片 = 24) by the daily total!",
+        ],
+        explanation:
+          "At **一天三次，一次两片**, the patient takes 3 × 2 = 6 tablets per day. Dividing the total of **二十四片** (24 tablets) by 6 gives 24 ÷ 6 = 4 full days (**四天**). Answering 6 falls into the trap of reporting the *daily tablet count* instead of the number of days!",
+      },
+      {
+        id: "illness-m3-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "modal-advice",
+        question: "Compare **你应该多休息** ('You should rest more') and **我现在舒服多了** ('I feel much more comfortable now'). Why does **多** change position?",
+        options: [
+          "多 is placed randomly in Mandarin and both orders always mean the exact same thing",
+          "多 before a verb advises doing an action more often; 多了 after an adjective means 'much more [adj]'",
+          "多 before a verb is for past actions; 多了 after an adjective is for negative commands",
+          "多 only precedes verbs when talking to doctors, and follows adjectives with friends",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Check the part of speech next to 多 in each phrase: 休息 is a verb, whereas 舒服 is an adjective!",
+          "Compare 多喝水 ('drink more water') with 好多了 ('much better').",
+        ],
+        explanation:
+          "Before an action verb (**多休息**, **多喝水**), adverbial **多** advises performing the action more frequently. After an adjective (**舒服多了**, **好多了**), **多了** is a degree complement meaning 'much more [adjective]'. Putting **多** after a verb (*休息多*) copies English word order and is ungrammatical.",
+      },
+      {
+        id: "illness-m3-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "sick-leave-note",
+        question: "Look at the polyphone **假** in **请假** (ask for leave) and **放假** (school holidays) versus **真假** (true or false). What is the correct tone of **假** in **请假**?",
+        options: [
+          "4th tone jià (meaning leave or holiday), contrasting with 3rd tone jiǎ ('false')",
+          "3rd tone jiǎ (meaning leave or holiday), contrasting with 4th tone jià ('false')",
+          "1st tone jiā (meaning sick leave), contrasting with 2nd tone jiá ('holiday')",
+          "Neutral tone jia in all leave-related compounds",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Recall the Pinyin of 请假 (qǐngjià) and 请假条 (qǐngjiàtiáo) in the guide.",
+          "Only the meaning 'fake / false' takes the dipping 3rd tone (jiǎ)!",
+        ],
+        explanation:
+          "Whenever **假** means 'leave / holiday' (**请假** *qǐngjià*, **病假** *bìngjià*, **放假** *fàngjià*), it takes the 4th tone **jià**; when it means 'false / fake' (**真假** *zhēnjiǎ*), it takes the 3rd tone **jiǎ**. Reading **请假** with 3rd tone *jiǎ* is a frequent speaking-exam slip.",
+      },
+    ],
+  },
+  {
+    id: "illness-m4",
+    title: "Paper 4 · Body Parts, Classifiers & Neutral Tones",
+    questions: [
+      {
+        id: "illness-m4-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "body-parts",
+        question: "Which Mandarin noun means **knee**?",
+        options: ["肩膀 (jiānbǎng)", "脖子 (bózi)", "膝盖 (xīgài)", "手指 (shǒuzhǐ)"],
+        answerIndex: 2,
+        hints: ["Look for the character starting with the 月 (flesh) radical paired with 盖 (cap/cover — literally 'kneecap')."],
+        explanation:
+          "**膝盖** (*xīgài*) means 'knee' (with **膝** carrying the **月** flesh radical). A common vocabulary trap is mixing it up with **肩膀** (shoulder), **脖子** (neck), or **手指** (finger).",
+      },
+      {
+        id: "illness-m4-q02",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "body-parts",
+        question: "Choose the correct measure word for **face** and **mouth**: **一 ___ 脸** / **一 ___ 嘴**.",
+        options: ["张 (zhāng)", "条 (tiáo)", "双 (shuāng)", "颗 (kē)"],
+        answerIndex: 0,
+        hints: ["Mandarin uses this classifier for flat surfaces and things that can open wide, like paper, faces, and mouths."],
+        explanation:
+          "Both **脸** (face) and **嘴** (mouth) take the classifier **张** (*zhāng*): **一张脸**, **一张嘴**. Using **条** (for long legs), **双** (for pairs), or **颗** (for a single tooth) mismatches the shape category.",
+      },
+      {
+        id: "illness-m4-q03",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "body-parts",
+        question: "Which Mandarin word specifically names the **stomach (internal organ)** used in **胃疼** and **胃口** (appetite)?",
+        options: ["背 (bèi)", "脚 (jiǎo)", "脸 (liǎn)", "胃 (wèi)"],
+        answerIndex: 3,
+        hints: ["Notice the 田 (field) on top and the 月 (flesh) radical underneath!"],
+        explanation:
+          "**胃** (*wèi*) refers to the internal stomach organ (unlike everyday **肚子** *dùzi*, tummy/belly), and sits above the **月** flesh radical. **背** is back, **脚** is foot, and **脸** is face.",
+      },
+      {
+        id: "illness-m4-q04",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "symptoms-illness",
+        question: "What symptom does the phrase **打喷嚏** (*dǎ pēntì*) describe?",
+        options: ["To cough", "To sneeze", "To have a runny nose", "To have a sore throat"],
+        answerIndex: 1,
+        hints: ["Notice the action verb 打 paired with two 口-radical characters imitating a sudden burst of air!"],
+        explanation:
+          "**打喷嚏** (*dǎ pēntì*) means 'to sneeze' (e.g. **我早上打了三个喷嚏**). Students often confuse it with **咳嗽** (*késou*, to cough) because both use **口** mouth radicals, or with **流鼻涕** (runny nose).",
+      },
+      {
+        id: "illness-m4-q05",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "at-the-clinic",
+        question: "In a Singapore clinic or hospital, who is a **病人** (*bìngrén*)?",
+        options: ["A nurse", "A dentist", "A patient", "A GP doctor"],
+        answerIndex: 2,
+        hints: ["Break it into its two literal parts: 病 (illness) + 人 (person)."],
+        explanation:
+          "**病人** (*bìngrén*, literally 'ill person') means 'a patient'. Do not confuse it with **医生** (doctor), **护士** (nurse), or **牙医** (dentist).",
+      },
+      {
+        id: "illness-m4-q06",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "body-parts",
+        question: "Which group contains **ONLY** two-syllable body nouns that end in a **neutral tone**?",
+        options: [
+          "身体 (shēntǐ), 牙齿 (yáchǐ), 手臂 (shǒubì), 膝盖 (xīgài)",
+          "喉咙 (hóulóng), 头发 (tóufa), 肩膀 (jiānbǎng), 皮肤 (pífū)",
+          "眼睛 (yǎnjing), 牙医 (yáyī), 手指 (shǒuzhǐ), 嘴巴 (zuǐba)",
+          "头发 (tóufa), 耳朵 (ěrduo), 鼻子 (bízi), 肚子 (dùzi)",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Check the second syllable of every word in the set — does it have NO tone mark at all?",
+          "Words like 身体 (shēntǐ), 喉咙 (hóulóng), and 牙齿 (yáchǐ) keep full tones on their second syllable!",
+        ],
+        explanation:
+          "**头发** (*tóufa*), **耳朵** (*ěrduo*), **鼻子** (*bízi*), and **肚子** (*dùzi*) all end in an unstressed neutral tone. A common trap is assuming *every* two-character body noun ends in a neutral tone, whereas **身体** (*shēntǐ*), **喉咙** (*hóulóng*), and **手臂** (*shǒubì*) retain full tones.",
+      },
+      {
+        id: "illness-m4-q07",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "body-parts",
+        question: "Which body-part word does **NOT** contain the **月** (flesh) radical?",
+        options: ["眼睛 (yǎnjing)", "肚子 (dùzi)", "腿 (tuǐ)", "脚 (jiǎo)"],
+        answerIndex: 0,
+        hints: [
+          "Inspect the left side of each character carefully: three of them start with 月 (肉 flesh).",
+          "One of them uses the 目 (eye) radical instead!",
+        ],
+        explanation:
+          "**眼睛** (*yǎnjing*, eyes) uses the **目** (eye) radical on the left of both characters — notice **目** has *two* inner horizontal strokes and straight vertical sides, unlike **月** (*ròuyuèpáng*) in **肚子**, **腿**, and **脚**. Mistaking **目** for **月** is a classic character-recognition trap.",
+      },
+      {
+        id: "illness-m4-q08",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "body-parts",
+        question: "Choose the pair that accurately matches Mandarin classifiers for **'one ear'** and **'a pair of hands'**.",
+        options: [
+          "一双耳朵；一条手",
+          "一只耳朵；一双手",
+          "一张耳朵；两张手",
+          "一条耳朵；一只手",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Use 只 (zhī) for ONE member of a pair (an ear, a hand, an eye).",
+          "Use 双 (shuāng) for a PAIR (a pair of hands, feet, or eyes).",
+        ],
+        explanation:
+          "**一只耳朵** (*yì zhī ěrduo*) means 'one ear' (one of a pair) and **一双手** (*yì shuāng shǒu*) means 'a pair of hands'. Swapping **只** and **双**, or using **条** (meant for legs) for hands, is a frequent measure-word error.",
+      },
+      {
+        id: "illness-m4-q09",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "symptoms-illness",
+        question: "After looking at a computer screen for too long, your eyes get very tired. Which Mandarin sentence is 100% grammatical?",
+        options: [
+          "看电脑太久，我的眼睛很累。",
+          "看电脑太久，我的眼睛是很累。",
+          "看电脑太久，我有眼睛累。",
+          "看电脑太久，我的眼睛累很。",
+        ],
+        answerIndex: 0,
+        hints: [
+          "累 ('tired') is an adjective predicate in Mandarin — never link it with 是 or 有!",
+          "Degree adverb 很 must sit BEFORE the adjective 累.",
+        ],
+        explanation:
+          "**看电脑太久，我的眼睛很累。** (*Kàn diànnǎo tài jiǔ, wǒ de yǎnjing hěn lèi.*) links the noun directly to **很 + Adjective**. Putting **是** before **很累** (*是很累*) or translating 'have tired eyes' with **有** copies English syntax and breaks Mandarin predicate rules.",
+      },
+      {
+        id: "illness-m4-q10",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "symptoms-illness",
+        question: "A Year 8 pupil tells the canteen staff: **“我对花生过敏，不能吃花生。”** What ingredient must be left out of their meal?",
+        options: ["Seafood", "Spicy noodles", "Iced milk", "Peanuts"],
+        answerIndex: 3,
+        hints: [
+          "对…过敏 means 'to be allergic to…'.",
+          "花生 (huāshēng) literally means 'flower-born' — a crunchy nut common in Asian dishes!",
+        ],
+        explanation:
+          "**花生** (*huāshēng*) means 'peanuts', so **我对花生过敏** means 'I am allergic to peanuts'. Watch out not to confuse **花生** (peanuts) with **海鲜** (*hǎixiān*, seafood), another common allergy in the guide.",
+      },
+      {
+        id: "illness-m4-q11",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "at-the-clinic",
+        question: "During a Traditional Chinese Medicine check-up (**看中医**), the doctor says: **“请张开嘴，让我看看你的舌头。”** What is the doctor asking to inspect?",
+        options: ["Your knees", "Your shoulders", "Your tongue", "Your fingers"],
+        answerIndex: 2,
+        hints: [
+          "张开嘴 means 'open your mouth'.",
+          "Which body part inside your mouth is called 舌头 (shétou)?",
+        ],
+        explanation:
+          "**舌头** (*shétou*) means 'tongue', and inspecting the tongue (**看舌头**) alongside checking the pulse (**把脉**) is a hallmark of TCM diagnosis. A trap is misreading **头** in **舌头** as 'head' (**头** *tóu*), when here neutral-tone *tou* is simply a noun suffix.",
+      },
+      {
+        id: "illness-m4-q12",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "at-the-clinic",
+        question: "How do you address **Nurse Chen** (surname **陈** *Chén*) naturally in Mandarin?",
+        options: ["护士陈 (hùshi Chén)", "陈护士 (Chén hùshi)", "陈医生 (Chén yīshēng)", "老师陈 (lǎoshī Chén)"],
+        answerIndex: 1,
+        hints: [
+          "Recall Mandarin's Surname + Title order (just like 王医生 and 李老师).",
+          "Make sure you pick the title for 'nurse' (护士), not 'doctor' (医生)!",
+        ],
+        explanation:
+          "**陈护士** (*Chén hùshi*, with neutral-tone *shi*) puts the surname **陈** before the title **护士** (nurse). Writing **护士陈** copies English word order, while **陈医生** means 'Dr Chen' rather than 'Nurse Chen'.",
+      },
+      {
+        id: "illness-m4-q13",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "modal-advice",
+        question: "What everyday health habit does the reminder **吃饭以前一定要洗手** (*Chīfàn yǐqián yídìng yào xǐshǒu*) give?",
+        options: [
+          "Always brush your teeth after dinner",
+          "Always take cold medicine after meals",
+          "Always drink warm water before sleeping",
+          "You must wash your hands before eating",
+        ],
+        answerIndex: 3,
+        hints: [
+          "吃饭以前 = before eating a meal (以前 = before).",
+          "洗手 = wash (洗) + hands (手).",
+        ],
+        explanation:
+          "**吃饭以前一定要洗手** means 'You must wash your hands before eating'. Watch out for the time-word trap: **以前** means 'before' (not 'after', which is **以后**), and **洗手** means washing hands rather than brushing teeth (**刷牙**).",
+      },
+      {
+        id: "illness-m4-q14",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "modal-advice",
+        question: "Which sentence grammatically advises a classmate to **spend less time on their phone** so their neck won't ache?",
+        options: [
+          "你应该少玩手机，不然脖子会很酸。",
+          "你应该玩手机少，不然脖子会很酸。",
+          "你少应该玩手机，不然脖子会很酸。",
+          "你不用玩多手机，不然脖子会很酸。",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Where must modal 应该 sit relative to pre-verbal 少 ('less') and the verb 玩?",
+          "Check the exact order: Subject + 应该 + 少 + Verb + Object.",
+        ],
+        explanation:
+          "**你应该少玩手机，不然脖子会很酸。** places modal **应该** first and adverbial **少** directly before the verb **玩** (*shǎo wán shǒujī*). Placing **少** at the end (**玩手机少**) or before **应该** (**少应该**) breaks Mandarin modifier order.",
+      },
+      {
+        id: "illness-m4-q15",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "sick-leave-note",
+        question: "In the respectful pronoun **您** (*nín*) used when writing a sick-leave email to a teacher, what component sits underneath **你**?",
+        options: ["口 (kǒu, mouth)", "月 (ròu, flesh)", "心 (xīn, heart)", "木 (mù, tree)"],
+        answerIndex: 2,
+        hints: [
+          "Think about the cultural metaphor of holding someone 'in your heart' to show respect.",
+          "Look closely at the bottom radical of 您!",
+        ],
+        explanation:
+          "**您** (*nín*) places **心** (*xīn*, heart) underneath **你** ('you upon my heart') to show polite respect to teachers, doctors, and elders. Forgetting to switch from **你** to **您** in a teacher's **请假条** loses register marks.",
+      },
+      {
+        id: "illness-m4-q16",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "body-parts",
+        question: "During PE class, Haoran had an accident: **他踢足球的时候摔倒了，膝盖受伤了。** What happened to Haoran?",
+        options: [
+          "He hurt his fingers catching a basketball",
+          "He fell over while playing football and injured his knee",
+          "He caught a cold after swimming in the rain",
+          "He chipped a tooth eating hard sweets",
+        ],
+        answerIndex: 1,
+        hints: [
+          "踢足球 = play football; 摔倒了 = fell over.",
+          "膝盖 = knee; 受伤了 = got injured.",
+        ],
+        explanation:
+          "**踢足球的时候摔倒了，膝盖受伤了** means 'he fell over while playing football and injured his knee'. Don't confuse **膝盖** (knee) with **手指** (finger) or **牙齿** (teeth) when scanning sports-injury sentences.",
+      },
+      {
+        id: "illness-m4-q17",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "at-the-clinic",
+        question: "Students often misread medical words that all start with **医** (*yī*). Which mapping is 100% accurate?",
+        options: [
+          "医院 = hospital; 医生 = doctor; 医药 = medicine",
+          "医院 = doctor; 医生 = medicine; 医药 = hospital",
+          "医院 = nurse; 医生 = hospital; 医药 = injection",
+          "医院 = clinic; 医生 = patient; 医药 = temperature",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Look at the SECOND character of each compound: 院 (institution), 生 (person/practitioner), 药 (medicine/herb).",
+          "Match each second character to its meaning!",
+        ],
+        explanation:
+          "Paying attention to the second character prevents fast-scanning mix-ups: **医院** (*yīyuàn*, institution = hospital), **医生** (*yīshēng*, practitioner = doctor), and **医药** (*yīyào*, herbal/medical drug = medicine). Scanning only the shared **医** is a well-known IGCSE exam trap.",
+      },
+      {
+        id: "illness-m4-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "symptoms-illness",
+        question: "In reading exams, learners often confuse **疼** (*téng*, to ache) with **冬** (*dōng*, winter). What visual feature reliably identifies **疼**?",
+        options: [
+          "疼 has the 艹 grass radical across the top",
+          "疼 has the 钅 metal radical on the left",
+          "疼 has the 氵 water radical on the left",
+          "疼 has the 疒 sickness radical wrapping over the top and left of 冬",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Remember the phonetic-semantic blueprint: 冬 sits inside 疼 as an ancient sound component.",
+          "What outer frame does 疼 share with 病 (illness) and 痛 (pain)?",
+        ],
+        explanation:
+          "**疼** (*téng*) wraps the **疒** (*bìngzìtóu*, sickness radical) around **冬**! Spotting **疒** stops you from confusing **疼** (ache) with **冬** (winter) or **冷** (cold, which has two ice drops **冫**). **艹** belongs to **药**, and **钅** belongs to **针**.",
+      },
+      {
+        id: "illness-m4-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "modal-advice",
+        question: "Which sentence accurately uses **不应该** ('should not') to advise against staying up late when you are unwell?",
+        options: [
+          "生病的时候，我们不得熬夜。",
+          "生病的时候，我们不应该熬夜。",
+          "生病的时候，我们没应该熬夜。",
+          "生病的时候，我们熬夜不应该。",
+        ],
+        answerIndex: 1,
+        hints: [
+          "How do you negate modal 应该 ('should') — with 不 or 没?",
+          "Keep Subject + 不应该 directly BEFORE the verb 熬夜 ('stay up late')!",
+        ],
+        explanation:
+          "**生病的时候，我们不应该熬夜。** (*Shēngbìng de shíhou, wǒmen bù yīnggāi áoyè.*) negates **应该** cleanly with **不** right before the verb **熬夜**. Using **没应该** (wrong negator for modal **应该**), **不得** (formal legal prohibition), or putting **不应该** at the end are all ungrammatical.",
+      },
+      {
+        id: "illness-m4-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "sick-leave-note",
+        question: "Choose the correct classifier to complete the sentence: **他给班主任写了一 ___ 请假条。** ('He wrote a sick-leave note to his form tutor.')",
+        options: ["片 (piàn)", "次 (cì)", "张 (zhāng)", "颗 (kē)"],
+        answerIndex: 2,
+        hints: [
+          "A 请假条 is a flat sheet or slip of paper.",
+          "Use the same flat-surface classifier that pairs with 纸 (paper), 脸 (face), and 照片 (photo)!",
+        ],
+        explanation:
+          "Because a **请假条** (*qǐngjiàtiáo*) is a flat slip of paper, it takes the classifier **张** (*zhāng*): **一张请假条**. A tempting trap is choosing **片** (*piàn*, used for tablets like **两片药**) or **次** (*cì*, frequency of actions).",
+      },
+    ],
+  },
+  {
+    id: "illness-m5",
+    title: "Paper 5 · Symptoms, Dosages & Health Advice",
+    questions: [
+      {
+        id: "illness-m5-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "body-parts",
+        question: "Which Mandarin noun means **shoulder** (both characters contain the **月** flesh radical)?",
+        options: ["脖子 (bózi)", "肩膀 (jiānbǎng)", "手臂 (shǒubì)", "手指 (shǒuzhǐ)"],
+        answerIndex: 1,
+        hints: ["Look for the two-character body part where BOTH characters contain the 月 flesh radical."],
+        explanation:
+          "**肩膀** (*jiānbǎng*) means 'shoulder', with **月** appearing inside both **肩** (bottom) and **膀** (left). Learners often confuse it with **脖子** (neck) or **手臂** (arm), which are adjacent upper-body parts.",
+      },
+      {
+        id: "illness-m5-q02",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "symptoms-illness",
+        question: "A GP reassures a worried mother: **“孩子的感冒不严重，休息两天就好了。”** What does **不严重** (*bù yánzhòng*) mean?",
+        options: [
+          "Very contagious",
+          "Too sleepy to walk",
+          "Allergic to peanuts",
+          "Not serious / not severe",
+        ],
+        answerIndex: 3,
+        hints: ["严重 (yánzhòng) means 'serious / severe', and 不 negates it."],
+        explanation:
+          "**不严重** (*bù yánzhòng*) means 'not serious / not severe' — the child will recover after resting for two days (**休息两天就好了**). Don't misread **重** (*zhòng*, heavy/serious) as 'heavy rain' or 'sleepy' (**困**).",
+      },
+      {
+        id: "illness-m5-q03",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "at-the-clinic",
+        question: "What does the medicine instruction **用温水吃药** (*yòng wēnshuǐ chī yào*) tell the patient to do?",
+        options: [
+          "Take the medicine with warm water",
+          "Take the medicine with iced water",
+          "Boil herbal medicine for one hour",
+          "Take the medicine without any water",
+        ],
+        answerIndex: 0,
+        hints: ["用 = using / with; 温水 = warm water (contrast with 冰水, iced water)."],
+        explanation:
+          "**用温水吃药** (*yòng wēnshuǐ chī yào*) instructs you to swallow your tablets with warm water. A classic reading trap is confusing **温水** (warm water) with **冰水** (iced water), which doctors tell unwell patients to avoid.",
+      },
+      {
+        id: "illness-m5-q04",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "modal-advice",
+        question: "Which Mandarin phrase means **'take medicine on time'**?",
+        options: [
+          "饭前开药 (fànqián kāi yào)",
+          "早晚刷牙 (zǎowǎn shuāyá)",
+          "按时吃药 (ànshí chī yào)",
+          "少吃快餐 (shǎo chī kuàicān)",
+        ],
+        answerIndex: 2,
+        hints: ["按时 (ànshí) means 'on time / on schedule', followed by the verb for taking pills."],
+        explanation:
+          "**按时吃药** (*ànshí chī yào*) means 'take medicine on time' — a warm, natural phrase to include when replying to a sick classmate. Do not confuse **吃药** (take medicine) with **开药** (prescribe medicine) or **刷牙** (brush teeth).",
+      },
+      {
+        id: "illness-m5-q05",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "sick-leave-note",
+        question: "Your classmate messages that she has a high fever and cannot attend school. Which opening sentence shows genuine sympathy?",
+        options: [
+          "欢迎你明天来我家玩！",
+          "你的书包今天太重了。",
+          "明天早上八点我们在学校见！",
+          "听到你生病了，我很难过。",
+        ],
+        answerIndex: 3,
+        hints: ["听到 means 'hearing that…', and 难过 (nánguò) means 'sad / sorry to hear'."],
+        explanation:
+          "**听到你生病了，我很难过。** (*Tīngdào nǐ shēngbìng le, wǒ hěn nánguò.*) translates naturally as 'I'm sorry to hear that you fell ill.' Inviting a feverish friend to hang out or meet at school ignores their illness completely.",
+      },
+      {
+        id: "illness-m5-q06",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "body-parts",
+        question: "Compare the radicals in **手指** (*shǒuzhǐ*, finger) and **脚** (*jiǎo*, foot). Which statement is accurate?",
+        options: [
+          "Both 指 and 脚 start with the 口 (mouth) radical",
+          "指 has the 扌 (hand) radical on the left, while 脚 has the 月 (flesh) radical on the left",
+          "指 has the 目 (eye) radical on the left, while 脚 has the 疒 (sickness) radical",
+          "Both 指 and 脚 start with the 艹 (herb) radical",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Look closely at the left-hand component of 指 — it is the compressed 'hand' radical!",
+          "Now inspect the left side of 脚 — remember which radical marks limbs and flesh!",
+        ],
+        explanation:
+          "In **手指** (*shǒuzhǐ*), **指** carries the **扌** (hand) radical because fingers belong to the hand, while **脚** (*jiǎo*, foot) carries the **月** (flesh/body) radical. Confusing **月** with **目** or **扌** causes character-writing errors.",
+      },
+      {
+        id: "illness-m5-q07",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "symptoms-illness",
+        question: "In Singapore health reading passages, both **体温** (*tǐwēn*) and **气温** (*qìwēn*) appear often. What is the exact difference?",
+        options: [
+          "体温 means room air-conditioning; 气温 means warm water",
+          "体温 means weather temperature; 气温 means body temperature",
+          "体温 means body temperature (e.g. 38.5°C fever); 气温 means air/weather temperature (e.g. 32°C outside)",
+          "Both words mean 'fever' and can be used interchangeably",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Compare the first characters: 体 comes from 身体 (body), whereas 气 comes from 天气 (weather)!",
+          "Both share 温 (temperature/warmth).",
+        ],
+        explanation:
+          "**体温** (*tǐwēn*, body + temperature) is human body temperature (as in **量体温**), whereas **气温** (*qìwēn*, air/weather + temperature) is outdoor air temperature (e.g. **外面的气温有三十二度**). Swapping **体** and **气** is a classic comprehension slip.",
+      },
+      {
+        id: "illness-m5-q08",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "symptoms-illness",
+        question: "When someone has a high fever, they say: **“我发烧了，全身都很难受。”** What does **全身都很难受** mean?",
+        options: [
+          "Their whole body feels awful / physically uncomfortable",
+          "Only their left foot feels slightly sore",
+          "They feel energetic enough to play football",
+          "Their face feels cool and refreshed",
+        ],
+        answerIndex: 0,
+        hints: [
+          "全身 = whole body (全 = whole + 身 = body).",
+          "难受 (nánshòu) literally means 'hard to bear' — feeling miserable or physically unwell!",
+        ],
+        explanation:
+          "**全身都很难受** (*quánshēn dōu hěn nánshòu*) means 'my whole body feels awful / physically uncomfortable'. Learners sometimes misread **难受** as 'hard to accept' only in an emotional sense, missing its core medical meaning of bodily misery.",
+      },
+      {
+        id: "illness-m5-q09",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "at-the-clinic",
+        question: "Read this clinic record: **医生仔细地检查了小明的嗓子，发现喉咙发炎，所以给他开了西药。** What did the doctor do immediately before prescribing Western medicine?",
+        options: [
+          "Gave Xiaoming an injection in his arm",
+          "Measured Xiaoming's height and weight",
+          "Told Xiaoming to stop playing computer games",
+          "Carefully examined Xiaoming's throat and found it was inflamed",
+        ],
+        answerIndex: 3,
+        hints: [
+          "检查 (jiǎnchá) = examine; 嗓子 / 喉咙 = throat.",
+          "发炎 (fāyán) contains 炎 (double 火 fire = inflammation)!",
+        ],
+        explanation:
+          "**医生仔细地检查了小明的嗓子，发现喉咙发炎** means 'the doctor carefully examined Xiaoming's throat and discovered throat inflammation', and therefore prescribed Western medicine (**西药**). Notice no injection (**打针**) was mentioned — a frequent distractor trap.",
+      },
+      {
+        id: "illness-m5-q10",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "at-the-clinic",
+        question: "The verb **看病** (*kànbìng*) changes meaning depending on who the subject is! Which sentence uses **看病** from the **doctor's** point of view ('to treat patients')?",
+        options: [
+          "王医生每天在诊所给很多病人看病。",
+          "今天上午妈妈陪我去医院看病。",
+          "弟弟发烧了，爸爸带他去诊所看病。",
+          "昨天我头疼，下午去看病了。",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Look at the subject performing 看病: is it a patient going to a clinic, or a doctor treating 病人?",
+          "The frame 给病人看病 means 'treat patients'!",
+        ],
+        explanation:
+          "When the subject is a doctor with **给病人** (**王医生每天在诊所给很多病人看病**), **看病** means 'to examine/treat patients'. When the subject is a sick person (**我去医院看病**), **看病** means 'to go see a doctor'. Failing to check the subject causes role-reversal errors in reading tasks.",
+      },
+      {
+        id: "illness-m5-q11",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "modal-advice",
+        question: "Which sentence uses **得** pronounced **děi** (3rd tone, meaning 'must / have to')?",
+        options: [
+          "哥哥跑得很快，身体很健康。",
+          "已经八点了，我得吃药了。",
+          "他每天运动，得到了好身体。",
+          "妹妹睡得很香，明天会好起来。",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Position reveals the pronunciation of 得!",
+          "When 得 stands BEFORE a verb (得 + Verb), it is 3rd-tone modal děi ('must'); after a verb (Verb + 得 + Adj), it is neutral-tone de!",
+        ],
+        explanation:
+          "In **已经八点了，我得吃药了**, **得** stands directly before the verb **吃药**, so it is pronounced 3rd tone **děi** ('must / have to'). In **跑得很快** and **睡得很香**, **得** follows a verb as neutral-tone *de*, and in **得到** it is 2nd tone *dé* ('obtain').",
+      },
+      {
+        id: "illness-m5-q12",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "modal-advice",
+        question: "A parent tells an unwell child: **发烧的时候不要去踢足球。** Which English translation is completely accurate?",
+        options: [
+          "You should play football more often so you don't get a fever.",
+          "After playing football, you caught a fever.",
+          "Do not go to play football when you have a fever.",
+          "You don't need to play football tomorrow because it is raining.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "…的时候 means 'when… / at the time of…'.",
+          "不要 (búyào) before a verb gives a direct negative warning ('do not / must not').",
+        ],
+        explanation:
+          "**发烧的时候不要去踢足球** translates literally as 'When having a fever, do not go play football.' A tempting misconception is mixing up **不要** ('don't / must not') with **不用** ('don't need to') or **以后** ('after').",
+      },
+      {
+        id: "illness-m5-q13",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "sick-leave-note",
+        question: "In Singapore schools, doctors issue an official **病假单** (*bìngjiàdān*) — commonly called an **MC**. What is it?",
+        options: [
+          "An official medical certificate granting excused sick leave from school or work",
+          "A school timetable for Chinese and PE lessons",
+          "A bill showing the cost of Chinese herbal tea",
+          "A membership card for a neighbourhood sports park",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Break down the three characters: 病 (sick) + 假 (leave) + 单 (official slip/form).",
+          "Students submit this clinic form to school when absent due to illness!",
+        ],
+        explanation:
+          "**病假单** (*bìngjiàdān*, sick-leave certificate) is the official Medical Certificate (MC) issued by a Singapore GP clinic or polyclinic to verify excused absence. Do not confuse it with **菜单** (menu) or a clinic receipt.",
+      },
+      {
+        id: "illness-m5-q14",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "body-parts",
+        question: "Read: **这双运动鞋太小了，走了一天路以后，我的脚很疼。** Why do the speaker's feet hurt?",
+        options: [
+          "They stepped on glass at Sentosa beach",
+          "They forgot to wear socks in cold air-conditioning",
+          "They twisted their knee playing basketball",
+          "Their pair of trainers is too small and they walked all day",
+        ],
+        answerIndex: 3,
+        hints: [
+          "这双运动鞋 = this pair of trainers/sports shoes; 太小了 = too small.",
+          "走了一天路以后 = after walking for a whole day; 脚 = feet.",
+        ],
+        explanation:
+          "**这双运动鞋太小了** ('this pair of trainers is too small') plus **走了一天路以后** ('after walking all day') caused **我的脚很疼** ('my feet really hurt'). Notice how **双** (*shuāng*) classifies pairs of shoes (**一双鞋**) as well as pairs of feet (**一双脚**).",
+      },
+      {
+        id: "illness-m5-q15",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "at-the-clinic",
+        question: "Which dosage instruction expresses **'twice a day, two tablets each time'** with **ZERO** number or word-order errors?",
+        options: [
+          "一天二次，一次二片",
+          "一天两次，一次两片",
+          "两次一天，两片一次",
+          "一天两片，一次两次",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Remember Mandarin's big-to-small dosage order: 一天 [X] 次，一次 [Y] 片.",
+          "Before classifiers like 次 and 片, always use 两 (liǎng), NEVER 二 (èr)!",
+        ],
+        explanation:
+          "**一天两次，一次两片** (*yì tiān liǎng cì, yí cì liǎng piàn*) follows big-to-small order (day → frequency → per dose → tablets) and uses **两** before both measure words **次** and **片**. Writing **二次/二片** or reversing the English order (**两次一天**) are top IGCSE pitfalls.",
+      },
+      {
+        id: "illness-m5-q16",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "symptoms-illness",
+        question: "Choose the **ONLY** sentence that correctly distinguishes **有点儿** (before an undesirable adjective/verb) from **一点儿** (before a noun).",
+        options: [
+          "我一点儿累，想喝有点儿温水。",
+          "我累有点儿，想喝温水一点儿。",
+          "我有点儿累，想喝一点儿温水。",
+          "我有点儿喝一点儿累温水。",
+        ],
+        answerIndex: 2,
+        hints: [
+          "累 ('tired') is an unwelcome feeling/adjective — which phrase goes BEFORE an adjective?",
+          "温水 ('warm water') is a noun — which phrase quantifies 'a little [noun]'?",
+        ],
+        explanation:
+          "**我有点儿累，想喝一点儿温水。** (*Wǒ yǒudiǎnr lèi, xiǎng hē yìdiǎnr wēnshuǐ.*) uses **有点儿** before the undesirable adjective **累** ('a bit tired') and **一点儿** before the noun **温水** ('a little warm water'). Swapping them (*一点儿累* / *有点儿温水*) or placing them after the words they modify is a very common error.",
+      },
+      {
+        id: "illness-m5-q17",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "at-the-clinic",
+        question: "Read the clinic prescription carefully:\n**退烧药：早饭后吃一片，晚饭后吃两片，一共吃五天。**\nHow many tablets will the patient take over all **five days**?",
+        options: ["3 tablets", "10 tablets", "20 tablets", "15 tablets"],
+        answerIndex: 3,
+        hints: [
+          "Notice the morning and evening doses are DIFFERENT: 早饭后一片 (1) + 晚饭后两片 (2) = how many per day?",
+          "Now multiply the daily total by 一共吃五天 (5 days)!",
+        ],
+        explanation:
+          "Each day the patient takes 1 tablet after breakfast (**早饭后吃一片**) + 2 tablets after dinner (**晚饭后吃两片**) = 3 tablets per day. Over **五天** (5 days), 3 × 5 = 15 tablets (**十五片**). Answering 3 forgets to multiply by 5 days, while 10 or 20 assumes equal doses morning and evening.",
+      },
+      {
+        id: "illness-m5-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "modal-advice",
+        question: "Every morning at 7 a.m. in Singapore's Botanic Gardens, seniors practise Tai Chi (**打太极拳**) following the motto **锻炼身体，少生病**. What does this motto mean?",
+        options: [
+          "Exercise your body so you fall ill less often",
+          "Stay indoors all day when the weather is hot",
+          "Take less medicine whenever you have a headache",
+          "Eat less breakfast before going to the clinic",
+        ],
+        answerIndex: 0,
+        hints: [
+          "锻炼身体 (duànliàn shēntǐ) = exercise / work out your body.",
+          "Pre-verbal 少 before 生病 means 'fall ill less often'!",
+        ],
+        explanation:
+          "**锻炼身体，少生病** means 'exercise your body, fall ill less often', showing how pre-verbal **少** works neatly before verb-object compounds like **生病** ('fall ill'). Do not misread **少生病** as 'take less medicine' (**少吃药**).",
+      },
+      {
+        id: "illness-m5-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "sick-leave-note",
+        question: "Xiaohua drafts a **请假条** to Teacher Lin:\n**“尊敬的林老师，您好！今天早上妈妈带我去诊所看医生，医生让我多休息。谢谢您的理解！您的学生：小华，十月八日。”**\nComparing against the 4-part IGCSE **请假条** checklist, which **TWO** essential details did Xiaohua forget?",
+        options: [
+          "A polite greeting with 您 and the date",
+          "Who took him to the clinic and the doctor's advice",
+          "What symptoms he has AND how many days of sick leave he is requesting",
+          "His own name and a thank-you sentence",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Check off what Xiaohua ALREADY wrote: greeting (尊敬的林老师，您好), clinic & advice (去诊所…多休息), thank-you, name, and date.",
+          "Can Teacher Lin tell WHY Xiaohua is ill or HOW LONG he will be absent?",
+        ],
+        explanation:
+          "Xiaohua included the respectful greeting, clinic visit, doctor's advice, thank-you, name, and date — yet completely omitted his **symptoms** (e.g. **发烧、咳嗽**) and the **specific sick-leave request** (e.g. **想向您请一天病假**)! Missing either bullet loses content marks in IGCSE Paper 4.",
+      },
+      {
+        id: "illness-m5-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "sick-leave-note",
+        question: "How should you write the date **17 November** at the bottom of a formal Chinese **请假条**?",
+        options: ["十七日十一月", "十一月十七日", "十一星期十七", "十七号月十一"],
+        answerIndex: 1,
+        hints: [
+          "Mandarin dates always move from LARGER time unit to SMALLER time unit — just like dosages!",
+          "Put Month (十一月) BEFORE Day (十七日).",
+        ],
+        explanation:
+          "Mandarin puts the larger unit first: **十一月十七日** (*shíyī yuè shíqī rì*, Month + Day, using formal **日** in written notes). Writing **十七日十一月** copies British English '17 November' word order and is incorrect.",
+      },
+    ],
+  },
+  {
+    id: "illness-m6",
+    title: "Paper 6 · Singapore Clinics, Sick Leave & IGCSE Synthesis",
+    questions: [
+      {
+        id: "illness-m6-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "body-parts",
+        question: "Before a beach trip, Mum reminds you: **去圣淘沙海边要注意保护皮肤。** What does **皮肤** (*pífū*) mean?",
+        options: ["Hair", "Teeth", "Ears", "Skin"],
+        answerIndex: 3,
+        hints: ["Think of what you protect from strong tropical sunlight at Sentosa beach (and what reacts in 皮肤过敏)."],
+        explanation:
+          "**皮肤** (*pífū*) means 'skin' (also seen in **皮肤过敏**, skin allergy). Learners sometimes confuse it with **头发** (hair) or **牙齿** (teeth) if they rush past the beach context.",
+      },
+      {
+        id: "illness-m6-q02",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "symptoms-illness",
+        question: "A friend looks at you and asks: **“你发烧了吗？你的脸很红。”** What physical sign did they notice?",
+        options: [
+          "Your nose is running non-stop",
+          "Your face is very red",
+          "Your eyes are half-closed",
+          "Your hands are freezing cold",
+        ],
+        answerIndex: 1,
+        hints: ["脸 (liǎn) = face; 红 (hóng) = red."],
+        explanation:
+          "**你的脸很红** (*Nǐ de liǎn hěn hóng*) means 'your face is very red', a telltale sign of a fever (**发烧**). Watch out not to confuse **脸很红** (flushed red face) with **脸色不好** (looking pale/unwell).",
+      },
+      {
+        id: "illness-m6-q03",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "at-the-clinic",
+        question: "At the clinic, the doctor explains: **“护士会在你的左手臂上打一针。”** Where will the nurse give the injection?",
+        options: ["In your right leg", "On your upper back", "In your left arm", "In your right hand"],
+        answerIndex: 2,
+        hints: ["左 (zuǒ) = left; 手臂 (shǒubì) = arm."],
+        explanation:
+          "**左手臂** (*zuǒ shǒubì*) means 'left arm', and **打一针** means 'give one injection'. A common slip is confusing **左** (left) with **右** (right), or mistaking **手臂** (arm) for **手** (hand) or **腿** (leg).",
+      },
+      {
+        id: "illness-m6-q04",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "modal-advice",
+        question: "Which Mandarin sentence tells a tired friend **'You should go to sleep earlier'**?",
+        options: [
+          "你应该早点儿睡觉。",
+          "你应该多吃快餐。",
+          "你别喝温水。",
+          "你不用早晚刷牙。",
+        ],
+        answerIndex: 0,
+        hints: ["早点儿 (zǎodiǎnr) = a bit earlier; 睡觉 (shuìjiào) = sleep."],
+        explanation:
+          "**你应该早点儿睡觉。** (*Nǐ yīnggāi zǎodiǎnr shuìjiào.*) places **早点儿** before **睡觉** after the modal **应该** ('should'). The distractors advise eating more fast food, avoiding warm water, and skipping brushing teeth.",
+      },
+      {
+        id: "illness-m6-q05",
+        kind: "mcq",
+        difficulty: "warmup",
+        guideRef: "sick-leave-note",
+        question: "In a school sick-leave passage, who is a **班主任** (*bānzhǔrèn*)?",
+        options: [
+          "The clinic receptionist",
+          "Your form tutor / homeroom teacher",
+          "A hospital pharmacist",
+          "The school football coach",
+        ],
+        answerIndex: 1,
+        hints: ["班 means 'class' (as in 八年级一班), and 主任 means 'person in charge'."],
+        explanation:
+          "**班主任** (*bānzhǔrèn*) means your form tutor or homeroom teacher — the teacher to whom students hand in their **请假条** (sick-leave note). Don't mix it up with clinic staff like **护士** (nurse) or **医生** (doctor).",
+      },
+      {
+        id: "illness-m6-q06",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "body-parts",
+        question: "Read: **我的书包太重了，每天背着去学校，现在背和肩膀都很疼。** Which two body parts ache because of the heavy schoolbag?",
+        options: [
+          "Back and shoulders",
+          "Neck and knees",
+          "Arms and fingers",
+          "Stomach and throat",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Notice 背 appears twice: first as the verb bēi ('carry on the back'), then as the body-part noun bèi!",
+          "肩膀 (jiānbǎng) sits right next to the neck and carries schoolbag straps.",
+        ],
+        explanation:
+          "**背和肩膀都很疼** means 'both my back (**背** *bèi*) and shoulders (**肩膀** *jiānbǎng*) really hurt' from carrying (**背着** *bēi zhe*) a heavy schoolbag every day. Misreading the body-part noun **背** or mixing **肩膀** with **脖子** (neck) is a frequent trap.",
+      },
+      {
+        id: "illness-m6-q07",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "body-parts",
+        question: "Which Mandarin sentence translates **'My puppy has two big ears and four short legs'** with 100% accurate numbers and classifiers?",
+        options: [
+          "我的小狗有二只大耳朵和四个短腿。",
+          "我的小狗有两双大耳朵和四张短腿。",
+          "我的小狗有两个大耳朵和四只短腿。",
+          "我的小狗有两只大耳朵和四条短腿。",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Use 两 (NEVER 二) before measure words, and 只 for individual ears.",
+          "Remember which classifier pairs with long limbs like legs (腿)!",
+        ],
+        explanation:
+          "**我的小狗有两只大耳朵和四条短腿。** uses **两只** for two ears (one-of-a-pair classifier **只** + **两**) and **四条** for four legs (long-flexible classifier **条**). Writing **二只**, overusing **个**, or putting **张** before **腿** breaks classifier rules.",
+      },
+      {
+        id: "illness-m6-q08",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "symptoms-illness",
+        question: "In Singapore's hot tropical climate, practitioners at Chinatown TCM halls (**中药行**) often talk about **上火** (*shànghuǒ*). What condition does it describe?",
+        options: [
+          "Catching frostbite in winter snow",
+          "Breaking an arm during rugby",
+          "'Heatiness' causing sore throats and mouth ulcers",
+          "Feeling too sleepy after herbal soup",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Look at the character 火 (huǒ, fire/heat) inside 上火!",
+          "In Singapore, eating too much fried food in hot weather triggers this classic throat complaint.",
+        ],
+        explanation:
+          "**上火** (*shànghuǒ*, literally 'rising fire / heatiness') is an everyday TCM concept in Singapore associated with sore throats, inflamed gums, and mouth ulcers during hot weather. Don't read **火** literally as a physical burn or fever thermometer reading.",
+      },
+      {
+        id: "illness-m6-q09",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "symptoms-illness",
+        question: "Read: **今天下午游泳以后，弟弟的耳朵不舒服，而且晚上有点儿头疼。** When did little brother's ears start feeling uncomfortable?",
+        options: [
+          "Before breakfast this morning",
+          "After swimming this afternoon",
+          "After eating spicy noodles last night",
+          "During football training yesterday morning",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Check the time phrase at the start: 今天下午 = this afternoon.",
+          "游泳以后 = after swimming!",
+        ],
+        explanation:
+          "**今天下午游泳以后，弟弟的耳朵不舒服** states clearly that little brother's ears felt uncomfortable **after swimming this afternoon** — while his slight headache (**有点儿头疼**) came later in the evening (**晚上**). Watch out not to swap **以后** (after) with **以前** (before).",
+      },
+      {
+        id: "illness-m6-q10",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "at-the-clinic",
+        question: "Compare **吃药** (*chī yào*) and **喝中药** (*hē zhōngyào*). Why does **中药** frequently pair with **喝** (*hē*, drink) instead of **吃**?",
+        options: [
+          "Because 中药 is only prescribed to doctors, never to patients",
+          "Because 喝 always means 'collect from the pharmacy'",
+          "Because 吃 cannot be used with any Chinese word containing 药",
+          "Because traditional Chinese herbal remedies are often brewed as a liquid drink, whereas tablets use 吃药",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Think about the physical form of traditional herbal decoctions brewed in a clay pot vs solid pills/tablets!",
+          "喝 means 'to drink' liquids.",
+        ],
+        explanation:
+          "Solid pills and general medicine take **吃药** (*chī yào*), whereas traditional Chinese herbal decoctions brewed as liquid soup/tea naturally take **喝中药** (*hē zhōngyào*). A trap is thinking **吃药** is forbidden or confusing **喝** with **拿药** (collecting medicine).",
+      },
+      {
+        id: "illness-m6-q11",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "at-the-clinic",
+        question: "Read this clinic sequence: **今天上午我先去护士台量体温，然后王医生帮我检查了嗓子，最后我去药房拿了药回家。** What happened **second**?",
+        options: [
+          "Dr Wang examined the patient's throat",
+          "The patient had their temperature taken at the nurse's station",
+          "The patient collected their medicine at the pharmacy",
+          "The patient took two tablets with warm water at home",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Track the three sequence markers: 先 (first) → 然后 (then/second) → 最后 (finally/third).",
+          "Read the clause directly after 然后!",
+        ],
+        explanation:
+          "Following **先…然后…最后…**, step 1 was measuring temperature (**先去护士台量体温**), step 2 was Dr Wang examining the throat (**然后王医生帮我检查了嗓子**), and step 3 was collecting medicine at the pharmacy (**最后我去药房拿了药回家**). Mixing up the first and middle clauses is a common skimming trap.",
+      },
+      {
+        id: "illness-m6-q12",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "modal-advice",
+        question: "Dr Lim tells a recovered student: **“你的病好了，以后不用吃这种药了，不过平时要少吃快餐，多吃蔬菜水果。”** What does Dr Lim say about the medicine?",
+        options: [
+          "The student must double the dose after meals",
+          "The student is allergic to this medicine and must never touch it",
+          "The student no longer needs to take this medicine because they have recovered",
+          "The student should take this medicine together with fast food",
+        ],
+        answerIndex: 2,
+        hints: [
+          "你的病好了 = your illness is cured / you've recovered.",
+          "不用…了 = no longer need to…!",
+        ],
+        explanation:
+          "**你的病好了，以后不用吃这种药了** uses **不用…了** ('no longer need to') to tell the recovered patient they can stop taking the medicine, while advising healthier everyday eating (**少吃快餐，多吃蔬菜水果**). Confusing **不用** ('no need') with **千万别** ('strictly forbidden due to danger') misses the nuance.",
+      },
+      {
+        id: "illness-m6-q13",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "modal-advice",
+        question: "Which pair correctly contrasts a **DO** and a **DON'T** for someone with a sore throat (**嗓子疼**)?",
+        options: [
+          "多喝冰水 vs 别喝温水",
+          "多喝温水 vs 别喝冰水",
+          "喝水多 vs 没喝冰水",
+          "少喝温水 vs 多吃糖",
+        ],
+        answerIndex: 1,
+        hints: [
+          "For a sore throat, warm water (温水) helps while iced water (冰水) irritates it!",
+          "Check grammar too: pre-verbal 多 + Verb and imperative 别 + Verb (not past negator 没).",
+        ],
+        explanation:
+          "**多喝温水** ('drink more warm water') vs **别喝冰水** ('don't drink iced water') pairs both culturally accurate health advice and exact Mandarin grammar. **喝水多** puts **多** in the wrong position, and **没喝冰水** describes a past non-event ('didn't drink iced water') instead of a warning.",
+      },
+      {
+        id: "illness-m6-q14",
+        kind: "mcq",
+        difficulty: "core",
+        guideRef: "sick-leave-note",
+        question: "Read the ending of an IGCSE article: **虽然我今天有一点儿累，但是能照顾生病的妈妈，我心里非常开心。** How does the writer feel?",
+        options: [
+          "Too exhausted to help look after Mum",
+          "Upset because Mum had to stay at the hospital",
+          "A little tired, yet very happy to be able to care for Mum",
+          "Worried because they missed football practice",
+        ],
+        answerIndex: 2,
+        hints: [
+          "虽然…但是… means 'although… yet/but…'.",
+          "照顾 (zhàogù) = look after / care for; 开心 = happy.",
+        ],
+        explanation:
+          "**虽然…但是…** links two contrasting feelings: **有一点儿累** (a little tired) vs **心里非常开心** (very happy in my heart) to care for Mum (**照顾生病的妈妈**). Reading only the first clause (**累**) misses the main positive point after **但是**!",
+      },
+      {
+        id: "illness-m6-q15",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "body-parts",
+        question: "Why is **头** pronounced with a **neutral tone** in **舌头** (*shétou*, tongue), whereas **头** (*tóu*, head) has a full 2nd tone?",
+        options: [
+          "In 舌头, 头 works as an unstressed noun suffix rather than meaning 'head'",
+          "Because 舌头 is a verb rather than a noun",
+          "Because every character after a 2nd tone always loses its tone in Mandarin",
+          "Because 头 means 'head' only when written after 牙 or 嘴",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Compare 舌头 (*shétou*) with other everyday Mandarin nouns like 木头 (*mùtou*, wood) and 石头 (*shítou*, stone)!",
+          "Does a tongue literally have a 'head'?",
+        ],
+        explanation:
+          "In **舌头** (*shétou*, tongue) — just like **木头** (wood) or **石头** (stone) — **头** functions as an unstressed noun suffix, so it drops to a neutral tone rather than keeping 2nd tone *tóu* ('head'). Assuming all 2nd-tone characters turn neutral after another 2nd tone is false (e.g. **喉咙** *hóulóng* keeps both 2nd tones!).",
+      },
+      {
+        id: "illness-m6-q16",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "symptoms-illness",
+        question: "Read carefully: **昨天姐姐牙疼得很厉害，不敢吃冷的，也不敢吃甜的，所以爸爸今天上午带她去看牙医。** What did older sister avoid yesterday, and whom is she visiting today?",
+        options: [
+          "She avoided spicy and salty food, and is visiting a TCM doctor today",
+          "She avoided warm water and fruit, and is visiting Nurse Chen today",
+          "She avoided seafood and peanuts, and is visiting a hospital today",
+          "She avoided cold and sweet foods, and is visiting a dentist today",
+        ],
+        answerIndex: 3,
+        hints: [
+          "冷的 = cold things; 甜的 = sweet things; 不敢吃 = didn't dare eat.",
+          "牙医 (yáyī) = tooth (牙) + doctor (医)!",
+        ],
+        explanation:
+          "Because her toothache was severe (**牙疼得很厉害**), older sister dared not eat cold things (**冷的**) or sweet things (**甜的**), so Dad took her to see the **dentist** (**牙医** *yáyī*) this morning. A distractor trap is confusing **牙医** (dentist) with **中医** (TCM doctor).",
+      },
+      {
+        id: "illness-m6-q17",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "at-the-clinic",
+        question: "Read the opening hours of a Singapore polyclinic (**综合诊所**):\n- **星期一至星期五：上午 8:00–12:30，下午 2:00–4:30**\n- **星期六：上午 8:00–12:30（下午休息）**\n- **星期日及公共假期：全天休息**\nGrandpa arrives for a check-up on **Tuesday at 1:15 p.m. (星期二下午一点一刻)**. What will he find?",
+        options: [
+          "The polyclinic is open right away for afternoon consultations",
+          "The polyclinic is closed for the rest of Tuesday",
+          "The polyclinic is on its lunch break and reopens at 2:00 p.m.",
+          "The polyclinic only sees patients on Sunday afternoons",
+        ],
+        answerIndex: 2,
+        hints: [
+          "星期二 (Tuesday) falls within 星期一至星期五 (Monday to Friday).",
+          "Check the exact gap between 上午 8:00–12:30 and 下午 2:00–4:30: where does 一点一刻 (1:15 p.m.) land?",
+        ],
+        explanation:
+          "**一点一刻** means 1:15 p.m. On weekdays (**星期一至星期五**), morning hours end at 12:30 p.m. and afternoon hours start at 2:00 p.m., so at 1:15 p.m. Grandpa arrives during the lunch break and must wait until 2:00 p.m. Misreading **一刻** (15 minutes) or overlooking the 12:30–2:00 gap are classic exam traps!",
+      },
+      {
+        id: "illness-m6-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "modal-advice",
+        question: "Spot the **ONLY** sentence with **ZERO** grammar errors (check past negation, STPV word order, and pre-verbal **多**).",
+        options: [
+          "昨天我没去了踢足球，因为医生说发烧的时候应该在家多休息。",
+          "昨天我没去踢足球，因为医生说发烧的时候应该在家多休息。",
+          "昨天我没去踢足球，因为医生说发烧的时候应该休息多在家。",
+          "我没去踢足球昨天，因为医生说我有发烧的时候应该在家多休息。",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Eliminate any option that combines 没 with 了 (*没去了*), inserts 有 before 发烧, puts time at the end, or puts 多 after 休息!",
+          "Verify Place (在家) sits BEFORE Verb (多休息).",
+        ],
+        explanation:
+          "**昨天我没去踢足球，因为医生说发烧的时候应该在家多休息。** nails every rule at once: past negation **没去** (without **了**), time **昨天** up front, place **在家** before the verb, pre-verbal **多休息**, and direct verb **发烧** (without **有**). Each distractor breaks one or more of those exact rules.",
+      },
+      {
+        id: "illness-m6-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "sick-leave-note",
+        question: "Read this sick-leave message to Teacher Chen:\n**陈老师，您好！因为我昨天晚上突然肚子疼，今天上午爸爸带我去诊所看病。医生给我开了病假单，让我今天在家休息一天，所以我明天才能回学校上课。**\nIf the student can return to school on **Friday (星期五)**, when did their stomach-ache start?",
+        options: [
+          "Wednesday evening (星期三晚上)",
+          "Thursday evening (星期四晚上)",
+          "Tuesday evening (星期二晚上)",
+          "Friday morning (星期五上午)",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Work backwards step by step! If 明天 (tomorrow, return to school) is Friday (星期五), what day is 今天 (today)?",
+          "Now step back one more day from today to find 昨天晚上 (yesterday evening)!",
+        ],
+        explanation:
+          "The student returns to school **tomorrow** (**明天**) = Friday (**星期五**), which means **today** (**今天**) is Thursday (**星期四**). Therefore **昨天晚上** (yesterday evening, when the stomach-ache began) was **Wednesday evening** (**星期三晚上**)! Answering Thursday evening forgets to step back from today to yesterday.",
+      },
+      {
+        id: "illness-m6-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        guideRef: "sick-leave-note",
+        question: "Which sentence combines **ALL THREE** ideas into smooth, error-free IGCSE Mandarin: (1) caught a cold because mall air-con was too cold; (2) not only coughing but also feverish; (3) asking Teacher Wang for one day's sick leave?",
+        options: [
+          "老师王，你好！因为商场空调太冷，我有感冒了，不但咳嗽，而且发烧，所以想向你请一天病假。",
+          "王老师，您好！因为商场空调太冷，我感冒了，不但咳嗽，但是发烧，所以想向您请假一天病。",
+          "王老师，您好！虽然商场空调太冷，所以我感冒了，不但咳嗽，而且发烧，想向您请一天病假。",
+          "王老师，您好！因为商场空调太冷，我感冒了，不但咳嗽，而且发烧，所以想向您请一天病假。",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Check four things: surname before title + 您 (王老师，您好), no 有 before 感冒, paired connectors (因为…所以… and 不但…而且…), and separable 请一天病假!",
+          "Eliminate any option that mixes 虽然…所以… or 不但…但是…!",
+        ],
+        explanation:
+          "**王老师，您好！因为商场空调太冷，我感冒了，不但咳嗽，而且发烧，所以想向您请一天病假。** passes every IGCSE accuracy check: respectful **王老师，您好**, verb **感冒了** without **有**, properly matched **因为…所以…** and **不但…而且…**, and separable **向您请一天病假**. Every distractor falls into a high-frequency IGCSE trap.",
       },
     ],
   },

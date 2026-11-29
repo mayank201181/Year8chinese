@@ -350,4 +350,345 @@ export const morePapers: Paper[] = [
       },
     ],
   },
+
+  {
+    id: "seasons-p4",
+    title: "Seasons Practice Paper 4 — Written Translation, Error Surgery & IGCSE Composition",
+    questions: [
+      {
+        id: "seasons-p4-q01",
+        kind: "written",
+        difficulty: "warmup",
+        guideRef: "four-seasons",
+        marks: 2,
+        question:
+          "**Describe & Upgrade (2 marks):**\nWrite **two** natural Simplified Chinese sentences describing **spring** (**春天**) and **autumn** (**秋天**) in Beijing. Include the core feeling adjectives (**暖和** and **凉快**) AND upgrade at least one sentence with a 4-character idiom (**春暖花开** or **秋高气爽**).",
+        hints: [
+          "For spring, pair **北京的春天** with **很暖和** and **春暖花开** (spring is warm and flowers bloom).",
+          "For autumn, pair **北京的秋天** with **不冷也不热**, **非常凉快**, and **秋高气爽** (clear skies and crisp air).",
+        ],
+        modelAnswer:
+          "1. 北京的春天非常暖和，春暖花开，常常下小雨。 (Běijīng de chūntiān fēicháng nuǎnhuo, chūn nuǎn huā kāi, chángcháng xià xiǎoyǔ.)\n2. 北京的秋天不冷也不热，非常凉快，秋高气爽。 (Běijīng de qiūtiān bù lěng yě bú rè, fēicháng liángkuai, qiū gāo qì shuǎng.)",
+        markScheme: [
+          {
+            point: "Accurately describes spring in Beijing using 春天 + 暖和 (and/or 春暖花开).",
+            keywords: ["春天", "暖和", "春暖花开", "chūntiān", "nuǎnhuo", "spring", "warm"],
+          },
+          {
+            point: "Accurately describes autumn in Beijing using 秋天 + 凉快 (and/or 秋高气爽 / 不冷也不热).",
+            keywords: ["秋天", "凉快", "秋高气爽", "不冷也不热", "qiūtiān", "liángkuai", "autumn", "cool"],
+          },
+        ],
+        commonError:
+          "Swapping **暖和** (spring warmth) and **凉快** (autumn coolness), or accidentally inserting **天** into a 4-character idiom (*春天暖花开* instead of **春暖花开**).",
+      },
+      {
+        id: "seasons-p4-q02",
+        kind: "written",
+        difficulty: "warmup",
+        guideRef: "clothing-chuan-dai",
+        marks: 2,
+        question:
+          "**Explain the Grammar Rules (2 marks):**\nA younger student keeps writing *一双裤子* and *穿帽子*. In clear English (with correct Mandarin examples), explain:\n1. Why trousers take **条** (*tiáo*) instead of **双** (*shuāng*).\n2. Why hats take **戴** (*dài*) instead of **穿** (*chuān*).",
+        hints: [
+          "Compare the physical shape of trousers (ONE sewn garment) against shoes or socks (TWO separate matching pieces).",
+          "Compare the literal core idea of **穿** (passing limbs through an opening into clothes/footwear) against **戴** (perching or clipping an accessory onto the head, face, neck, hands or wrist).",
+        ],
+        modelAnswer:
+          "1. Although English says 'a pair of trousers', Mandarin reserves **双** (*shuāng*) strictly for TWO physically separate items (like **一双鞋** or **一双袜子**). Trousers are sewn into ONE long, flexible garment, so they take **条** (*tiáo*): **一条裤子** (*yì tiáo kùzi*).\n2. **穿** (*chuān*, literally passing limbs through an opening) is for core clothing and footwear (**穿衬衫、穿运动鞋**), whereas **戴** (*dài*) is for accessories perched on the head, face, neck, hands or wrist — so hats take **戴** and **顶**: **戴一顶帽子** (*dài yì dǐng màozi*).",
+        markScheme: [
+          {
+            point: "Explains that 双 requires two separate pieces while trousers are one connected long garment taking 条, with a correct Mandarin example (一条裤子 / 一条牛仔裤).",
+            keywords: ["条", "双", "一条裤子", "一条牛仔裤", "tiáo", "shuāng", "separate", "one", "long"],
+          },
+          {
+            point: "Explains 穿 (core garments/footwear through an opening) vs 戴 (accessories on head/face/neck/hands/wrist), with a correct Mandarin example (戴帽子 / 戴一顶帽子).",
+            keywords: ["穿", "戴", "戴帽子", "戴一顶帽子", "chuān", "dài", "accessory", "accessories", "head"],
+          },
+        ],
+        commonError:
+          "Claiming **穿** is only for tops and **戴** is for shoes/socks — remember footwear and socks (**运动鞋、皮鞋、袜子**) ALWAYS take **穿**!",
+      },
+      {
+        id: "seasons-p4-q03",
+        kind: "written",
+        difficulty: "core",
+        guideRef: "singapore-vs-beijing",
+        marks: 3,
+        question:
+          "**Climate Comparison Translation (3 marks):**\nTranslate all **three** sentences into accurate Simplified Chinese:\n1. Singapore is like summer all year round, with neither winter nor autumn.\n2. Beijing's summer is just as hot as Singapore's.\n3. London's climate is very different from Singapore's.",
+        hints: [
+          "Sentence 1: pair **一年四季如夏** with **没有冬天，也没有秋天** (never *不有*!).",
+          "Sentences 2 & 3: use **A + 跟 + B + 一样热** and **A + 跟 + B + 很不一样** — NEVER use **比** with **一样 / 不一样**!",
+        ],
+        modelAnswer:
+          "1. 新加坡一年四季如夏，没有冬天，也没有秋天。 (Xīnjiāpō yìnián sìjì rú xià, méiyǒu dōngtiān, yě méiyǒu qiūtiān.)\n2. 北京的夏天跟新加坡一样热。 (Běijīng de xiàtiān gēn Xīnjiāpō yíyàng rè.)\n3. 伦敦的气候跟新加坡很不一样。 (Lúndūn de qìhòu gēn Xīnjiāpō hěn bù yíyàng.)",
+        markScheme: [
+          {
+            point: "Translates Sentence 1 cleanly with 一年四季如夏 (or 一年四季都很热) and 没有冬天，也没有秋天.",
+            keywords: ["新加坡", "四季如夏", "没有冬天", "没有秋天", "sìjì rú xià", "méiyǒu"],
+          },
+          {
+            point: "Translates Sentence 2 using A 跟/和 B 一样热 (no 比).",
+            keywords: ["北京", "夏天", "跟", "和", "一样热", "yíyàng rè"],
+          },
+          {
+            point: "Translates Sentence 3 using 伦敦的气候跟/和新加坡很不一样 (no 比).",
+            keywords: ["伦敦", "气候", "跟", "和", "很不一样", "不一样", "qìhòu", "bù yíyàng"],
+          },
+        ],
+        commonError:
+          "Mixing **比** into equality/difference frames (*北京的夏天比新加坡一样热* or *伦敦的气候比新加坡不一样*), or writing *不有冬天* instead of **没有冬天**.",
+      },
+      {
+        id: "seasons-p4-q04",
+        kind: "written",
+        difficulty: "core",
+        guideRef: "clothing-chuan-dai",
+        marks: 3,
+        question:
+          "**Describe Two Winter Outfits (3 marks):**\nWrite **two** complete Simplified Chinese sentences describing what Dad and Older Sister wear in winter. Include **穿**, **戴**, two-character colours with **的**, and exact classifiers:\n- **爸爸 (Dad):** a black overcoat, a white shirt, and a black wristwatch.\n- **姐姐 (Older sister):** a red jumper, a pair of blue jeans, and a yellow scarf.",
+        hints: [
+          "Group each person's **穿** items first (**一件黑色的大衣、一件白色的衬衫**; **一件红色的毛衣、一条蓝色的牛仔裤**).",
+          "Switch verb to **戴** for the wristwatch (**一块黑色的手表** or **一只…**) and the scarf (**一条黄色的围巾**)!",
+        ],
+        modelAnswer:
+          "1. 冬天爸爸穿一件黑色的大衣和一件白色的衬衫，戴一块黑色的手表。 (Dōngtiān bàba chuān yí jiàn hēisè de dàyī hé yí jiàn báisè de chènshān, dài yí kuài hēisè de shǒubiǎo.)\n2. 冬天姐姐穿一件红色的毛衣和一条蓝色的牛仔裤，戴一条黄色的围巾。 (Dōngtiān jiějie chuān yí jiàn hóngsè de máoyī hé yì tiáo lánsè de niúzǎikù, dài yì tiáo huángsè de wéijīn.)",
+        markScheme: [
+          {
+            point: "Accurately renders Dad's core garments using 穿, 件, colours + 的 (一件黑色的大衣、一件白色的衬衫).",
+            keywords: ["爸爸", "穿", "件", "黑色的", "大衣", "白色的", "衬衫", "dàyī", "chènshān"],
+          },
+          {
+            point: "Accurately renders Sister's core garments using 穿, 件 for 毛衣 and 条 (NOT 双) for 牛仔裤 with colours + 的.",
+            keywords: ["姐姐", "穿", "件", "红色的", "毛衣", "条", "蓝色的", "牛仔裤", "máoyī", "niúzǎikù"],
+          },
+          {
+            point: "Switches cleanly to 戴 for both accessories with accurate classifiers (一块/一只黑色的手表 and 一条黄色的围巾).",
+            keywords: ["戴", "块", "只", "手表", "条", "黄色的", "围巾", "shǒubiǎo", "wéijīn"],
+          },
+        ],
+        commonError:
+          "Keeping **穿** for the watch and scarf (*穿手表 / 穿围巾*), writing *一双蓝色的牛仔裤*, or forgetting **的** after two-character colours (*黑色大衣*).",
+      },
+      {
+        id: "seasons-p4-q05",
+        kind: "written",
+        difficulty: "core",
+        guideRef: "seasonal-activities",
+        marks: 3,
+        question:
+          "**Error Surgery — Find & Fix 3 Traps (3 marks):**\nA Year 8 student wrote the travel note below, which contains **THREE** serious grammar/vocabulary errors. Rewrite the full paragraph in 100% accurate Simplified Chinese:\n> *下个星期我们全家去哈尔滨旅行，我正在收拾行李箱。我穿了一件羽绒服在行李箱里，因为哈尔滨比新加坡很冷。到了哈尔滨，我们去滑雪在十二月！*",
+        hints: [
+          "Error 1: Are you *wearing* (**穿**) a puffer jacket inside a suitcase, or *packing/bringing* (**带**) it?",
+          "Errors 2 & 3: Check the **比** clause for an illegal **很**, and check STPV word order in the final sentence (**十二月** time phrase belongs BEFORE the verb!).",
+        ],
+        modelAnswer:
+          "下个星期我们全家去哈尔滨旅行，我正在收拾行李箱。我在行李箱里带了一件羽绒服，因为哈尔滨比新加坡冷得多。十二月到了哈尔滨，我们去滑雪！（或：到了哈尔滨以后，十二月我们一起去滑雪！）",
+        markScheme: [
+          {
+            point: "Replaces 穿…在行李箱里 with 带 (我在行李箱里带了一件羽绒服 / 我带了一件羽绒服) — packing takes 带, not 穿.",
+            keywords: ["带", "行李箱", "羽绒服", "dài", "pack", "bring"],
+          },
+          {
+            point: "Removes illegal 很 from the 比 clause and upgrades cleanly (哈尔滨比新加坡冷得多 / 冷).",
+            keywords: ["比", "冷得多", "比新加坡冷", "lěng de duō", "no 很"],
+          },
+          {
+            point: "Fixes STPV word order by placing the time phrase 十二月 BEFORE the verb 去滑雪 (十二月我们去滑雪).",
+            keywords: ["十二月", "去滑雪", "滑雪", "stpv", "shí'èryuè", "huá xuě"],
+          },
+        ],
+        commonError:
+          "Correcting **比新加坡很冷** while overlooking **在十二月** stuck at the end of the sentence, or swapping **穿** to **戴** (wear accessory) instead of **带** (pack in luggage).",
+      },
+      {
+        id: "seasons-p4-q06",
+        kind: "written",
+        difficulty: "core",
+        guideRef: "four-seasons",
+        marks: 4,
+        question:
+          "**IGCSE Speaking Role-Play Script — 《四季与气候》 (4 marks):**\nWrite a natural **4-line Mandarin dialogue** between **小明** (from Singapore) and **安娜** (from Beijing) covering all four turns:\n1. **小明** asks which season Anna likes best and why.\n2. **安娜** answers **秋天**, using **不冷也不热** and **秋高气爽** plus one autumn activity.\n3. **安娜** asks Xiaoming what Singapore's climate is like.\n4. **小明** explains Singapore is **一年四季都很热 / 又热又潮湿**, and adds one local activity or indoor air-conditioning tip!",
+        hints: [
+          "Turn 1 uses the exact question frame **你最喜欢哪个季节？为什么？**; Turn 2 uses **我最喜欢秋天，因为秋天不冷也不热，秋高气爽，可以去爬山、看红叶**.",
+          "Turn 4: make sure **都** sits AFTER **一年四季** (**新加坡一年四季都很热**), then mention **去圣淘沙游泳 / 吃冰淇淋** or **电影院里空调很冷，要带外套**!",
+        ],
+        modelAnswer:
+          "小明：安娜，你最喜欢哪个季节？为什么？\n安娜：我最喜欢秋天，因为北京的秋天不冷也不热，秋高气爽，我常常跟家人去香山爬山、看红叶。新加坡的气候怎么样？\n小明：新加坡的气候跟北京很不一样，我们这里没有冬天，一年四季都很热、又热又潮湿！不过天气热的时候我可以去圣淘沙游泳、吃冰淇淋；去电影院的时候因为空调太冷，我们还要带一件外套呢！",
+        markScheme: [
+          {
+            point: "Turn 1 asks accurately for favourite season and reason (你最喜欢哪个季节？为什么？).",
+            keywords: ["最喜欢", "哪个季节", "为什么", "jìjié", "wèishénme"],
+          },
+          {
+            point: "Turn 2 chooses 秋天 and justifies it using 不冷也不热, 秋高气爽, and a fitting autumn activity (爬山 / 看红叶 / 骑自行车).",
+            keywords: ["秋天", "不冷也不热", "秋高气爽", "爬山", "看红叶", "骑自行车", "qiūtiān"],
+          },
+          {
+            point: "Turn 3 asks naturally about Singapore's climate (新加坡的气候怎么样 / 新加坡有冬天吗).",
+            keywords: ["新加坡", "气候", "怎么样", "qìhòu"],
+          },
+          {
+            point: "Turn 4 describes Singapore accurately with 一年四季都很热 / 又热又潮湿 (correct 都 placement) plus a realistic summer activity or air-con jacket tip.",
+            keywords: ["一年四季都很热", "又热又潮湿", "四季如夏", "游泳", "冰淇淋", "外套", "空调"],
+          },
+        ],
+        commonError:
+          "Writing *新加坡都一年四季很热* (placing **都** before **一年四季**) or asking *你的最喜欢季节是什么* without **的** after **最喜欢**.",
+      },
+      {
+        id: "seasons-p4-q07",
+        kind: "written",
+        difficulty: "core",
+        guideRef: "seasonal-activities",
+        marks: 4,
+        question:
+          "**Suitcase Contrast — Twin June Holidays (约50–70字, 4 marks):**\nIn **六月** (June), your two cousins fly out of Singapore on the same day: **表哥** flies to **北京** (35°C, blazing summer) while **表姐** flies to **悉尼** (Sydney, 9°C Southern Hemisphere winter). Write a short Mandarin paragraph comparing:\n1. The opposite June seasons/weather in Beijing and Sydney.\n2. What **表哥** should pack (**带**) and wear (**穿 / 戴**) in Beijing.\n3. What **表姐** should pack (**带**) and wear (**穿 / 戴**) in Sydney.\n4. One fitting activity for at least one cousin (using accurate STPV order and classifiers).",
+        hints: [
+          "Open with **六月北京是夏天，非常炎热；可是悉尼是冬天，很冷** (highlighting the hemisphere contrast!).",
+          "Use **带** for packing the suitcase (**收拾行李箱**), then match **穿** (**T恤衫 / 短裤 / 毛衣 / 大衣 / 运动鞋**) and **戴** (**太阳镜 / 帽子 / 围巾**) with exact classifiers (**件 / 条 / 双 / 顶 / 副**).",
+        ],
+        modelAnswer:
+          "六月放假的时候，表哥去北京旅行，表姐去悉尼旅行，两个地方的天气很不一样！六月北京是夏天，非常炎热，跟新加坡一样热，所以表哥行李箱里带了三件T恤衫、两条短裤和一副太阳镜，打算去公园吃冰淇淋。可是六月悉尼是冬天，比新加坡冷得多，所以表姐带了一件大衣、一件毛衣、两条牛仔裤和一条围巾，穿暖和以后去海边散步！",
+        markScheme: [
+          {
+            point: "Clearly contrasts June summer heat in Beijing (夏天 / 炎热) with June winter chill in Sydney (冬天 / 冷).",
+            keywords: ["六月", "北京", "夏天", "炎热", "悉尼", "冬天", "冷", "summer", "winter"],
+          },
+          {
+            point: "Lists sensible summer clothes/accessories for Beijing using 带 / 穿 / 戴 and accurate classifiers (件 / 条 / 副).",
+            keywords: ["带", "t恤衫", "短裤", "太阳镜", "帽子", "凉鞋", "泳衣", "件", "条", "副"],
+          },
+          {
+            point: "Lists sensible winter clothes/accessories for Sydney using 带 / 穿 / 戴 and accurate classifiers (件 / 条 / 双 / 顶).",
+            keywords: ["毛衣", "大衣", "外套", "羽绒服", "牛仔裤", "围巾", "手套", "靴子", "戴"],
+          },
+          {
+            point: "Includes at least one logical seasonal activity in clean STPV order.",
+            keywords: ["游泳", "吃冰淇淋", "散步", "看风景", "滑雪", "公园", "海边"],
+          },
+        ],
+        commonError:
+          "Assuming June is summer everywhere (packing shorts for Sydney!), or forgetting to use **条** for **短裤 / 牛仔裤 / 围巾**.",
+      },
+      {
+        id: "seasons-p4-q08",
+        kind: "written",
+        difficulty: "challenge",
+        guideRef: "singapore-vs-beijing",
+        marks: 4,
+        question:
+          "**Weather Bulletin Reading & Synthesis (4 marks):**\nRead this December broadcast carefully and answer ALL FOUR questions:\n> **大家好！今天是十二月二十号。新加坡今天三十二度，下午会下大雨，又热又潮湿；昆明今天二十度，晴天，四季如春；北京今天零下五度，十分寒冷、干燥，晚上可能下雪。**\n1. Why should someone going out in Singapore this afternoon pack **一把雨伞**?\n2. Which city matches **四季如春**, and what is its temperature today?\n3. Name **two** climate/weather adjectives describing Beijing today (in English or Mandarin).\n4. Write **ONE** 100% grammatical Mandarin **比** sentence comparing Beijing's temperature with Singapore's today.",
+        hints: [
+          "Scan the broadcast carefully for **下午会下大雨** (afternoon heavy rain), **二十度** (20°C), and **寒冷、干燥** (freezing cold, dry).",
+          "For Q4, write **今天北京比新加坡冷得多** or calculate the exact gap: 32 − (−5) = **三十七度** (**今天北京比新加坡冷三十七度**), with NO **很**!",
+        ],
+        modelAnswer:
+          "1. Because it will rain heavily in Singapore this afternoon (**下午会下大雨**).\n2. **昆明** (*Kunming*) matches **四季如春** (*like spring all year*), and today it is **20°C** (**二十度**).\n3. Freezing/bitterly cold (**寒冷** *hánlěng*) and dry (**干燥** *gānzào*).\n4. **今天北京比新加坡冷得多。** *(Or exact: **今天北京比新加坡冷三十七度。**)*",
+        markScheme: [
+          {
+            point: "Q1: Identifies heavy afternoon rain in Singapore (下午会下大雨 / heavy rain this afternoon).",
+            keywords: ["大雨", "下雨", "下午", "rain", "heavy rain", "downpour"],
+          },
+          {
+            point: "Q2: Identifies Kunming (昆明) AND 20°C (二十度 / 20).",
+            keywords: ["昆明", "kunming", "kūnmíng", "二十度", "20"],
+          },
+          {
+            point: "Q3: Gives BOTH adjectives for Beijing: 寒冷 (freezing/bitterly cold) AND 干燥 (dry).",
+            keywords: ["寒冷", "干燥", "hánlěng", "gānzào", "cold", "freezing", "dry"],
+          },
+          {
+            point: "Q4: Writes an accurate Mandarin 比 sentence comparing Beijing and Singapore with NO 很 (e.g. 今天北京比新加坡冷得多 / 今天新加坡比北京热得多).",
+            keywords: ["比", "冷得多", "热得多", "冷三十七度", "冷", "热", "bǐ"],
+          },
+        ],
+        commonError:
+          "Writing *今天北京比新加坡很冷* in Q4 (inserting illegal **很** with **比**), or miscalculating 32°C vs −5°C as a 27°C gap instead of 37°C!",
+      },
+      {
+        id: "seasons-p4-q09",
+        kind: "written",
+        difficulty: "challenge",
+        guideRef: "describing-favourite-season",
+        marks: 5,
+        question:
+          "**IGCSE 0547 Guided Writing — Shopping on Orchard Road for a Ski Trip (约65–85字, 5 marks):**\nYour family plans to fly to **日本** (*Japan*) to ski in December, so today you went shopping on **乌节路** (*Orchard Road*). Write a diary entry or message in Simplified Chinese covering ALL FIVE points:\n1. Why you went to **乌节路** to buy winter clothes (mention Singapore has no winter and your December Japan ski plan).\n2. Describe trying on a winter garment using **不大不小，很合适** plus a colour + **的**.\n3. List at least **two garments** (**件 / 条 / 双**) and **one accessory** (**戴** + **顶 / 条 / 双 / 副**).\n4. Make one **比** comparison (e.g. warmth, thickness, or price — without **很**!).\n5. Close with a **虽然…，但是…** sentence reflecting on your shopping trip!",
+        hints: [
+          "Cover Points 1 & 2 with: **因为新加坡没有冬天，十二月我们全家打算去日本滑雪，所以我今天去乌节路买冬天的衣服。我试了一件红色的羽绒服，不大不小，很合适！**",
+          "For Points 3–5, add **一条蓝色的牛仔裤、一双靴子** plus **戴一顶帽子和一条围巾**, compare warmth with **羽绒服比毛衣暖和得多**, and finish with **虽然冬天的衣服有点儿贵，但是我非常高兴！**",
+        ],
+        modelAnswer:
+          "因为新加坡一年四季如夏，没有冬天，而今年十二月我们全家打算去日本滑雪，所以我今天跟妈妈一起去乌节路买冬天的衣服。在商店里，我先试了一件红色的羽绒服，不大不小，很合适！羽绒服比普通的外套暖和得多。我们还买了两条蓝色的牛仔裤、一双厚靴子，也买了冬天出门戴的一顶帽子、一条围巾和一双手套。虽然这些冬天的衣服有点儿贵，但是我很开心，真想快点儿去日本滑雪、堆雪人！",
+        markScheme: [
+          {
+            point: "Explains the trip to Orchard Road (乌节路) linked to Singapore's lack of winter and the December Japan ski plan.",
+            keywords: ["乌节路", "新加坡", "没有冬天", "十二月", "日本", "滑雪", "wūjiélù"],
+          },
+          {
+            point: "Describes trying on a coloured garment using 不大不小，很合适 and colour + 的.",
+            keywords: ["不大不小", "合适", "红色的", "蓝色的", "黑色的", "白色的", "héshì"],
+          },
+          {
+            point: "Accurately lists at least two core garments (件 / 条 / 双) and at least one accessory paired with 戴 (顶 / 条 / 双 / 副).",
+            keywords: ["戴", "羽绒服", "毛衣", "牛仔裤", "靴子", "帽子", "围巾", "手套", "件", "条", "双", "顶"],
+          },
+          {
+            point: "Includes an accurate 比 comparison without 很 (e.g. 羽绒服比外套暖和得多 / 日本的冬天比新加坡冷得多).",
+            keywords: ["比", "得多", "一点儿", "暖和", "冷", "贵", "bǐ"],
+          },
+          {
+            point: "Concludes with a fully paired 虽然…，但是/可是… sentence expressing personal feeling.",
+            keywords: ["虽然", "但是", "可是", "高兴", "开心", "喜欢", "suīrán", "dànshì"],
+          },
+        ],
+        commonError:
+          "Writing *虽然这些衣服很贵，所以我很开心* (mixing **虽然** with **所以** instead of **但是**), or omitting **的** in *一件红色羽绒服*.",
+      },
+      {
+        id: "seasons-p4-q10",
+        kind: "written",
+        difficulty: "challenge",
+        guideRef: "describing-favourite-season",
+        marks: 6,
+        question:
+          "**IGCSE 0547 Extended Creative Blog — 《如果新加坡有四季》 (*If Singapore Had Four Seasons*, 100–130 characters, 6 marks):**\nImagine waking up to discover Singapore suddenly has four distinct seasons (**四季分明**)! Write a creative Mandarin blog post covering:\n1. Contrast real Singapore (**一年四季都很热，从来不下雪**) with your imagined four-season Singapore.\n2. Describe **spring** and **autumn** using at least one 4-character idiom (**春暖花开 / 秋高气爽**) and matching activities (**去植物园野餐、看花 / 爬山、看红叶**).\n3. Describe your winter outfit using BOTH **穿** and **戴** with at least **three distinct classifiers** (**件 / 条 / 双 / 顶 / 副**).\n4. Include **如果…，就…** AND **虽然…，但是…** to share whether you truly wish Singapore's climate would change!",
+        hints: [
+          "Structure with the 4-Step Blueprint: Real SG (**一年四季如夏，每天穿T恤衫和短裤**) → Imagined Spring & Autumn (**春暖花开去植物园野餐；秋高气爽去爬山看红叶**) → Imagined Winter (**穿大衣/毛衣/牛仔裤/靴子，戴帽子/围巾/手套，去院子里堆雪人**) → Verdict!",
+          "Audit your draft before finishing: check **都** after **一年四季**, check **一条牛仔裤** (never *双*), check **戴** on accessories, and verify BOTH halves of **如果…就…** and **虽然…但是…**!",
+        ],
+        modelAnswer:
+          "大家知道，新加坡一年四季都很热，从来不下雪，所以我们每天只穿一件T恤衫、一条短裤和一双运动鞋。如果新加坡气候四季分明，生活就会很不一样！春天春暖花开，不冷也不热，我们全家可以去植物园野餐、看花；秋天秋高气爽，一点儿也不潮湿，最适合跟朋友一起骑自行车、看红叶。到了冬天，如果新加坡下大雪，我就穿一件红色的羽绒服、一条蓝色的牛仔裤和一双厚靴子，戴一顶帽子、一条围巾和一双手套，在公园里堆雪人！虽然我很想在新加坡看见真正的雪，但是冬天太冷了，出门穿那么多衣服不太方便，所以我还是更喜欢一年四季如夏的新加坡，放假的时候再去北京或者哈尔滨旅行滑雪吧！",
+        markScheme: [
+          {
+            point: "Contrasts real Singapore's tropical climate (一年四季都很热 / 四季如夏 / 从来不下雪) with imagined 四季分明.",
+            keywords: ["新加坡", "一年四季", "四季分明", "不下雪", "四季如夏", "sìjì fēnmíng"],
+          },
+          {
+            point: "Describes spring and/or autumn using at least one 4-character idiom (春暖花开 / 秋高气爽) and fitting activities.",
+            keywords: ["春暖花开", "秋高气爽", "野餐", "看花", "爬山", "看红叶", "骑自行车"],
+          },
+          {
+            point: "Contrasts 穿 (core garments & footwear) and 戴 (accessories) accurately in describing the winter outfit.",
+            keywords: ["穿", "戴", "羽绒服", "大衣", "毛衣", "靴子", "帽子", "围巾", "手套"],
+          },
+          {
+            point: "Uses at least three different clothing classifiers accurately (件 / 条 / 双 / 顶 / 副) without falling into 一双裤子.",
+            keywords: ["件", "条", "双", "顶", "副"],
+          },
+          {
+            point: "Uses 如果…，就… accurately to express conditional imagination/actions.",
+            keywords: ["如果", "就", "rúguǒ", "jiù"],
+          },
+          {
+            point: "Uses paired 虽然…，但是/可是… to deliver a thoughtful personal conclusion.",
+            keywords: ["虽然", "但是", "可是", "喜欢", "旅行", "滑雪", "suīrán", "dànshì"],
+          },
+        ],
+        commonError:
+          "Placing **就** before the subject (*如果下雪，就我穿羽绒服* instead of **我就穿羽绒服**), writing *戴靴子 / 穿围巾*, or leaving **虽然** without **但是 / 可是**.",
+      },
+    ],
+  },
 ];
