@@ -112,7 +112,7 @@ export const SITCOM_EPISODES: SitcomEpisode[] = [
     "topicShort": "Eating Out",
     "title": "Extra Spicy, Hold The Tears",
     "logline": "The family dines out at Uncle Seng's Sichuan-Singapore Noodle House, where Dad forgets to ask for 'not too spicy', learns all five Mandarin flavours through tears, and calls for the bill.",
-    "durationSec": 242,
+    "durationSec": 243,
     "src": "/videos/eating-out.mp4",
     "poster": "/videos/posters/eating-out.jpg"
   },
@@ -122,7 +122,7 @@ export const SITCOM_EPISODES: SitcomEpisode[] = [
     "topicShort": "Sentence Patterns",
     "title": "Time Before Place Before Dumplings",
     "logline": "Dad builds an English-ordered Frankenstein sentence, so Laoshi Mei turns the living room into a Lego grammar workshop for STPV word order, comparisons, and paired connectors.",
-    "durationSec": 279,
+    "durationSec": 282,
     "src": "/videos/sentence-patterns.mp4",
     "poster": "/videos/posters/sentence-patterns.jpg"
   },
