@@ -33,7 +33,7 @@ L("dad", "Let me try body part plus [[疼]]: [[我头疼，嗓子疼，肚子也
   board="[[我头疼，嗓子疼]] ✔")
 L("mum", "Let's check the thermometer — thirty-eight point five! [[你发烧了！你感冒了，还一直咳嗽！]] You have a fever! You caught a cold, and you keep coughing!", mood="shock", shot="close",
   board="[[发烧]] fever · [[感冒]] cold · [[咳嗽]] cough")
-L("laoshi", "Memorise that symptom trio! [[感冒]] catch a cold, [[发烧]] have a fever, and [[咳嗽]] cough! Time to go to the clinic: [[去医院看医生]]!", mood="teach", shot="close",
+L("laoshi", "Memorise that symptom trio! [[感冒]] catch a cold, [[发烧]] have a fever, and [[咳嗽]] cough! Time to go to the hospital: [[去医院看医生]]!", mood="teach", shot="close",
   board="[[生病了]] sick → [[去医院看医生]] see a doctor")
 
 # ---------------- ACT 2: SEEING THE DOCTOR & HEALTH ADVICE ----------------
@@ -42,7 +42,7 @@ sfx("chime")
 L("laoshi", "Welcome to Doctor Mei's clinic! [[请坐。你怎么了？]] Please sit down. What seems to be the matter?", mood="teach", shot="close", prop="tablet",
   boardClear=True, board="Doctor: [[你怎么了？]]  Patient: [[我感冒了，发烧、咳嗽。]]")
 L("dad", "[[医生，我生病了。我感冒了，头疼，还咳嗽。]] Doctor, I'm ill — I have a cold, a headache, and a cough.", mood="sad", shot="close")
-L("laoshi", "Now listen to the two superstar advice words! First, [[应该]] means should: [[你应该多喝水，多休息，早点睡觉！]] You should drink more warm water, rest more, and sleep early!", mood="teach", shot="close",
+L("laoshi", "Now listen to the two superstar advice words! First, [[应该]] means should: [[你应该多喝水，多休息，早点睡觉！]] You should drink more water, rest more, and sleep early!", mood="teach", shot="close",
   board="[[你应该多喝水、多休息]] = You should drink more water & rest")
 L("meimei", "And no more iced cendol! [[别喝冰水！]] Don't drink iced water!", mood="annoyed", shot="close",
   board="[[别 / 不要]] + Verb = Don't… ([[别喝冰水！]])")

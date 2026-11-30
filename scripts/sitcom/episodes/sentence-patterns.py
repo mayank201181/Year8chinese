@@ -48,7 +48,7 @@ L("meimei", "Pair two: contrast, [[虽然…但是…]] — although, however! [
   board="2. [[虽然…，但是…]] (Although…, but…)")
 L("xiaoming", "Pair three: upgrading with 'not only, but also' — [[不但…而且…]]! [[鸡饭不但好吃，而且很便宜！]] Chicken rice is not only delicious, it's also cheap!", mood="excited", shot="close",
   boardClear=True, board="3. [[不但…，而且…]] (Not only…, but also…)")
-L("laoshi", "And pair four: doing two actions at the exact same time — [[一边…一边…]]! [[小明明明一边听音乐，一边做作业！]] Listening to music while doing homework!", mood="teach", shot="close",
+L("laoshi", "And pair four: doing two actions at the exact same time — [[一边…一边…]]! [[小明明明一边听音乐，一边做作业！]] Xiaoming is clearly (明明) listening to music while doing homework!", mood="teach", shot="close",
   board="4. [[一边 + V1，一边 + V2]] (while doing both)")
 poof("dad", 1130)
 L("dad", "Stand back for my grand connector combo! [[虽然我很累，但是我今天晚上在家一边喝绿茶，一边学中文！]]", mood="determined", shot="close", prop="book")

@@ -14,7 +14,7 @@ L("meimei", "Dad. You just used the dipping third tone on ma. You told everyone 
 L("dad", "Nonsense. Tone schmone! Context does the heavy lifting.", mood="smug", shot="two", gap=0.3)
 sfx("door")
 scene("living", [("meimei", 250), ("dad", 560), ("xiaoming", 920)])
-L("xiaoming", "[[你们好！我叫小明。我是中国人！]] Hello everyone! My name is Xiaoming, from Beijing!", mood="excited", shot="close")
+L("xiaoming", "[[你们好！我叫小明。我是中国人！]] Hello everyone! My name is Xiaoming. I'm Chinese!", mood="excited", shot="close")
 L("dad", "Knee how, Xiaoming! Welcome! Meet my wonderful horse!", mood="excited", shot="close")
 sfx("gong")
 poof("laoshi", 1090)

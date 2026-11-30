@@ -29,7 +29,7 @@ scene("hawker", [("uncle", 230), ("mum", 500), ("meimei", 790), ("laoshi", 1080)
 L("laoshi", "From the doorway! The staff greet you with [[欢迎光临！请问几位？]] Welcome, how many people? Answer [[四位]] or [[我们有四个人]], then ask for the menu: [[可以看菜单吗？]]!", mood="teach", shot="close",
   boardClear=True, board="[[菜单]] menu · [[点菜]] order food")
 L("uncle", "[[请坐！给您菜单。你们想点什么？]] Please sit! Here's the menu. What would you like to order?", mood="happy", shot="close", prop="book")
-L("laoshi", "In restaurants, native speakers love using [[来]] — literally 'bring over' — right before the measure word and dish! [[来一碗牛肉面！]]", mood="teach", shot="close",
+L("laoshi", "In restaurants, native speakers love using [[来]] — literally 'come', here meaning 'bring' — right before the measure word and dish! [[来一碗牛肉面！]]", mood="teach", shot="close",
   board="[[来]] / [[我要]] + Measure Word + Dish")
 L("mum", "Let me order for the table! [[点菜！来一碗牛肉面、一盘饺子、一盘糖醋鱼，再来四杯冰水！]] One bowl of beef noodles, one plate of dumplings, sweet-and-sour fish, and four iced waters!", mood="happy", shot="close",
   board="[[来一碗牛肉面、一盘饺子]] ✔")

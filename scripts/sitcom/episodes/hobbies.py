@@ -45,7 +45,7 @@ L("laoshi", "Number one: a skill you learned through practice takes [[会]]! [[�
 L("meimei", "[[我会游泳，也会弹一点儿钢琴，但是我不会滑冰！]] I know how to swim and play a bit of piano, but I don't know how to ice-skate!", mood="happy", shot="close", prop="guitar")
 L("laoshi", "Number two: [[能]] is whether circumstances or physical ability allow it today! For example, if your leg hurts: [[今天我不能去踢足球。]] I can't go play football today!", mood="teach", shot="close",
   board="2. [[能]] = able/possible today: [[今天不能去踢足球]]")
-L("xiaoming", "Number three: [[可以]] asks polite permission — may I! [[妈妈，我现在可以玩电脑游戏吗？]] Auntie, may I play computer games now?", mood="excited", shot="close", prop="tablet",
+L("xiaoming", "Number three: [[可以]] asks polite permission — may I! [[阿姨，我现在可以玩电脑游戏吗？]] Auntie, may I play computer games now?", mood="excited", shot="close", prop="tablet",
   board="3. [[可以]] = permission: [[我可以…吗？]]")
 L("mum", "[[不可以！先做作业！]] Permission denied! Homework first!", mood="smug", shot="two")
 poof("dad", 1130)

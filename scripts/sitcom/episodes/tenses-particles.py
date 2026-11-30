@@ -13,7 +13,7 @@ L("dad", "Look at Sentosa! Yesterday it rained, so I didn't go: Zuo tian wo bu q
 sfx("gong")
 poof("laoshi", 1110)
 L("laoshi", "[[哎呀！]] Double alarm for the Season Finale! First, yesterday's action is negated with [[没]], NEVER bu! Second, when [[没]] walks in the door, [[了]] jumps out the window! Say [[昨天我没去]], NEVER mei qu le!", mood="teach", shot="close",
-  boardClear=True, board="✘ 我不去了 / ✘ 我没去了   ✔ [[昨天我没去！]]")
+  boardClear=True, board="✘ 昨天我不去了 / ✘ 昨天我没去了   ✔ [[昨天我没去！]]")
 L("meimei", "Mandarin verbs never change spelling like go, went, gone — tiny particles do all the time travel!", mood="excited", shot="two")
 L("dad", "No irregular past participles?! Give me those particles immediately!", mood="excited", shot="close")
 freeze("ZERO VERB CONJUGATIONS · PURE PARTICLE POWER", 2.4, narrator="Narrator: Dad tore up his French verb table in celebration.")
