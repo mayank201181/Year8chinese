@@ -70,7 +70,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "warmup",
         guideRef: "dates-days",
-        question: "Singapore's National Day (**国庆节**) is **八月九日** (*bā yuè jiǔ rì*). Which English date is that?",
+        question: "Singapore's National Day (**国庆日**) is **八月九日** (*bā yuè jiǔ rì*). Which English date is that?",
         options: [
           "8th September",
           "9th October",
@@ -1098,7 +1098,7 @@ export const mcqPapers: Paper[] = [
           "Think of spoken conversation vs printed notices/newspapers.",
         ],
         explanation:
-          "**Both mean 9th August — 号 (*hào*) is preferred in everyday spoken Mandarin, while 日 (*rì*) is used in formal writing, news, and holiday names** like **八月九日国庆节**.",
+          "**Both mean 9th August — 号 (*hào*) is preferred in everyday spoken Mandarin, while 日 (*rì*) is used in formal writing, news, and holiday names** like **八月九日国庆日**.",
       },
       {
         id: "time-measure-words-m3-q15",
@@ -2358,7 +2358,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "dates-days",
         question:
-          "Read this diary extract carefully:\n> **去年八月九日我们在新加坡过国庆节，今年八月我们去北京玩了两个星期，明年七月我们打算再去上海。**\n\nIf **今年** (*this year*) is **2026**, in which year did the family celebrate National Day in Singapore, and in which year do they plan to visit Shanghai?",
+          "Read this diary extract carefully:\n> **去年八月九日我们在新加坡过国庆日，今年八月我们去北京玩了两个星期，明年七月我们打算再去上海。**\n\nIf **今年** (*this year*) is **2026**, in which year did the family celebrate National Day in Singapore, and in which year do they plan to visit Shanghai?",
         options: [
           "Singapore in 2026; Shanghai in 2028",
           "Singapore in 2024; Shanghai in 2026",

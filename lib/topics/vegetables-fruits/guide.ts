@@ -214,7 +214,7 @@ IGCSE 0547 Term 3 topics love linking vegetables and fruit to health advice:
 - **一斤** (*yì jīn*) = **500 grams** (half a kilogram)
 - **半斤** (*bàn jīn*) = **250 grams** | **一斤半** (*yì jīn bàn*) = **750 grams** (1.5 jin — note **半** moves *after* **斤**!)
 - **一公斤** (*yì gōngjīn*) = **两斤** (*liǎng jīn*) = **1,000 grams (1 kg)**
-- Watch **两 vs 二**: always **两斤** (*liǎng jīn*) and **两公斤**, NEVER *二斤*!
+- Watch **两 vs 二**: write **两斤** (*liǎng jīn*) and **两公斤** — 两 is the usual choice before a measure word (二斤 is also heard, but learn 两斤)!
 
 ### 2. Written vs Spoken Chinese Money (1 元 = 10 角 = 100 分)
 

@@ -115,7 +115,7 @@ export const guide: TopicGuide = {
         "Radical Detective: Spot **亻+ 木 = 休** (person resting against a tree) and **馆** (*guǎn*) for public buildings (**图书馆**, **博物馆**).",
       ],
       thinkDeeper:
-        "Why does **东西** with neutral second syllable (*dōngxi*) mean 'things / shopping', whereas **东西** with two crisp first tones (*dōng-xī*) means 'east and west'? Historically, bustling Tang-dynasty capitals like Chang'an had two giant markets — the **East Market (东市)** and **West Market (西市)** — so going to buy goods from 'East and West' became the everyday word for 'buying things'!",
+        "Why does **东西** with neutral second syllable (*dōngxi*) mean 'things / shopping', whereas **东西** with two crisp first tones (*dōng-xī*) means 'east and west'? One popular explanation: bustling Tang-dynasty capitals like Chang'an had two giant markets — the **East Market (东市)** and **West Market (西市)** — so going to buy goods from 'East and West' is said to have become the everyday word for 'buying things'!",
     },
     {
       id: "frequency-adverbs",

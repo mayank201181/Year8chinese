@@ -267,9 +267,9 @@ export const PARTICLE_DRILL_BANK: ParticleSprintItem[] = [
     reason: "Sentence-final 了 signals a change of state ('now it's raining!').",
   },
   {
-    sentence: "弟弟___在房间里听音乐呢。",
+    sentence: "弟弟___听音乐呢，别吵他。",
     cue: "is right now (-ing)",
-    accept: ["正在", "正", "zhèngzài"],
+    accept: ["正在", "正", "在", "zhèngzài", "zhèng", "zài"],
     answerDisplay: "正在 (zhèngzài)",
     reason: "正在 + Verb (+ 呢) expresses an action in progress right now.",
   },

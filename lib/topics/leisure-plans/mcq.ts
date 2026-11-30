@@ -659,7 +659,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         hints: [
-          "Literally **东** means 'east' and **西** means 'west' — originally referring to Chang'an's East and West markets!",
+          "Literally **东** means 'east' and **西** means 'west' — one popular explanation links the word to Chang'an's East and West markets!",
           "Does the everyday word for 'things' put a strong tone or a light neutral tone on **西**?",
         ],
         explanation:

@@ -4,7 +4,7 @@ export const extras: TopicExtras = {
   hook:
     "Why do English speakers accidentally tell Mandarin listeners they went to Orchard Road *in order to ride a train*, or say 'Although…, *but*…' without breaking any rules? Because Mandarin builds sentences like a cinema camera — zooming from **When → With Whom → Where → Action** — and balances every logical connector in pairs!",
   didYouKnow: [
-    "The character **比** (*bǐ*, compare) is a 3,000-year-old oracle-bone pictogram of **two people standing shoulder-to-shoulder** facing right so you can see right away who is taller!",
+    "The character **比** (*bǐ*, compare) is a 3,000-year-old oracle-bone pictogram of **two people standing shoulder-to-shoulder** facing right — its first meaning was 'next to / close together', and standing next to someone is exactly how you see who is taller!",
     "In Singlish (*Singapore Colloquial English*), phrases like *'Because raining, so never go'* and *'Although spicy, but shiok!'* come directly from Mandarin & Hokkien's paired **因为…所以…** and **虽然…但是…** bookends!",
     "Mandarin consistently moves from **largest frame to smallest detail** everywhere: dates (**2026年11月17日**), addresses (**新加坡乌节路…号**), names (**陈小明** — family name before given name), and clauses (**Time → Place → Action**)!",
     "In **和** (*hé*, and), the left radical **禾** (*hé*) is a stalk of grain and **口** (*kǒu*) is a mouth — originally meaning harmony when everyone has grain to eat, and in modern grammar restricted strictly to joining harmonious noun pairs, never whole clauses!",

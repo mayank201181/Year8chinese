@@ -70,6 +70,44 @@ const CITIES = [
   { zh: "昆明", py: "Kūnmíng", en: "Kunming" },
 ] as const;
 
+// Curated, climatologically true comparisons for the climate-comparator drill.
+// (Random city pairs produced false statements such as "Singapore's winter is as cold as Harbin's".)
+// 新加坡 has no seasons, so it never appears with a season here.
+const SAME_CLIMATE = [
+  { c1: "北京", c2: "东京", sea: "夏天", adj: "热" },
+  { c1: "东京", c2: "上海", sea: "夏天", adj: "热" },
+  { c1: "伦敦", c2: "昆明", sea: "夏天", adj: "凉快" },
+  { c1: "上海", c2: "东京", sea: "冬天", adj: "冷" },
+  { c1: "北京", c2: "东京", sea: "春天", adj: "暖和" },
+  { c1: "上海", c2: "东京", sea: "秋天", adj: "凉快" },
+] as const;
+
+const MUCH_CLIMATE = [
+  { c1: "哈尔滨", c2: "北京", sea: "冬天", adj: "冷" },
+  { c1: "哈尔滨", c2: "上海", sea: "冬天", adj: "冷" },
+  { c1: "北京", c2: "上海", sea: "冬天", adj: "冷" },
+  { c1: "北京", c2: "上海", sea: "冬天", adj: "干燥" },
+  { c1: "北京", c2: "上海", sea: "春天", adj: "干燥" },
+  { c1: "昆明", c2: "上海", sea: "夏天", adj: "凉快" },
+  { c1: "伦敦", c2: "东京", sea: "夏天", adj: "凉快" },
+  { c1: "上海", c2: "伦敦", sea: "夏天", adj: "热" },
+  { c1: "昆明", c2: "哈尔滨", sea: "冬天", adj: "暖和" },
+  { c1: "悉尼", c2: "北京", sea: "冬天", adj: "暖和" },
+  { c1: "哈尔滨", c2: "昆明", sea: "冬天", adj: "冷" },
+] as const;
+
+const LITTLE_CLIMATE = [
+  { c1: "北京", c2: "哈尔滨", sea: "夏天", adj: "热" },
+  { c1: "上海", c2: "北京", sea: "夏天", adj: "热" },
+  { c1: "上海", c2: "昆明", sea: "冬天", adj: "冷" },
+  { c1: "哈尔滨", c2: "北京", sea: "夏天", adj: "凉快" },
+  { c1: "昆明", c2: "上海", sea: "春天", adj: "暖和" },
+  { c1: "悉尼", c2: "伦敦", sea: "夏天", adj: "热" },
+] as const;
+
+const cityByZh = (zh: string) => CITIES.find((c) => c.zh === zh) ?? CITIES[1];
+const seasonByZh = (zh: string) => SEASONS.find((x) => x.zh === zh) ?? SEASONS[0];
+
 const COLOURS = [
   { zh: "白色的", shortZh: "白", py: "báisè de", en: "white" },
   { zh: "黑色的", shortZh: "黑", py: "hēisè de", en: "black" },
@@ -576,9 +614,9 @@ export const drills: Drill[] = [
 
       if (tier === 2) {
         // A 跟 B 一样 / 不一样
-        const [c1, c2] = rng.shuffle(CITIES).slice(0, 2);
         const same = rng.bool(0.45);
         if (!same) {
+          const [c1, c2] = rng.shuffle(CITIES).slice(0, 2);
           const z1 = `${c1.zh}的气候跟${c2.zh}不一样`;
           const z2 = `${c1.zh}的气候和${c2.zh}不一样`;
           const p1 = `${c1.py} de qìhòu gēn ${c2.py} bù yíyàng`;
@@ -602,14 +640,17 @@ export const drills: Drill[] = [
             ],
           };
         } else {
-          const sea = rng.pick(SEASONS);
+          const fact = rng.pick(SAME_CLIMATE);
+          const c1 = cityByZh(fact.c1);
+          const c2 = cityByZh(fact.c2);
+          const sea = seasonByZh(fact.sea);
           const adjs = [
             { zh: "热", py: "rè", en: "hot" },
             { zh: "冷", py: "lěng", en: "cold" },
             { zh: "暖和", py: "nuǎnhuo", en: "warm" },
             { zh: "凉快", py: "liángkuai", en: "cool" },
           ] as const;
-          const adj = rng.pick(adjs);
+          const adj = adjs.find((a) => a.zh === fact.adj) ?? adjs[0];
           const z1 = `${c1.zh}的${sea.zh}跟${c2.zh}一样${adj.zh}`;
           const z2 = `${c1.zh}的${sea.zh}和${c2.zh}一样${adj.zh}`;
           const p1 = `${c1.py} de ${sea.py} gēn ${c2.py} yíyàng ${adj.py}`;
@@ -636,8 +677,11 @@ export const drills: Drill[] = [
       }
 
       // Tier 3: Seasonal 比…得多 / 一点儿 comparisons
-      const [c1, c2] = rng.shuffle(CITIES).slice(0, 2);
-      const sea = rng.pick(SEASONS);
+      const much = rng.bool(0.6);
+      const fact = much ? rng.pick(MUCH_CLIMATE) : rng.pick(LITTLE_CLIMATE);
+      const c1 = cityByZh(fact.c1);
+      const c2 = cityByZh(fact.c2);
+      const sea = seasonByZh(fact.sea);
       const adjs = [
         { zh: "冷", py: "lěng", er: "colder" },
         { zh: "热", py: "rè", er: "hotter" },
@@ -645,8 +689,7 @@ export const drills: Drill[] = [
         { zh: "暖和", py: "nuǎnhuo", er: "warmer" },
         { zh: "干燥", py: "gānzào", er: "drier" },
       ] as const;
-      const adj = rng.pick(adjs);
-      const much = rng.bool(0.6);
+      const adj = adjs.find((a) => a.zh === fact.adj) ?? adjs[0];
       const degZh = much ? "得多" : "一点儿";
       const degPy = much ? "de duō" : "yìdiǎnr";
       const degEn = much ? `much ${adj.er}` : `a little ${adj.er}`;

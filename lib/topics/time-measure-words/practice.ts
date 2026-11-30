@@ -297,7 +297,7 @@ export const practice: TopicPractice = {
           kind: "short",
           difficulty: "core",
           guideRef: "dates-days",
-          question: "Read: **今天是八月七号星期五，后天是新加坡国庆节。** Which day of the week is National Day? Answer in **Mandarin** (e.g. `星期一`):",
+          question: "Read: **今天是八月七号星期五，后天是新加坡国庆日。** Which day of the week is National Day? Answer in **Mandarin** (e.g. `星期一`):",
           answer: {
             type: "text",
             accept: ["星期天", "星期日", "周日", "礼拜天", "礼拜日", "xīngqītiān", "xīngqīrì", "zhōurì", "lǐbàitiān"],

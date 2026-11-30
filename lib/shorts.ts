@@ -2291,7 +2291,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 166.76,
         "who": "Laoshi",
-        "text": "And pair four: doing two actions at the exact same time — 一边…一边…! 小明明明一边听音乐，一边做作业！ Listening to music while doing homework!"
+        "text": "And pair four: doing two actions at the exact same time — 一边…一边…! 小明明明一边听音乐，一边做作业！ Xiaoming is clearly (明明) listening to music while doing homework!"
       },
       {
         "t": 179.34,

@@ -1590,7 +1590,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         difficulty: "warmup",
         guideRef: "clothing-chuan-dai",
-        question: "The clothing noun **夹克** (*jiákè*) is a phonetic loanword from English. Which garment is it?",
+        question: "The clothing noun **夹克** (*jiākè*) is a phonetic loanword from English. Which garment is it?",
         options: [
           "Woollen jumper",
           "Buttoned formal shirt",
@@ -1598,9 +1598,9 @@ export const mcqPapers: Paper[] = [
           "Swimsuit",
         ],
         answerIndex: 2,
-        hints: ["Say **jiákè** aloud quickly — which English clothing word does it sound like?"],
+        hints: ["Say **jiākè** aloud quickly — which English clothing word does it sound like?"],
         explanation:
-          "**夹克** (*jiákè*) sounds just like English **jacket** (a casual or zip-up jacket, classifier **件**). Don't confuse it with **毛衣** (woollen jumper) or **衬衫** (buttoned shirt).",
+          "**夹克** (*jiākè*) sounds just like English **jacket** (a casual or zip-up jacket, classifier **件**). Don't confuse it with **毛衣** (woollen jumper) or **衬衫** (buttoned shirt).",
       },
       {
         id: "seasons-m5-q02",

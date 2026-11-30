@@ -46,8 +46,8 @@ export const vocab: VocabGroup[] = [
         english: "day / date of the month (formal/written); sun",
         pos: "noun",
         example: {
-          hanzi: "八月九日是新加坡国庆节。",
-          pinyin: "Bā yuè jiǔ rì shì Xīnjiāpō Guóqìngjié.",
+          hanzi: "八月九日是新加坡国庆日。",
+          pinyin: "Bā yuè jiǔ rì shì Xīnjiāpō Guóqìngrì.",
           en: "9th August is Singapore's National Day.",
         },
         notes: "Ancient pictograph of the sun; formal equivalent of 号 in dates.",

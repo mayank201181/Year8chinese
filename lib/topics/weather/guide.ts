@@ -246,8 +246,8 @@ Look closely at the top of **雪** (*xuě*, snow), **雷** (*léi*, thunder), **
 
   <rect x="22" y="48" width="184" height="136" rx="12" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
   <text x="114" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">昨天 (Yesterday)</text>
-  <text x="114" y="98" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#15803d">Positive: 昨天下雨了 (27°C)</text>
-  <text x="114" y="122" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#c81e1e">✗ 昨天没下雨 (NO 了!)</text>
+  <text x="114" y="98" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#15803d">(+) 昨天下雨了 (27°C)</text>
+  <text x="114" y="122" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#c81e1e">(−) 昨天没下雨 (NO 了!)</text>
   <text x="114" y="156" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">Past: Verb + 了 / 没 + Verb</text>
 
   <rect x="228" y="48" width="184" height="136" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
@@ -258,8 +258,8 @@ Look closely at the top of **雪** (*xuě*, snow), **雷** (*léi*, thunder), **
 
   <rect x="434" y="48" width="184" height="136" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
   <text x="526" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0369a1">明天 (Tomorrow)</text>
-  <text x="526" y="98" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#15803d">Positive: 明天会下大雨</text>
-  <text x="526" y="122" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#c81e1e">Negative: 明天不会下雪</text>
+  <text x="526" y="98" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#15803d">(+) 明天会下大雨</text>
+  <text x="526" y="122" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#c81e1e">(−) 明天不会下雪</text>
   <text x="526" y="156" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">Future prediction: 会 / 不会</text>
 
   <rect x="60" y="198" width="520" height="44" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>

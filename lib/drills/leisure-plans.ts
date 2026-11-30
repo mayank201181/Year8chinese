@@ -311,19 +311,37 @@ export const drills: Drill[] = [
         const py1 = capFirst(`${subj.py} ${time.py} ${adv.py} ${pa.placePy} ${pa.actPy}`);
         const py2 = capFirst(`${time.py} ${subj.py} ${adv.py} ${pa.placePy} ${pa.actPy}`);
         const chunks = rng.shuffle([subj.hz, time.hz, adv.hz, pa.placeHz, pa.actHz]);
+        // Other natural orders are accepted too: 常常/经常/有时候 may stand before the time word,
+        // and with 在家 the adverb may follow the place (我周末在家常常看电视).
+        const atHome = pa.placeHz === "在家";
+        const extraOrders: string[] = [];
+        if (adv.hz === "常常" || adv.hz === "经常" || adv.hz === "有时候") {
+          extraOrders.push(`${subj.hz}${adv.hz}${time.hz}${pa.placeHz}${pa.actHz}`);
+        }
+        if (adv.hz === "有时候") {
+          extraOrders.push(`${adv.hz}${subj.hz}${time.hz}${pa.placeHz}${pa.actHz}`);
+        }
+        if (atHome) {
+          extraOrders.push(
+            `${subj.hz}${time.hz}${pa.placeHz}${adv.hz}${pa.actHz}`,
+            `${time.hz}${subj.hz}${pa.placeHz}${adv.hz}${pa.actHz}`,
+          );
+        }
         return {
           prompt: `Unscramble all 5 chunks into a grammatical Mandarin sentence:\n**${chunks.join(" / ")}**`,
           answer: {
             type: "text",
-            accept: [hz1, hz2, py1, py2],
+            accept: [hz1, hz2, py1, py2, ...extraOrders],
             display: `${hz1}。 (${py1}.)`,
           },
-          traps: [
-            {
-              spec: { type: "text", accept: [`${subj.hz}${time.hz}${pa.placeHz}${adv.hz}${pa.actHz}`] },
-              feedback: `Put the frequency adverb **${adv.hz}** BEFORE the location phrase **${pa.placeHz}**!`,
-            },
-          ],
+          traps: atHome
+            ? []
+            : [
+                {
+                  spec: { type: "text", accept: [`${subj.hz}${time.hz}${pa.placeHz}${adv.hz}${pa.actHz}`] },
+                  feedback: `Put the frequency adverb **${adv.hz}** BEFORE the location phrase **${pa.placeHz}**!`,
+                },
+              ],
           hint: `Order: ${subj.hz} + ${time.hz} + ${adv.hz} + ${pa.placeHz} + ${pa.actHz}.`,
           solution: [
             `Frequency adverb **${adv.hz}** precedes both **${pa.placeHz}** and **${pa.actHz}**.`,
