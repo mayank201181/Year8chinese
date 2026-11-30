@@ -1969,7 +1969,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "bargaining-tai-le",
         question: "In **找钱** (*zhǎo qián*, **'to give change'**), which sense of **找** is being used?",
         options: [
-          "An older sense, 'to make up a difference' (as in 找补): the seller hands back the balance owed.",
+          "A separate sense, 'to make up a difference' (as in 找补): the seller hands back the balance owed.",
           "The everyday sense 'to look for': shoppers search for coins dropped beneath market stalls.",
           "A short form of 打折 (discount): the seller takes some money off the marked price.",
           "A polite word for 'to hide': supermarkets keep the change behind the price sign.",
@@ -1977,7 +1977,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: ["**找** (*zhǎo*) has two dictionary senses: 'to look for' and 'to make up a shortfall'. Which one fits handing money back?"],
         explanation:
-          "Here **找** keeps an older sense, 'to make up a difference / balance an account' (as in **找补** *zhǎobu*), so **找钱** means handing back the difference owed to the customer — a different sense from **找** 'to look for'. Forgetting this shopping meaning causes learners to misread **找您两块** as 'look for 2 yuan'!",
+          "Here **找** has a separate sense, 'to make up a difference / balance an account' (as in **找补** *zhǎobu*), so **找钱** means handing back the difference owed to the customer — a different sense from **找** 'to look for'. Forgetting this shopping meaning causes learners to misread **找您两块** as 'look for 2 yuan'!",
       },
       {
         id: "vegetables-fruits-m6-q05",

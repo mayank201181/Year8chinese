@@ -365,7 +365,7 @@ IGCSE 0547 Term 3 topics love linking vegetables and fruit to health advice:
         "**找您[Amount]** means 'Here is [Amount] change for you', and **打N折** means 'multiply the original price by N/10' (**打七折** = pay 70% = 30% off!).",
       ],
       whyItWorks:
-        "Why does **找钱** (*zhǎo qián*, literally 'look for money') mean 'give change'? Here **找** keeps an older sense, 'to make up a difference / balance an account' (as in **找补** *zhǎobu*), so **找钱** means handing back the difference owed to the customer — a different sense from **找** 'to look for'.",
+        "Why does **找钱** (*zhǎo qián*, literally 'look for money') mean 'give change'? Here **找** has a separate sense, 'to make up a difference / balance an account' (as in **找补** *zhǎobu*), so **找钱** means handing back the difference owed to the customer — a different sense from **找** 'to look for'.",
       strategies: [
         "Polite Bargaining Combo: Pair a compliment + quantity + gentle request: **您的草莓真新鲜！我买两盒，便宜一点儿吧！**",
         "Discount Quick-Multiply: See **打九折**? Multiply by **0.9**. See **打七五折**? Multiply by **0.75**!",
