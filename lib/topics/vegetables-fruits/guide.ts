@@ -286,7 +286,7 @@ IGCSE 0547 Term 3 topics love linking vegetables and fruit to health advice:
         "**买** (*mǎi*, 3rd tone = buy) vs **卖** (*mài*, 4th tone = sell): **卖** has a **十** ('plus/extra stock') on its head because the seller has goods to sell!",
       ],
       thinkDeeper:
-        "In traditional Singapore & Hong Kong wet markets, an old *kati* (**司马斤**) was slightly heavier (~600 g, divided into 16 *taels* **十六两** — origin of the idiom **半斤八两**, 'half a jin vs eight taels' = six of one and half a dozen of the other!). Mainland China standardised **1 斤 = 500 g (10 两)** in 1959 to fit the metric kilogram cleanly.",
+        "In traditional Singapore & Hong Kong wet markets, an old *kati* (**司马斤**) was slightly heavier (~600 g, divided into 16 *taels* **十六两** — origin of the idiom **半斤八两**, 'half a jin vs eight taels' = six of one and half a dozen of the other!). Mainland China fixed the market **斤** at **500 g** around 1930 and switched from 16 to **10 两** per 斤 in 1959, fitting the metric kilogram cleanly.",
     },
     {
       id: "bargaining-tai-le",
@@ -365,7 +365,7 @@ IGCSE 0547 Term 3 topics love linking vegetables and fruit to health advice:
         "**找您[Amount]** means 'Here is [Amount] change for you', and **打N折** means 'multiply the original price by N/10' (**打七折** = pay 70% = 30% off!).",
       ],
       whyItWorks:
-        "Why does **找钱** (*zhǎo qián*, literally 'look for money') mean 'give change'? In traditional market stalls before electronic tills, a vendor had to rummage through a wooden cash pouch to *search out* small coins to make up the exact difference owed back to the customer!",
+        "Why does **找钱** (*zhǎo qián*, literally 'look for money') mean 'give change'? Here **找** keeps an older sense, 'to make up a difference / balance an account' (as in **找补** *zhǎobu*), so **找钱** means handing back the difference owed to the customer — a different sense from **找** 'to look for'.",
       strategies: [
         "Polite Bargaining Combo: Pair a compliment + quantity + gentle request: **您的草莓真新鲜！我买两盒，便宜一点儿吧！**",
         "Discount Quick-Multiply: See **打九折**? Multiply by **0.9**. See **打七五折**? Multiply by **0.75**!",
@@ -514,7 +514,7 @@ To shine in 80–130 character Term 3 essays, compare both shopping venues using
       },
       {
         topic: "贵 (guì, expensive) Shell Radical",
-        device: "Cowrie shell 贝 at the base of 贵 & 财 & 货",
+        device: "Cowrie shell 贝 inside 贵 & 财 & 货",
         explanation: "3,000 years ago in Shang-dynasty China, rare sea shells (贝) were money — anything costing lots of shells was 贵 (expensive)!",
       },
       {

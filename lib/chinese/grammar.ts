@@ -232,7 +232,7 @@ export const PARTICLE_DRILL_BANK: ParticleSprintItem[] = [
     reason: "Future plans and mental verbs like 打算 take 不.",
   },
   {
-    sentence: "我家___养宠物。",
+    sentence: "我家___宠物。",
     cue: "don't have",
     accept: ["没有", "没", "méiyǒu", "méi"],
     answerDisplay: "没有 (méiyǒu)",
@@ -304,7 +304,7 @@ export const PARTICLE_DRILL_BANK: ParticleSprintItem[] = [
   {
     sentence: "今天___昨天那么冷。",
     cue: "not as … as",
-    accept: ["没有", "méiyǒu"],
+    accept: ["没有", "没", "méiyǒu", "méi"],
     answerDisplay: "没有 (méiyǒu)",
     reason: "A 没有 B (那么) + Adjective means 'A is not as adj as B'.",
   },

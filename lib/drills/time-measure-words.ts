@@ -291,7 +291,7 @@ const erVsLiangDrill: Drill = {
         ],
         hint: `Multi-digit ${qty} keeps 二 (${qtyCn.hz}), followed by ${noun.mw}${noun.hz}!`,
         solution: [
-          `Multi-digit numbers ending in 2 keep **二**: **${qtyCn.hz}**.`,
+          `Multi-digit numbers such as 12, 20, 22 and 32 keep **二**: **${qtyCn.hz}**.`,
           `Add classifier **${noun.mw}** + **${noun.hz}** → **${qtyCn.hz}${noun.mw}${noun.hz}**.`,
         ],
       };

@@ -175,7 +175,7 @@ export const vocab: VocabGroup[] = [
           pinyin: "Wǒmen xīngqīwǔ wǎnshang qù kàn diànyǐng, zěnmeyàng?",
           en: "How about we go to watch a film on Friday evening?",
         },
-        notes: "电影 literally means 'electric shadow' (电 = electricity, 影 = shadow). Measure word for films: 部 (一 部电影).",
+        notes: "电影 literally means 'electric shadow' (电 = electricity, 影 = shadow). Measure word for films: 部 (一部电影).",
       },
       {
         hanzi: "看电视",
@@ -548,7 +548,7 @@ export const vocab: VocabGroup[] = [
           pinyin: "Míngtiān zǎoshang bā diǎn wǒ yào shàng gāngqín kè.",
           en: "Tomorrow morning at eight o'clock I am going to have my piano lesson.",
         },
-        notes: "Expresses firm intention or a scheduled obligation. Negative of future 'going to' is 不去 / 不要 (careful: 不要 + verb = 'don't!').",
+        notes: "Expresses firm intention or a scheduled obligation. Negative of future 'going to' is 不去 / 不想 / 不打算, NOT 不要 (不要 + verb = 'don't!').",
       },
       {
         hanzi: "希望",
@@ -861,7 +861,7 @@ export const vocab: VocabGroup[] = [
           pinyin: "Zhège xīngqīliù wǒ dǎsuàn gēn māma qù Wūjiélù mǎi yīfu.",
           en: "This Saturday I plan to go to Orchard Road with Mum to buy clothes.",
         },
-        notes: "Phonetic translocation of 'Orchard' (乌节) + 路 ('Road').",
+        notes: "Phonetic transliteration of 'Orchard' (乌节) + 路 ('Road').",
       },
       {
         hanzi: "圣淘沙",

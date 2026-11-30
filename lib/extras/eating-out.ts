@@ -37,6 +37,6 @@ export const extras: TopicExtras = {
   history: {
     title: "From Street Pushcarts to UNESCO Heritage: Singapore's 小贩中心 Story",
     story:
-      "In the early 1900s, itinerant street hawkers walked through Singapore's neighbourhoods carrying portable bamboo kitchens on shoulder poles, tapping bamboo clappers to announce steaming bowls of **面条**, **粥**, and **汤**. Between the 1960s and 1980s, Singapore built permanent, hygienic **小贩中心** (*xiǎofàn zhōngxīn*) with clean running water, proper seating (**座位**), and affordable stall rents — bringing Chinese, Malay, Indian and Peranakan cooks side by side under one roof. Today, over a hundred hawker centres serve millions of meals every week, from Michelin-starred soya-sauce **鸡饭** to fiery **麻辣香锅**, proving that **出去吃饭** doesn't have to be **贵** to be world-class!",
+      "In the early 1900s, itinerant street hawkers walked through Singapore's neighbourhoods carrying portable bamboo kitchens on shoulder poles, tapping bamboo clappers to announce steaming bowls of **面条**, **粥**, and **汤**. Between the 1960s and 1980s, Singapore built permanent, hygienic **小贩中心** (*xiǎofàn zhōngxīn*) with clean running water, proper seating (**座位**), and affordable stall rents — bringing Chinese, Malay, Indian and Peranakan cooks side by side under one roof. Today, over a hundred hawker centres serve millions of meals every week, from Michelin-recognised soya-sauce **鸡饭** to fiery **麻辣香锅**, proving that **出去吃饭** doesn't have to be **贵** to be world-class!",
   },
 };

@@ -76,7 +76,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 24.75,
         "who": "Xiaoming",
-        "text": "你们好！我叫小明。我是中国人！ Hello everyone! My name is Xiaoming, from Beijing!"
+        "text": "你们好！我叫小明。我是中国人！ Hello everyone! My name is Xiaoming. I'm Chinese!"
       },
       {
         "t": 31.64,
@@ -170,7 +170,7 @@ export const SHORTS: ShortClip[] = [
     "episodeTitle": "Nǐ Hǎo, Seven A.M.!",
     "index": 3,
     "totalInTopic": 4,
-    "title": "Clock Time & Daily Routine (Stpv)",
+    "title": "Clock Time & Daily Routine (STPV)",
     "summary": "现在几点？ = What time is it now? · 早上六点半 = 6:30 a.m. (big → small!) · Part of day + Hour 点 + 半 / 一刻",
     "startSec": 147.65,
     "endSec": 251.15,
@@ -615,7 +615,7 @@ export const SHORTS: ShortClip[] = [
     "episodeTitle": "Thirty-Two Degrees Of Drizzle",
     "index": 3,
     "totalInTopic": 4,
-    "title": "Yesterday, Today & Tomorrow'S Forecast",
+    "title": "Yesterday, Today & Tomorrow's Forecast",
     "summary": "明天天气怎么样？ = How's tomorrow's weather? · 昨天晴天 · 今天下雨 · 明天会下雨 · Forecast 会 = will: 明天会下雨 · 会刮风",
     "startSec": 126.8,
     "endSec": 215.65,
@@ -1001,7 +1001,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 92.58,
         "who": "Laoshi",
-        "text": "Memorise that symptom trio! 感冒 catch a cold, 发烧 have a fever, and 咳嗽 cough! Time to go to the clinic: 去医院看医生!"
+        "text": "Memorise that symptom trio! 感冒 catch a cold, 发烧 have a fever, and 咳嗽 cough! Time to go to the hospital: 去医院看医生!"
       }
     ]
   },
@@ -1036,7 +1036,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 119.31,
         "who": "Laoshi",
-        "text": "Now listen to the two superstar advice words! First, 应该 means should: 你应该多喝水，多休息，早点睡觉！ You should drink more warm water, rest more, and sleep early!"
+        "text": "Now listen to the two superstar advice words! First, 应该 means should: 你应该多喝水，多休息，早点睡觉！ You should drink more water, rest more, and sleep early!"
       },
       {
         "t": 132.44,
@@ -1251,7 +1251,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 152.85,
         "who": "Xiaoming",
-        "text": "Number three: 可以 asks polite permission — may I! 妈妈，我现在可以玩电脑游戏吗？ Auntie, may I play computer games now?"
+        "text": "Number three: 可以 asks polite permission — may I! 阿姨，我现在可以玩电脑游戏吗？ Auntie, may I play computer games now?"
       },
       {
         "t": 162.82,
@@ -2026,7 +2026,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 70.17,
         "who": "Laoshi",
-        "text": "In restaurants, native speakers love using 来 — literally 'bring over' — right before the measure word and dish! 来一碗牛肉面！"
+        "text": "In restaurants, native speakers love using 来 — literally 'come', here meaning 'bring' — right before the measure word and dish! 来一碗牛肉面！"
       },
       {
         "t": 79.34,
@@ -2210,7 +2210,7 @@ export const SHORTS: ShortClip[] = [
     "episodeTitle": "Time Before Place Before Dumplings",
     "index": 2,
     "totalInTopic": 4,
-    "title": "Stpv Word Order & Bi / Meiyou Comparisons",
+    "title": "STPV Word Order & Bi / Meiyou Comparisons",
     "summary": "Subj + Time + 跟…一起 + Place + Verb · 我 · 星期六下午 · 在学校 · 打篮球 ✔ · A 比 B + Adj (NO 很!) | A 没有 B 那么 + Adj",
     "startSec": 57.4,
     "endSec": 120.85,
@@ -2366,7 +2366,7 @@ export const SHORTS: ShortClip[] = [
     "index": 1,
     "totalInTopic": 4,
     "title": "Been There, Ate That (Guò!) — Story Hook",
-    "summary": "✘ 我不去了 / ✘ 我没去了 ✔ 昨天我没去！",
+    "summary": "✘ 昨天我不去了 / ✘ 昨天我没去了 ✔ 昨天我没去！",
     "startSec": 0.0,
     "endSec": 56.8,
     "durationSec": 56.8,

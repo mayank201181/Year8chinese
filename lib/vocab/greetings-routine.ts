@@ -814,7 +814,7 @@ export const vocab: VocabGroup[] = [
           pinyin: "Wǒ xiàwǔ wǔ diǎn zài jiā zuò zuòyè.",
           en: "I do homework at home at 5:00 pm.",
         },
-        notes: "Notice the two tones: 做 (zuò, to do) + 作业 (zuòyè, homework); 写作业 (xiě zuòyè) is also common.",
+        notes: "Notice two different characters with the same sound zuò: 做 (zuò, to do) + 作业 (zuòyè, homework); 写作业 (xiě zuòyè) is also common.",
       },
       {
         hanzi: "吃晚饭",

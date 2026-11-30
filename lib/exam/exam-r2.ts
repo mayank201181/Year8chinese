@@ -520,7 +520,7 @@ export const paper: ExamPaper = {
       ],
       answerIndex: 1,
       hints: [
-        "'In your hand' (**您手里拿的**) is close to the listener (**这**, this), while 'hanging over there' (**挂在那边的**) is further away (**那**, that).",
+        "'In your hand' (**您手里拿的**) is right there between the two speakers (**这**, this), while 'hanging over there' (**挂在那边的**) is further away (**那**, that).",
         "Both skirts (**裙子**) and trousers (**裤子**) take the long/lower-body garment classifier **条** (*tiáo*)!",
       ],
       explanation:
@@ -779,7 +779,7 @@ export const paper: ExamPaper = {
       marks: 5,
       question:
         "**IGCSE 0547 Roleplay & Message Task 1 — Sick-Leave Message to Form Tutor (请假留言 — 5 marks):**\n\n" +
-        "You woke up unwell this morning in Singapore and went to see the doctor with your mum. Write a polite email/text message in **Simplified Hanzi** (50–70 characters) to **李老师** (*Lǐ lǎoshī*) covering **all 5 bullet points**:\n\n" +
+        "You woke up unwell this morning in Singapore and went to see the doctor with your mum. Write a polite email/text message in **Simplified Hanzi** (70–90 characters) to **李老师** (*Lǐ lǎoshī*) covering **all 5 bullet points**:\n\n" +
         "1. Greet **李老师** politely and explain that you cannot come to school today (**今天不能去上学**).\n" +
         "2. Describe at least **two** symptoms you have (e.g. **发烧**, **头疼**, **嗓子疼**, **咳嗽**).\n" +
         "3. State that Mum took you to see the doctor this morning (**早上妈妈带我去看医生了**).\n" +
@@ -826,7 +826,7 @@ export const paper: ExamPaper = {
       marks: 5,
       question:
         "**IGCSE 0547 Roleplay & Message Task 2 — Inviting a Friend Out This Weekend (周末邀约 — 5 marks):**\n\n" +
-        "Write a WeChat/WhatsApp message in **Simplified Hanzi** (60–80 characters) to your friend **明华** (*Mínghuá*) inviting him/her out this Saturday:\n\n" +
+        "Write a WeChat/WhatsApp message in **Simplified Hanzi** (80–100 characters) to your friend **明华** (*Mínghuá*) inviting him/her out this Saturday:\n\n" +
         "1. Ask if Minghua is free this Saturday (**这个星期六你有空吗？**).\n" +
         "2. State what you **plan** to do together (**打算跟…一起…**) and **where** in Singapore (e.g. **圣淘沙** Sentosa, **东海岸公园** East Coast Park, or **乌节路** Orchard Road) + **one activity** (e.g. cycling, watching a film, swimming).\n" +
         "3. Mention the **weather forecast** for Saturday and what to wear or bring (e.g. **天气预报说…**, wear T-shirt/trainers or bring an umbrella/water).\n" +

@@ -228,7 +228,7 @@ Between a number (remember **两** *liǎng* for 2, NEVER **二**!) and a food or
         "Spell **绿茶** with the umlaut vowel: *lǜchá* (`lv4 cha2` on a keyboard).",
       ],
       whyItWorks:
-        "Notice the three-dot water radical **氵** running right through the liquid words **汤** (*tāng*), **汁** (*zhī*), **汽水** (*qìshuǐ*), and **渴** (*kě*, thirsty), while **冰** (*bīng*, ice) drops one dot to become the two-dot ice radical **冫** — because frozen water contracts into crystal!",
+        "Notice the three-dot water radical **氵** running right through the liquid words **汤** (*tāng*), **汁** (*zhī*), **汽水** (*qìshuǐ*), and **渴** (*kě*, thirsty), while **冰** (*bīng*, ice) drops one dot to become the two-dot ice radical **冫** — picture ice as water frozen so solid that one drop has gone missing!",
       strategies: [
         "Picture-the-Vessel Check: Ask 'Is it served in a bowl (碗), on a plate (盘), in a cup (杯), or in a bottle (瓶)?'",
         "Two = 两 Alarm: Whenever '2' touches a measure word, swap 二 → 两 automatically.",
@@ -374,7 +374,7 @@ In Year 8 and Cambridge IGCSE 0547 writing/speaking tasks, examiners reward lear
         "Upgrade sentences with **虽然…但是…**, **有营养** (*yǒu yíngyǎng*), **油腻** (*yóunì*, greasy), and **营养均衡** (*yíngyǎng jūnhéng*).",
       ],
       whyItWorks:
-        "A famous Chinese proverb sums up **一日三餐** wisdom in twelve rhythmic characters: **早饭要吃好，午饭要吃饱，晚饭要吃少** (*Zǎofàn yào chī hǎo, wǔfàn yào chī bǎo, wǎnfàn yào chī shǎo* — 'Eat breakfast well, eat lunch until full, eat a light dinner')! Quoting or adapting it in an IGCSE essay instantly impresses examiners.",
+        "A famous Chinese proverb sums up **一日三餐** wisdom in fifteen rhythmic characters: **早饭要吃好，午饭要吃饱，晚饭要吃少** (*Zǎofàn yào chī hǎo, wǔfàn yào chī bǎo, wǎnfàn yào chī shǎo* — 'Eat breakfast well, eat lunch until full, eat a light dinner')! Quoting or adapting it in an IGCSE essay instantly impresses examiners.",
       strategies: [
         "多/少 + Verb Rule: Anchor 多 and 少 directly in front of 吃 or 喝.",
         "Claim + Reason Pair: Follow every food habit with 因为很有营养 / 对身体(不)好.",

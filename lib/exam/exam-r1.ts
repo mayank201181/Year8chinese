@@ -788,7 +788,7 @@ export const paper: ExamPaper = {
       difficulty: "challenge",
       question:
         "Read this school health nurse's column in the student magazine:\n\n" +
-        "> **很多中学生早上起得太晚，不吃早饭就去上学，中午又只吃汉堡包、炸鸡和喝可乐。这样对身体很不好！大家每天早上应该吃鸡蛋、面包或者喝一碗热粥，中午和晚上要多吃青菜、豆腐和鱼，少喝甜的饮料。**\n\n" +
+        "> **很多中学生早上起得太晚，不吃早饭就去上学，中午又只吃汉堡包、炸鸡，喝可乐。这样对身体很不好！大家每天早上应该吃鸡蛋、面包或者喝一碗热粥，中午和晚上要多吃青菜、豆腐和鱼，少喝甜的饮料。**\n\n" +
         "Which habit does the school nurse **criticise** as unhealthy for secondary students?",
       options: [
         "Skipping breakfast after waking up late, then only having burgers, fried chicken, and cola for lunch",
@@ -802,7 +802,7 @@ export const paper: ExamPaper = {
         "Contrast what many students currently do (**不吃早饭就去上学，中午又只吃…**) with what they **应该** (should) do.",
       ],
       explanation:
-        "The nurse points out that many secondary school students (**中学生**) wake up too late, go to school without eating breakfast (**不吃早饭就去上学**), and at lunchtime only eat burgers, fried chicken, and drink cola (**只吃汉堡包、炸鸡和喝可乐**), warning **这样对身体很不好！** All the other options describe the healthy advice she recommends.",
+        "The nurse points out that many secondary school students (**中学生**) wake up too late, go to school without eating breakfast (**不吃早饭就去上学**), and at lunchtime only eat burgers, fried chicken, and drink cola (**只吃汉堡包、炸鸡，喝可乐**), warning **这样对身体很不好！** All the other options describe the healthy advice she recommends.",
     },
     {
       id: "exam-r1-q29",

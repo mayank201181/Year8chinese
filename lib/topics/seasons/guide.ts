@@ -136,7 +136,7 @@ Notice the neat balanced frame **不 + Adj 1 + 也不 + Adj 2** (**不冷也不�
   <text x="480" y="68" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0369a1">🇨🇳 北京 (Beijing)</text>
   <text x="480" y="92" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">气候四季分明 (4 distinct seasons)</text>
   <text x="480" y="114" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">Summer 35°C · Winter −10°C &amp; 干燥</text>
-  <text x="480" y="138" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#0369a1">冬天常常下雪 (Snows in winter!)</text>
+  <text x="480" y="138" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#0369a1">冬天有时候下雪 (Sometimes snows!)</text>
 
   <rect x="22" y="184" width="596" height="60" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
   <text x="320" y="206" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">1. 新加坡的气候跟北京不一样。  2. 北京的冬天比新加坡冷得多。</text>

@@ -7,7 +7,7 @@ export const extras: TopicExtras = {
     "**Silk Road & Maritime Trade in Your Salad Bowl:** Whenever a Chinese fruit or vegetable starts with **胡** ('Central Asian', like **胡萝卜** carrot & **胡椒** pepper), **西** ('western', like **西瓜** watermelon), or **番 / 洋** ('foreign/overseas', like **番茄** tomato & **洋葱** onion), you're looking at a botanical passport stamp showing when that crop first entered China!",
     "**鱼 + 羊 = 鲜 (Umami in One Character!):** Over 2,000 years before Japanese chemists named *umami* in 1908, Chinese scribes fused **鱼** (fish) + **羊** (lamb) into **鲜** (*xiān*, fresh / savoury-sweet) — capturing the exact amino-acid synergy chefs still prize in broth today!",
     "**Singapore's Durian (榴莲) & Mangosteen (山竹) Yin-Yang:** Across Singapore stalls from Geylang to Tiong Bahru, rich golden **榴莲** ('King of Fruits') is considered *heaty* (**上火**), so locals always buy purple **山竹** ('Queen of Fruits') right alongside it as a cooling antidote — and you'll spot 'No Durians' signs on every MRT platform!",
-    "**Cowrie Shells Inside Expensive Words:** Look at the bottom of **贵** (*guì*, expensive), **货** (*huò*, goods), **财** (*cái*, wealth), and **赚** (*zhuàn*, earn) — every single one contains **贝** (*bèi*, cowrie sea-shell), China's earliest currency 3,200 years ago!",
+    "**Cowrie Shells Inside Expensive Words:** Look inside **贵** (*guì*, expensive), **货** (*huò*, goods), **财** (*cái*, wealth), and **赚** (*zhuàn*, earn) — every single one contains **贝** (*bèi*, cowrie sea-shell), China's earliest currency 3,200 years ago!",
   ],
   activities: [
     {

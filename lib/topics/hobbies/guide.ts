@@ -103,7 +103,7 @@ Never use **玩** (*wán*) for sports! Group every sport by the physical action 
         "Anti-玩 Shield: reserve 玩 strictly for 玩电脑游戏 / 玩手机 / 去圣淘沙玩.",
       ],
       thinkDeeper:
-        "Look at the characters **乒** (*pīng*) and **乓** (*pāng*) in **乒乓球** (table tennis): both are built by removing one bottom stroke from **兵** (*bīng*, soldier) — left stroke missing vs right stroke missing! Why is that visual symmetry so clever for ping-pong?",
+        "Look at the characters **乒** (*pīng*) and **乓** (*pāng*) in **乒乓球** (table tennis): both are built by removing one bottom stroke from **兵** (*bīng*, soldier) — right stroke missing (乒) vs left stroke missing (乓)! Why is that visual symmetry so clever for ping-pong?",
     },
     {
       id: "creative-music-hobbies",
@@ -191,7 +191,7 @@ When two ongoing actions happen simultaneously, link them with **一边 + Verb 1
         "Use **一边…一边…** to describe two simultaneous leisure actions (**一边听音乐，一边看书**).",
       ],
       whyItWorks:
-        "Notice the shared bottom component **琴** (*qín*) in **钢琴** (steel-*qín* = piano), **小提琴** (small-handheld-*qín* = violin), and **古筝/古琴**: in ancient China, **琴** represented stringed zithers with two jade kings (**王王**) symbolising stretched strings over a soundboard!",
+        "Notice the shared final character **琴** (*qín*) in **钢琴** (steel-*qín* = piano), **小提琴** (small-handheld-*qín* = violin), and **古琴** (ancient zither): in ancient China, **琴** represented stringed zithers with two jade kings (**王王**) symbolising stretched strings over a soundboard!",
       strategies: [
         "Finger-vs-Bow Test: if fingers strike keys or pluck strings → 弹; if a hand pulls a bow → 拉.",
         "No-Clause-和 Rule: when listing two people's hobbies as full sentences, separate with a comma or 也, NEVER 和!",
@@ -421,7 +421,7 @@ At Tanglin Trust School and across Singapore, **CCAs** (**课外活动**) are a 
    - **我从八岁开始学打网球，已经学了五年了。**
    - (*I started learning tennis at age eight and have already been learning for five years.*)
 4. **Matches & Benefits (比赛与收获):**
-   - **上个月我们参加了一场校际比赛，还赢了第一名！参加课外活动不但能锻炼身体，而且让我交了很多好朋友。**`,
+   - **上个月我们参加了一场校际比赛，还得了第一名！参加课外活动不但能锻炼身体，而且让我交了很多好朋友。**`,
       workedExamples: [
         {
           title: "Writing a rich CCA sentence with STPV + Duration",

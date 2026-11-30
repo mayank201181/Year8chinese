@@ -468,9 +468,9 @@ export const drills: Drill[] = [
             { hz: "两次", py: "liǎng cì", en: "twice" },
             { hz: "三次", py: "sān cì", en: "three times" },
           ] as const);
-          const ansHz = `${subj.hz}${exp.verbHz}过${exp.objHz}${times.hz}`;
-          const altHz = `${subj.hz}${exp.verbHz}过${times.hz}${exp.objHz}`;
-          const ansPy = `${subj.py} ${exp.verbPy} guo ${exp.objPy} ${times.py}`;
+          const ansHz = `${subj.hz}${exp.verbHz}过${times.hz}${exp.objHz}`;
+          const altHz = `${subj.hz}${exp.verbHz}过${exp.objHz}${times.hz}`;
+          const ansPy = `${subj.py} ${exp.verbPy} guo ${times.py} ${exp.objPy}`;
           return {
             prompt: `Build a **life-experience** sentence with frequency (*${subj.en} — has ${exp.en} ${times.en}*):\n- Subject: **${subj.hz}**\n- Experience: **${exp.verbHz}过** + **${exp.objHz}**\n- Frequency: **${times.hz}**`,
             answer: {
@@ -478,9 +478,9 @@ export const drills: Drill[] = [
               accept: [ansHz, altHz, ansPy],
               display: `${ansHz}。`,
             },
-            hint: `Order: **${subj.hz} + ${exp.verbHz}过 + ${exp.objHz} + ${times.hz}**.`,
+            hint: `Order: **${subj.hz} + ${exp.verbHz}过 + ${times.hz} + ${exp.objHz}**.`,
             solution: [
-              `Keep **${exp.verbHz}过** together and place **${times.hz}** at the end: **${ansHz}。**`,
+              `Keep **${exp.verbHz}过** together and place **${times.hz}** right after it, before the object: **${ansHz}。**`,
             ],
           };
         }

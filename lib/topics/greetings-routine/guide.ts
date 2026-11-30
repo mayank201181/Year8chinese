@@ -206,7 +206,7 @@ export const guide: TopicGuide = {
         "**差 + X分 + Y点** means *X minutes to Y o'clock* (so **差五分九点** = 8:55, NOT 9:05!).",
       ],
       whyItWorks:
-        "Ancient Chinese water clocks (*lòukè* 漏刻) divided a day into 96 notches (**刻** *kè*, literally 'carved mark' — notice the knife radical **刂** on the right!), each lasting exactly 15 minutes. That ancient carving on a bronze ruler is why modern Mandarin speakers still say **一刻** for 15 minutes!",
+        "Ancient Chinese water clocks (*lòukè* 漏刻) divided a day into 100 notches (**刻** *kè*, literally 'carved mark' — notice the knife radical **刂** on the right!), each lasting about 14 minutes; the Qing-dynasty calendar later rounded this to 96 notches of exactly 15 minutes. That ancient carving on a bronze ruler is why modern Mandarin speakers still say **一刻** for 15 minutes!",
       strategies: [
         "Reverse English AM/PM: Whenever you see '8:30 am', flip 'am' to the front (**早上** / **上午**) before translating '8:30' (**八点半**).",
         "Watch the Next Hour with **差**: In **差十分四点**, subtract 10 minutes from 4:00 → 3:50!",

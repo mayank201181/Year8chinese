@@ -203,7 +203,7 @@ export const vocab: VocabGroup[] = [
         example: {
           hanzi: "现在可以点菜了吗？",
           pinyin: "Xiànzài kěyǐ diǎncài le ma?",
-          en: "Are you ready to order now?",
+          en: "Can we order now?",
         },
         notes: "Separable verb-object phrase (点 = point/select on menu + 菜 = dishes); 'already ordered' = 点了菜.",
       },

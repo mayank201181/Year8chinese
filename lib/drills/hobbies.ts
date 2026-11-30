@@ -48,14 +48,14 @@ const MUSIC_CREATIVE_COLLOCATIONS = [
   { verb: "拉", verbPy: "lā", noun: "二胡", nounPy: "èrhú", en: "play the erhu", wrongVerb: "弹", clue: "hand pulls a bow across two strings" },
   { verb: "吹", verbPy: "chuī", noun: "笛子", nounPy: "dízi", en: "play the bamboo flute", wrongVerb: "弹", clue: "mouth blows air" },
   { verb: "下", verbPy: "xià", noun: "棋", nounPy: "qí", en: "play chess", wrongVerb: "玩", clue: "pieces placed down on a board" },
-  { verb: "玩", verbPy: "wán", noun: "电脑游戏", nounPy: "diànnǎo yóuxì", en: "play computer games", wrongVerb: "打", clue: "video games use 玩!" },
+  { verb: "玩", verbPy: "wán", noun: "电脑游戏", nounPy: "diànnǎo yóuxì", en: "play computer games", wrongVerb: "下", clue: "video games use 玩!" },
 ] as const;
 
 const SIMULTANEOUS_A = [
   { zh: "听音乐", py: "tīng yīnyuè", en: "listening to music" },
   { zh: "喝茶", py: "hē chá", en: "drinking tea" },
   { zh: "唱歌", py: "chànggē", en: "singing" },
-  { zh: "坐地铁", py: "zuò dìtiě", en: "riding the MRT" },
+  { zh: "聊天", py: "liáotiān", en: "chatting" },
 ] as const;
 
 const SIMULTANEOUS_B = [
@@ -473,7 +473,7 @@ export const drills: Drill[] = [
             traps: [
               {
                 spec: { type: "text", accept: ["不会", "bú huì"] },
-                feedback: `不会 would mean ${subj.zh} forgot the skill! When illness, rain, or homework prevents going today, use 不能.`,
+                feedback: `不会 would mean ${subj.zh} doesn't know how (or simply won't go)! When illness, rain, or homework prevents going today, use 不能.`,
               },
             ],
             hint: "Circumstantial or physical inability today uses 不能 (bù néng)!",
@@ -492,7 +492,7 @@ export const drills: Drill[] = [
               prompt,
               answer: {
                 type: "text",
-                accept: ["可以", "kěyǐ"],
+                accept: ["可以", "能", "kěyǐ", "néng"],
                 display: "可以 (kěyǐ)",
               },
               traps: [

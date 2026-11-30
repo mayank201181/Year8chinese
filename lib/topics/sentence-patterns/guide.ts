@@ -421,10 +421,10 @@ export const guide: TopicGuide = {
         {
           title: "Transforming four choppy sentences into a Band-1 IGCSE mini-paragraph",
           problem:
-            "Combine these four ideas into **two** fluent Mandarin sentences:\n1. *Tomorrow is Sunday.*\n2. *If it doesn't rain, I'll go to Orchard Road with Mum.*\n3. *Shopping malls there are much cooler than outside.*\n4. *Things there are not only pretty, but also convenient to buy.*",
+            "Combine these four ideas into **two** fluent Mandarin sentences:\n1. *Tomorrow is Sunday.*\n2. *If it doesn't rain, I'll go to Orchard Road with Mum.*\n3. *Shopping malls there are much cooler than outside.*\n4. *Buying things there is also very convenient.*",
           steps: [
             "Sentence 1 — merge ideas 1 & 2 using **如果…就…** + **STPV (跟妈妈一起去…)**: **明天是星期天，如果不下雨，我就跟妈妈一起去乌节路逛街。**",
-            "Sentence 2 — merge ideas 3 & 4 using **因为** + **比…得多** + **不但…而且…**: **那里的商场不但比外面凉快得多，而且买东西非常方便。**",
+            "Sentence 2 — merge ideas 3 & 4 using **比…得多** + **不但…而且…**: **那里的商场不但比外面凉快得多，而且买东西非常方便。**",
           ],
           answer:
             "**明天是星期天，如果不下雨，我就跟妈妈一起去乌节路逛街。那里的商场不但比外面凉快得多，而且买东西非常方便。**",

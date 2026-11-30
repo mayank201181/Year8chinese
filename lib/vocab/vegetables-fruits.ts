@@ -301,7 +301,7 @@ export const vocab: VocabGroup[] = [
           pinyin: "Nǎinai zuò de mápó dòufu yòu xiāng yòu hǎochī.",
           en: "The Mapo tofu Grandma makes is fragrant and delicious.",
         },
-        notes: "Made from soya beans (豆); neutral second tone dòufu. Classifier: 一块豆腐 (a block/piece of tofu).",
+        notes: "Made from soya beans (豆); neutral tone on the second syllable: dòufu. Classifier: 一块豆腐 (a block/piece of tofu).",
       },
       {
         hanzi: "玉米",
@@ -362,7 +362,7 @@ export const vocab: VocabGroup[] = [
           pinyin: "Zhège xīguā hěn tián, yìdiǎnr yě bù suān.",
           en: "This watermelon is very sweet and not sour at all.",
         },
-        notes: "Left side of 甜 is 舌 (shé, 'tongue') + 甘 (gān, 'sweet') = sweet on the tongue!",
+        notes: "甜 = 舌 (shé, 'tongue') on the left + 甘 (gān, 'sweet') on the right = sweet on the tongue!",
       },
       {
         hanzi: "酸",
@@ -521,7 +521,7 @@ export const vocab: VocabGroup[] = [
           pinyin: "Māma mǎi le liǎng jīn xīhóngshì.",
           en: "Mum bought two jin (1 kg) of tomatoes.",
         },
-        notes: "Always 两斤 (liǎng jīn), NEVER *二斤* in modern standard Mandarin!",
+        notes: "Normally 两斤 (liǎng jīn) in everyday speech — 两 is the usual choice before a measure word (二斤 is also heard, but learn 两斤).",
       },
       {
         hanzi: "盒",

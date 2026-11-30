@@ -331,7 +331,7 @@ Watch out: **先** (*xiān*) is an adverb, so it MUST go **after** the subject (
         "Why **再** (*zài*) for future 'then', rather than **又** (*yòu*)? In Mandarin aspect logic, **再** points to an unrealized/upcoming step in a plan (**先洗手，再吃饭**), whereas **又** looks back at an action that already happened! Using **先…再…** immediately signals forward-looking planning.",
       strategies: [
         "Contrast Routine + Plan: Answer IGCSE oral prompts with *Usually I do X, **可是这个周末我打算** do Y* for instant sophistication!",
-        "Check **个** on Weekends: Remember **上个周末 / 这个周末 / 下个周末** all need **个**.",
+        "Check **个** on Weekends: **上个周末 / 这个周末 / 下个周末** with **个** are the safest forms (the shorter **上周末 / 下周末** are also correct).",
       ],
       thinkDeeper:
         "Compare **我打算学中文** vs **我会说中文** vs **明天会下雨**. Why shouldn't you translate *'This weekend I will watch a film'* as *这个周末我会看电影*? Because **会** (for future) predicts likelihood/weather ('it will probably rain'), whereas human weekend plans are *chosen intentions* — so native speakers reach for **打算**, **准备**, or **要**!",
@@ -553,7 +553,7 @@ Never just list dry actions — attach an opinion or reason after each weekend u
       },
     ],
     examMistakes: [
-      "Forgetting 个 in 上个周末, 这个周末, 下个周末, and 每个星期 (unlike 明天/明年, 星期 and 周末 require 个!).",
+      "Thinking 个 is compulsory: 上个周末, 这个周末, 下个周末 and 每个星期 are the safest forms to write, but 上周末, 下星期 and 每星期 without 个 are equally correct, so do not treat them as errors in reading texts.",
       "Writing *二次* instead of 两次 (liǎng cì) for 'twice' — measure word 次 always takes 两.",
       "Misplacing 一次/两次 before the verb (*我两次看电影*) instead of right after the verb (我看两次电影).",
       "Writing *见面朋友* instead of 跟朋友见面 or 见朋友 — 见面 is separable!",

@@ -53,9 +53,9 @@ const SEASONS = [
     feelZh: "很冷",
     feelPy: "hěn lěng",
     feelEn: "very cold",
-    idiomZh: "常常下大雪",
-    idiomPy: "chángcháng xià dà xuě",
-    idiomEn: "often snowing heavily (常常下大雪)",
+    idiomZh: "非常寒冷",
+    idiomPy: "fēicháng hánlěng",
+    idiomEn: "bitterly cold (非常寒冷)",
   },
 ] as const;
 
@@ -76,7 +76,7 @@ const COLOURS = [
   { zh: "红色的", shortZh: "红", py: "hóngsè de", en: "red" },
   { zh: "蓝色的", shortZh: "蓝", py: "lánsè de", en: "blue" },
   { zh: "黄色的", shortZh: "黄", py: "huángsè de", en: "yellow" },
-  { zh: "绿色的", shortZh: "绿", py: "lǜsè de", en: "green" },
+  { zh: "灰色的", shortZh: "灰", py: "huīsè de", en: "grey" },
 ] as const;
 
 const WARDROBE = [

@@ -650,7 +650,7 @@ export const paper: ExamPaper = {
         "Read Dr Lin's nutrition column comparing three students' daily diets:\n\n" +
         "- **小杰：** 早上只喝一杯冰可乐；中午吃两块炸鸡和薯条；晚上十一点还吃一碗方便面。\n" +
         "- **小慧：** 因为想减肥，所以早饭和午饭都不吃，晚上只吃一个苹果和两片黄瓜。\n" +
-        "- **小宇：** 早上七点吃一碗鸡蛋粥和一个包子；中午在学校吃米饭、蒸鱼和炒青菜；下午打完球喝一瓶牛奶和吃一根香蕉；晚上跟家人吃豆腐汤和鸡肉。\n" +
+        "- **小宇：** 早上七点吃一碗鸡蛋粥和一个包子；中午在学校吃米饭、蒸鱼和炒青菜；下午打完球喝一瓶牛奶、吃一根香蕉；晚上跟家人吃豆腐汤和鸡肉。\n" +
         "> **林医生点评：** 不吃正餐或者吃太多油炸快餐都对中学生长身体不利。只有三餐规律、荤素搭配，才是真正的健康饮食！\n\n" +
         "What is Dr Lin's verdict?",
       options: [
@@ -674,7 +674,7 @@ export const paper: ExamPaper = {
       guideRef: "addition-simultaneous",
       difficulty: "challenge",
       question:
-        "Read this review of a new community library café in Bukit Timah (**武吉知马**):\n\n" +
+        "Read this review of a new bookshop café in Bukit Timah (**武吉知马**):\n\n" +
         "> **这家新开的书店咖啡馆环境特别安静。周末很多中学生喜欢来这里，一边喝热茶或者果汁，一边写作业。这里的简餐不但味道清淡健康，而且学生凭学生证买单还能打九折！难怪才开了一个月，就已经这么受欢迎了。**\n\n" +
         "If a student shows their **student ID card** (**学生证**) when paying for a **S$20** meal here (**打九折** = 90% of original price, i.e. 10% off), how much do they pay, and why do students love coming here?",
       options: [
@@ -699,7 +699,7 @@ export const paper: ExamPaper = {
       difficulty: "challenge",
       question:
         "Read this passage written by a Singaporean student after a two-week school exchange in Hangzhou (**杭州**):\n\n" +
-        "> **虽然这次去杭州交流只有短短两个星期，但是我的中文进步得非常快。刚开始的时候，因为杭州人说话比我们的中文老师快一点儿，所以我常常听不懂；不过住在我家的寄宿家庭姐姐每天晚饭以后都耐心地陪我聊天，还带我去菜市场学怎么买菜、讲价。回新加坡以前，我已经能自己用中文在餐厅点菜、买单了！**\n\n" +
+        "> **虽然这次去杭州交流只有短短两个星期，但是我的中文进步得非常快。刚开始的时候，因为杭州人说话比我们的中文老师快一点儿，所以我常常听不懂；不过寄宿家庭的姐姐每天晚饭以后都耐心地陪我聊天，还带我去菜市场学怎么买菜、讲价。回新加坡以前，我已经能自己用中文在餐厅点菜、买单了！**\n\n" +
         "What helped the writer overcome her initial listening difficulty in Hangzhou?",
       options: [
         "She spoke only English for the entire two weeks and used a translation app at restaurants.",
@@ -710,7 +710,7 @@ export const paper: ExamPaper = {
       answerIndex: 1,
       hints: [
         "First spot the problem: **因为杭州人说话比我们的中文老师快一点儿，所以我常常听不懂**.",
-        "Then read what changed after **不过** (*búguò*, however): **住在我家的寄宿家庭姐姐每天晚饭以后都耐心地陪我聊天，还带我去菜市场……**.",
+        "Then read what changed after **不过** (*búguò*, however): **寄宿家庭的姐姐每天晚饭以后都耐心地陪我聊天，还带我去菜市场……**.",
       ],
       explanation:
         "At first she often couldn't understand local speakers because they spoke slightly faster than her teacher (**比我们的中文老师快一点儿**). However (**不过**), her host-family older sister (**寄宿家庭姐姐**) patiently chatted with her after dinner every evening and took her to the market to practise buying groceries and bargaining (**学怎么买菜、讲价**), enabling her to order and pay the bill independently in Mandarin before flying back to Singapore.",
@@ -760,7 +760,7 @@ export const paper: ExamPaper = {
       marks: 6,
       question:
         "**IGCSE 0547 Extended Writing Task 1 — Email to a New Pen-Pal in Beijing (给北京笔友的信 — 6 marks):**\n\n" +
-        "Write an email of **80–130 Chinese characters** in **Simplified Hanzi** introducing yourself to your new Year 8 pen-pal **王明** (*Wáng Míng*) in Beijing. You **must** cover all **6 points** below:\n\n" +
+        "Write an email of **130–180 Chinese characters** in **Simplified Hanzi** introducing yourself to your new Year 8 pen-pal **王明** (*Wáng Míng*) in Beijing. You **must** cover all **6 points** below:\n\n" +
         "1. Your **name, age, year group** (**八年级**), and that you live in **Singapore** (**新加坡**).\n" +
         "2. How many people are in your **family** (using **口**), who they are, and whether you have any **pets**.\n" +
         "3. Your typical **school-day routine** (at least **two** clock times + actions in **Subject + Time + Verb** order).\n" +
@@ -773,7 +773,7 @@ export const paper: ExamPaper = {
         "Include a hobby + reason (**我最喜欢打羽毛球，因为不但好玩，而且对身体很好**), a meal sentence, and a closing question (**你平时喜欢做什么运动呢？**).",
       ],
       modelAnswer:
-        "王明，你好！很高兴认识你！我叫林家豪，今年十三岁，现在住在新加坡，上八年级。我家有四口人：爸爸、妈妈、妹妹和我，我们还养了一只可爱的小狗。我每天早上六点半起床，吃两个鸡蛋和喝一杯热牛奶以后，七点一刻坐校车去上学。放学以后，我常常在学校体育馆跟朋友一起打羽毛球。因为打羽毛球不但很有意思，而且对身体很好，所以我最喜欢这项运动。你平时喜欢做什么运动呢？希望快点收到你的回信！",
+        "王明，你好！很高兴认识你！我叫林家豪，今年十三岁，现在住在新加坡，上八年级。我家有四口人：爸爸、妈妈、妹妹和我，我们还养了一只可爱的小狗。我每天早上六点半起床，吃两个鸡蛋、喝一杯热牛奶以后，七点一刻坐校车去上学。放学以后，我常常在学校体育馆跟朋友一起打羽毛球。因为打羽毛球不但很有意思，而且对身体很好，所以我最喜欢这项运动。你平时喜欢做什么运动呢？希望快点收到你的回信！",
       markScheme: [
         {
           point: "Introduces name, age, Year 8 (八年级), and living in Singapore (新加坡)",
@@ -812,7 +812,7 @@ export const paper: ExamPaper = {
       marks: 6,
       question:
         "**IGCSE 0547 Extended Writing Task 2 — Climate, Seasons & Travel Essay (新加坡与四季之旅 — 6 marks):**\n\n" +
-        "Your school Mandarin magazine is running a competition titled **《我最喜欢的季节》** (*My Favourite Season*). Write an article of **80–130 Chinese characters** in **Simplified Hanzi** covering **all 6 points**:\n\n" +
+        "Your school Mandarin magazine is running a competition titled **《我最喜欢的季节》** (*My Favourite Season*). Write an article of **130–180 Chinese characters** in **Simplified Hanzi** covering **all 6 points**:\n\n" +
         "1. Describe **Singapore's weather and climate** across the year (e.g. hot, humid **潮湿**, rainy, no winter).\n" +
         "2. Compare Singapore's climate with **another city or country** you have visited (**去过**) or want to visit using a **比** or **没有** comparison (with NO **很** after **比**!).\n" +
         "3. State clearly **which season you like best** (**我最喜欢……**) and **why**.\n" +
@@ -864,7 +864,7 @@ export const paper: ExamPaper = {
       marks: 6,
       question:
         "**IGCSE 0547 Extended Writing Task 3 — Celebrating a Birthday Meal Out (难忘的生日晚餐 — 6 marks):**\n\n" +
-        "Write a blog post of **80–130 Chinese characters** in **Simplified Hanzi** recounting a meal out at a restaurant or hawker centre in Singapore to celebrate a family member's birthday. Cover **all 6 points**:\n\n" +
+        "Write a blog post of **130–180 Chinese characters** in **Simplified Hanzi** recounting a meal out at a restaurant or hawker centre in Singapore to celebrate a family member's birthday. Cover **all 6 points**:\n\n" +
         "1. **When, with whom, and where** you went (using **STPV** + **跟……一起**).\n" +
         "2. **What food and drinks** your family ordered (using at least **three** accurate classifiers such as **盘, 碗, 只, 杯, 壶, 瓶**).\n" +
         "3. Describe the **flavours** of the dishes (e.g. **甜, 酸, 辣, 咸, 清淡, 香, 好吃 / 好喝**) and any dietary preference.\n" +

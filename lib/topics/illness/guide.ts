@@ -451,7 +451,7 @@ In English, 'more' and 'less' usually come *after* the verb or noun ('rest **mor
       heading: "Writing a sick-leave message & recovery diary",
       discovery: {
         problem:
-          "You wake up in Singapore with a 38.8°C fever and a bad cough, and need to email or write a **请假条** (*qǐngjiàtiáo*, sick-leave note) to Teacher Wang (**王老师**). Which pronoun should you use for 'you' to show respect, and what four pieces of information make a 5/5 IGCSE sick-leave message?",
+          "You wake up in Singapore with a 38.5°C fever and a bad cough, and need to email or write a **请假条** (*qǐngjiàtiáo*, sick-leave note) to Teacher Wang (**王老师**). Which pronoun should you use for 'you' to show respect, and what four pieces of information make a 5/5 IGCSE sick-leave message?",
         idea:
           "Always address a teacher with respectful **您** (*nín* — notice **心** heart underneath **你**!) rather than plain **你**, and hit the 4-part checklist: **(1) Symptoms & when they started → (2) Clinic visit & doctor's advice → (3) Exact leave request (请假) → (4) Polite closing & date**!",
       },

@@ -530,7 +530,7 @@ const ROUTINE_EVENTS = [
   { hz: "吃午饭", py: "chī wǔfàn", enI: "eat lunch", en3: "eats lunch", periods: ["中午"], hours: [12] },
   { hz: "放学", py: "fàngxué", enI: "finish school", en3: "finishes school", periods: ["下午"], hours: [2, 3, 4] },
   { hz: "回家", py: "huí jiā", enI: "go home", en3: "goes home", periods: ["下午"], hours: [3, 4, 5] },
-  { hz: "做作业", py: "zuò zuòyè", enI: "do homework", en3: "does homework", periods: ["下午", "晚上"], hours: [4, 5, 7, 8], place: { hz: "在家", py: "zài jiā", en: "at home" } },
+  { hz: "做作业", py: "zuò zuòyè", enI: "do homework", en3: "does homework", periods: ["下午"], hours: [4, 5], place: { hz: "在家", py: "zài jiā", en: "at home" } },
   { hz: "吃晚饭", py: "chī wǎnfàn", enI: "eat dinner", en3: "eats dinner", periods: ["晚上"], hours: [6, 7, 8], place: { hz: "在家", py: "zài jiā", en: "at home" } },
   { hz: "睡觉", py: "shuìjiào", enI: "go to bed", en3: "goes to bed", periods: ["晚上"], hours: [9, 10] },
 ] as const;
@@ -601,7 +601,7 @@ const stpvRoutineDrill: Drill = {
         prompt: `Unscramble these blocks into a natural Mandarin sentence:\n**${blocks.join(" / ")}**`,
         answer: {
           type: "text",
-          accept: [fullHz, `${fullHz}。`, altHz, `${altHz}。`, fullPy],
+          accept: [fullHz, `${fullHz}。`, altHz, `${altHz}。`, `每天${perHz}${subj.hz}${hObj.hz}${minHz}${ev.hz}`, fullPy],
           display: `${fullHz}。 (${fullPy}.)`,
         },
         traps: [

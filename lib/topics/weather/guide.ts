@@ -246,7 +246,7 @@ Look closely at the top of **雪** (*xuě*, snow), **雷** (*léi*, thunder), **
 
   <rect x="22" y="48" width="184" height="136" rx="12" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
   <text x="114" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#334155">昨天 (Yesterday)</text>
-  <text x="114" y="98" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#15803d">✓ 昨天下雨了 (27°C)</text>
+  <text x="114" y="98" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#15803d">Positive: 昨天下雨了 (27°C)</text>
   <text x="114" y="122" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#c81e1e">✗ 昨天没下雨 (NO 了!)</text>
   <text x="114" y="156" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">Past: Verb + 了 / 没 + Verb</text>
 
@@ -258,8 +258,8 @@ Look closely at the top of **雪** (*xuě*, snow), **雷** (*léi*, thunder), **
 
   <rect x="434" y="48" width="184" height="136" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
   <text x="526" y="72" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0369a1">明天 (Tomorrow)</text>
-  <text x="526" y="98" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#15803d">✓ 明天会下大雨</text>
-  <text x="526" y="122" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#c81e1e">✗ 明天不会下雪</text>
+  <text x="526" y="98" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#15803d">Positive: 明天会下大雨</text>
+  <text x="526" y="122" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#c81e1e">Negative: 明天不会下雪</text>
   <text x="526" y="156" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">Future prediction: 会 / 不会</text>
 
   <rect x="60" y="198" width="520" height="44" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
@@ -384,7 +384,7 @@ Look closely at the top of **雪** (*xuě*, snow), **雷** (*léi*, thunder), **
       keyPoints: [
         "Always write **both halves** of **因为…，所以…** (*because…, therefore…*) for complete Mandarin style.",
         "In **如果…，Subject + 就 + Verb**, **就** is an adverb, so it **must** follow the subject (**我就去**, never *就我去*).",
-        "Don't mix up homophones: **带** (*dài* = bring/carry, **带一把雨伞**) vs **待** (*dāi* = stay, **待在家**).",
+        "Don't mix up near-homophones: **带** (*dài* = bring/carry, **带一把雨伞**) vs **待** (*dāi* = stay, **待在家**).",
         "Use **把** (*bǎ*) as the measure word for **雨伞** (*yǔsǎn*, umbrella).",
       ],
       whyItWorks:
@@ -570,7 +570,7 @@ Look closely at the top of **雪** (*xuě*, snow), **雷** (*léi*, thunder), **
         emoji: "📺",
       },
       {
-        title: "Harbin International Ice & Snow Festival (哈尔滨冰雪大世界)",
+        title: "Harbin Ice and Snow World (哈尔滨冰雪大世界)",
         detail:
           "Because Harbin stays below 零下十度 for months, sculptors carve full-sized glowing castles out of frozen Songhua River ice blocks that never melt until March!",
         emoji: "🧊",

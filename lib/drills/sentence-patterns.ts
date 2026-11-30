@@ -218,9 +218,9 @@ const CONTRAST_PAIRS: readonly {
     concHz: "今天天气有点儿热",
     concPy: "jīntiān tiānqì yǒudiǎnr rè",
     concEn: "today's weather is a bit hot",
-    contHz: "没有下雨",
-    contPy: "méiyǒu xià yǔ",
-    contEn: "it didn't rain",
+    contHz: "很舒服",
+    contPy: "hěn shūfu",
+    contEn: "very comfortable",
   },
 ];
 
