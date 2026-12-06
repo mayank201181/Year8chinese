@@ -65,24 +65,24 @@ function topicCount(paper: ExamPaper): number {
 
 const TIPS = [
   {
-    icon: "✏️",
-    title: "Show your working on paper",
-    text: "Keep scrap paper and a pencil beside you. Writing each step makes slips easy to spot — and in a real exam, method earns marks even when the final answer is wrong.",
+    icon: "🀄",
+    title: "Read the characters carefully",
+    text: "Look closely at radicals and similar-looking characters (like 太 vs 大 or 天 vs 夫) before choosing or writing your answer.",
   },
   {
-    icon: "📏",
-    title: "Check units and rounding",
-    text: "Before you type, re-read the question: cm or cm²? To 1 decimal place or 3 significant figures? A fraction or a decimal?",
+    icon: "🧭",
+    title: "Check word order and measure words",
+    text: "Remember Mandarin Time–Place–Action word order and pair every number with the right measure word (个, 口, 碗, 件, 本).",
   },
   {
     icon: "⏭️",
     title: "Skip and come back",
-    text: "Stuck for more than a couple of minutes? Jump ahead with the numbered buttons and return later with fresh eyes. Easy marks first.",
+    text: "Stuck on a passage or translation? Jump ahead with the numbered buttons, collect the marks you know, and return with fresh eyes.",
   },
   {
     icon: "🔍",
-    title: "Estimate, then check",
-    text: "A quick estimate tells you whether an answer is sensible. Leave five minutes at the end to look back over everything.",
+    title: "Re-read for detail and tenses",
+    text: "Check time words (昨天, 明天, 已经, 正在) and particles (了, 过, 吗, 呢), and leave five minutes to review your written answers.",
   },
 ];
 
@@ -195,7 +195,7 @@ export function ExamView({ papers, topicTitles, practiceTopics = [] }: ExamViewP
           <span className="chip">{running.timed ? `⏱ Timed · ${active.minutes} min` : "Untimed"}</span>
         </div>
         <p className="rounded-xl bg-surface-2 px-4 py-2.5 text-sm text-ink-2">
-          <strong className="text-ink">No dictionary, no translator.</strong> Work it out from what you know — use the accent keys for á é í ó ú ñ.
+          <strong className="text-ink">No dictionary, no translator.</strong> Work it out from what you know — check characters, Pinyin tones and word order carefully.
         </p>
         <PaperRunner
           key={`${active.id}:${running.timed ? "timed" : "untimed"}`}
@@ -342,7 +342,7 @@ export function ExamView({ papers, topicTitles, practiceTopics = [] }: ExamViewP
                             <Switch checked={useTimer && timerAvailable} onChange={setUseTimer} disabled={!timerAvailable} labelledBy={`${headingId}-timer`} describedBy={`${headingId}-timer-desc`} />
                           </div>
                           <ul className="mt-3 list-disc space-y-0.5 pl-5 text-sm text-ink-2">
-                            <li>{paper.calculator ? "Translation and writing: accents count — use the accent keys." : "Reading and grammar: read each passage twice before you answer."}</li>
+                            <li>{paper.calculator ? "Translation and writing: check characters, Pinyin tones, measure words and Time–Place–Action word order." : "Reading and grammar: read each passage twice before you answer."}</li>
                             <li>MCQ and short answers are marked when you press “Finish & mark”. Written answers are AI-marked against the mark scheme when you review them.</li>
                           </ul>
                           <div className="mt-4 flex flex-wrap gap-2">
