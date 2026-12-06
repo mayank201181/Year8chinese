@@ -1,0 +1,563 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Four Seasons & Clothing",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 72.105,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 10.136,
+     "cap": "Room M4, Marina Cove School, Singapore. Outside it is 32°C and humid, yet Chloe is dragging a giant winter suitcase for December holidays in Beijing and Harbin.",
+     "who": "narr"
+    },
+    {
+     "id": "draft",
+     "start": 10.436,
+     "end": 26.948,
+     "cap": "**Chloe:** Hear my packing script! **新加坡都一年四季很热，北京的冬天比新加坡很冷！我要穿一顶帽子、戴一双运动鞋、穿一双牛仔裤！行李箱里要戴一副眼睛！虽然新加坡不下雪，我最喜欢冬天！**",
+     "who": "chloe"
+    },
+    {
+     "id": "tone",
+     "start": 27.248,
+     "end": 34.011,
+     "cap": "**Tone:** Freeze! You parked **都** (dōu, all) BEFORE **一年四季**, AND crammed illegal **很** (hěn) inside a **比** (bǐ) comparison!",
+     "who": "tone"
+    },
+    {
+     "id": "brush",
+     "start": 34.311,
+     "end": 40.476,
+     "cap": "**Brush:** Worse! You swapped **穿** (chuān) and **戴** (dài) on hats and trainers, AND called jeans **一双牛仔裤** instead of **一条牛仔裤** (yì tiáo niúzǎikù)!",
+     "who": "brush"
+    },
+    {
+     "id": "bao",
+     "start": 40.776,
+     "end": 46.301,
+     "cap": "**Bao:** Plus you wrote **戴一副眼睛** — wearing eyeballs instead of packing glasses (**带一副眼镜**) — AND left **虽然** (although) dangling without **但是** (but)!",
+     "who": "bao"
+    },
+    {
+     "id": "laoshi",
+     "start": 46.601,
+     "end": 54.58,
+     "cap": "**Lǎoshī Lin:** Deep breath, Chloe! In Singapore our daily outfit is **一件T恤衫** (a T-shirt) and **一条短裤** (shorts), so flying to **北京**, **哈尔滨**, or **伦敦** needs sharp seasonal Mandarin.",
+     "who": "laoshi"
+    },
+    {
+     "id": "roadmap",
+     "start": 54.88,
+     "end": 65.76,
+     "cap": "**Chloe:** Five steps to rescue my suitcase: the four seasons, comparing Singapore and Beijing, **穿** vs **戴** and classifiers, seasonal activities and packing, and top-band writing!",
+     "who": "chloe"
+    },
+    {
+     "id": "title",
+     "start": 66.06,
+     "end": 70.305,
+     "cap": "**TONE PATROL** — Episode 4: Four Seasons & Clothing.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "fourseasons",
+   "title": "The four seasons: 春天, 夏天, 秋天, 冬天",
+   "short": "Four seasons",
+   "card": true,
+   "start": 72.105,
+   "end": 174.185,
+   "lines": [
+    {
+     "id": "year",
+     "start": 73.905,
+     "end": 86.364,
+     "cap": "**Lǎoshī Lin:** A year has four seasons: **一年有四个季节** (Yìnián yǒu sì ge jìjié). Speech adds **天** (tiān): **春天**, **夏天**, **秋天**, **冬天**. Four-character sayings — **成语** (chéngyǔ, idioms) — shrink them to **春夏秋冬**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "wheel1",
+     "start": 86.664,
+     "end": 97.032,
+     "cap": "**Bao:** Spin our season wheel! **春天** (chūntiān, spring) is **暖和** (nuǎnhuo, warm) and **常下小雨** — upgrade to **春暖花开** (warm spring, blooming flowers). **夏天** (xiàtiān, summer) is **炎热** (yánrè, scorching) and **常下大雨** — **烈日炎炎** or **又热又潮湿** (hot and humid)!",
+     "who": "bao"
+    },
+    {
+     "id": "wheel2",
+     "start": 97.332,
+     "end": 110.431,
+     "cap": "**Tone:** Now the cool half! **秋天** (qiūtiān, autumn) is **凉快** (liángkuai, cool) and **干燥** (gānzào, dry) — drop in **秋高气爽** (qiū gāo qì shuǎng, clear skies and crisp air)! **冬天** (dōngtiān, winter) is **寒冷** (hánlěng, freezing) and **常下雪** — **冰天雪地** (world of ice and snow)!",
+     "who": "tone"
+    },
+    {
+     "id": "radicals",
+     "start": 110.731,
+     "end": 125.856,
+     "cap": "**Brush:** Radical Detective — meaning clues built right into characters! **春** hides warm sun **日** under sprouting shoots. **秋** pairs harvest grain **禾** with fire **火** for red autumn leaves. And **冬** and **寒** both hold 2-dot ice crystals **冫**!",
+     "who": "brush"
+    },
+    {
+     "id": "doublefire",
+     "start": 126.156,
+     "end": 136.439,
+     "cap": "**Tone:** Bonus trick! **炎** (yán, scorching, in **炎热**) stacks TWO **火** fires vertically! Chinese even uses triplication: three **火** makes **焱** (blazing flames), and three **木** trees makes **森** (dense forest)!",
+     "who": "tone"
+    },
+    {
+     "id": "favourite",
+     "start": 136.739,
+     "end": 146.616,
+     "cap": "**Lǎoshī Lin:** Ask someone's favourite season: **你最喜欢哪个季节？为什么？** (Nǐ zuì xǐhuan nǎge jìjié? Wèishénme?) Use balanced **不 + Adj 1 + 也不 + Adj 2**: **我最喜欢秋天，因为秋天不冷也不热，非常凉快。**",
+     "who": "laoshi"
+    },
+    {
+     "id": "zuitrap",
+     "start": 146.916,
+     "end": 159.225,
+     "cap": "**Brush:** Grammar check! **喜欢** (to like) is a verb, and **最** (zuì, most) is an **adverb** (a word scaling a verb or adjective): **最喜欢** = like the most! Say **我最喜欢冬天** or **我最喜欢的季节是秋天** — NEVER **我的最喜欢季节**!",
+     "who": "brush"
+    },
+    {
+     "id": "worked",
+     "start": 159.525,
+     "end": 173.285,
+     "cap": "**Chloe:** Worked example: 'I like spring best, because spring is very warm and flowers bloom.' → **我最喜欢春天，因为春天春暖花开，非常暖和。** And lock in **秋高气爽** for crisp autumn skies!",
+     "who": "chloe"
+    }
+   ]
+  },
+  {
+   "id": "climates",
+   "title": "Comparing climates: 新加坡 vs 北京",
+   "short": "SG vs Beijing",
+   "card": true,
+   "start": 174.185,
+   "end": 267.389,
+   "lines": [
+    {
+     "id": "sg",
+     "start": 175.985,
+     "end": 188.7,
+     "cap": "**Bao:** Start in **新加坡** (1° north of the equator) — tropical climate (**热带气候**)! **新加坡一年四季都很热，没有冬天，也没有秋天。** Always 26–33°C, **一年四季如夏** (like summer all year), **又热又潮湿**, **常常下大雨**, and **从来不下雪**!",
+     "who": "bao"
+    },
+    {
+     "id": "bj",
+     "start": 189.0,
+     "end": 202.611,
+     "cap": "**Lǎoshī Lin:** Now fly to **北京** (40° north) — **四季分明** (sìjì fēnmíng, four distinct seasons)! **北京气候四季分明：春天暖和，夏天炎热，秋天凉快，冬天寒冷。** Its thermometer swings from **−10°C** dry snow up to **35°C** — even **三十七度** (37°C) in July, hotter than Singapore's **三十二度**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "doulock",
+     "start": 202.911,
+     "end": 214.047,
+     "cap": "**Brush:** Word-order lock on **都** (dōu, all)! Because **都** is an adverb, it MUST stand **after** **一年四季** and right before **很热**: **新加坡一年四季都很热** ✓ — NEVER **新加坡都一年四季很热** ✗!",
+     "who": "brush"
+    },
+    {
+     "id": "bitrap",
+     "start": 214.347,
+     "end": 227.403,
+     "cap": "**Tone:** Comparison Pattern 1: **A + 比 + B + Adj (+ 得多 / 一点儿)**! **很** (hěn) is ILLEGAL inside **比** (bǐ)! Never write **北京的冬天比新加坡很冷** ✗ — delete **很**, or place **得多** (much more) **after** the adjective: **北京的冬天比新加坡冷得多！**",
+     "who": "tone"
+    },
+    {
+     "id": "samediff",
+     "start": 227.703,
+     "end": 239.628,
+     "cap": "**Lǎoshī Lin:** Patterns 2 and 3 set the pair side by side with **跟 / 和** ('with'), then give the verdict! Different: **新加坡的气候跟北京很不一样。** Same: **北京的夏天跟新加坡一样热！**",
+     "who": "laoshi"
+    },
+    {
+     "id": "worked",
+     "start": 239.928,
+     "end": 252.045,
+     "cap": "**Chloe:** Worked example: 'Singapore's climate is different from Beijing's; Beijing's winter is much colder than Singapore's.' → **新加坡的气候跟北京不一样，北京的冬天比新加坡冷得多。** Zero **很**, **得多** after **冷**!",
+     "who": "chloe"
+    },
+    {
+     "id": "realworld",
+     "start": 252.345,
+     "end": 266.489,
+     "cap": "**Bao:** Real-world twins! High-plateau **昆明** (Kunming, 1,900 m) stays 18–22°C all year — **春城昆明，四季如春**! And when Singapore's December monsoon dips to **二十二度** (22°C), Orchard Road happily wears **毛衣** and **外套**!",
+     "who": "bao"
+    }
+   ]
+  },
+  {
+   "id": "clothing",
+   "title": "Clothes & accessories: 穿 vs 戴",
+   "short": "穿 vs 戴",
+   "card": true,
+   "start": 267.389,
+   "end": 386.409,
+   "lines": [
+    {
+     "id": "split",
+     "start": 269.189,
+     "end": 282.437,
+     "cap": "**Lǎoshī Lin:** English uses one verb 'wear', while Mandarin splits it cleanly! **穿** (chuān, hole **穴** + tooth **牙**) means passing your body or limbs **through** core clothes and footwear. **戴** (dài) means perching, wrapping, or clipping an accessory onto your head, face, neck, hands, or wrist!",
+     "who": "laoshi"
+    },
+    {
+     "id": "chuan_top",
+     "start": 282.737,
+     "end": 296.775,
+     "cap": "**Brush:** Match **穿** and **戴** with five clothing **classifiers** — counting words slotted between number and noun! Under **穿**, tops and coats take **件** (jiàn): **一件衬衫** (shirt), **T恤衫** (T-shirt), **毛衣** (jumper), **外套** (jacket), **大衣** (overcoat), **羽绒服** (puffer jacket)!",
+     "who": "brush"
+    },
+    {
+     "id": "chuan_bot",
+     "start": 297.075,
+     "end": 310.152,
+     "cap": "**Chloe:** Still under **穿**, long lower-body garments take **条** (tiáo): **一条裤子** (trousers), **短裤** (shorts), **牛仔裤** (niúzǎikù, jeans — literally 'cowboy trousers' **牛+仔+裤**!), **裙子** (skirt), **连衣裙** (dress)! NEVER say **一双裤子**!",
+     "who": "chloe"
+    },
+    {
+     "id": "washline",
+     "start": 310.452,
+     "end": 323.849,
+     "cap": "**Bao:** Use the **Washing-Line Test**! Pick up jeans or a skirt: **one connected piece** = **条**! Pick up one trainer or sock and the other stays behind: **two separate pieces** = **双** (shuāng)! Footwear ALWAYS takes **穿**: **穿一双运动鞋 / 皮鞋 / 凉鞋 / 靴子 / 袜子** — NEVER **戴运动鞋**!",
+     "who": "bao"
+    },
+    {
+     "id": "dai_acc",
+     "start": 324.149,
+     "end": 337.76,
+     "cap": "**Tone:** Switch verb to **戴** (dài) for accessories! **戴一顶帽子** (yì dǐng màozi — **顶** = peak, like **屋顶** rooftop, **山顶** mountain peak)! Plus **戴一条围巾** (scarf) or **领带** (tie), **戴一双手套** (gloves — outer accessory, unlike base **穿袜子**!), **戴一副眼镜 / 太阳镜**, and **戴一块手表** (watch)!",
+     "who": "tone"
+    },
+    {
+     "id": "glasses",
+     "start": 338.06,
+     "end": 349.537,
+     "cap": "**Tone:** Reading-exam trap! **眼镜** (yǎnjìng, 4th tone) has metal/mirror **钅** in **镜** = glasses (**戴一副眼镜** ✓). **眼睛** (yǎnjing, neutral tone) has eye **目** = eyeballs! Never write **戴着一双眼睛**!",
+     "who": "tone"
+    },
+    {
+     "id": "radical",
+     "start": 349.837,
+     "end": 363.107,
+     "cap": "**Brush:** Writing trap! Check the left of **衬衫**, **裤子**, **裙子**, **袜子**: clothing radical **衤** (yīzìpáng, from **衣**) has **TWO little strokes** on the right (5 strokes total) — clothes need **two sleeves**! Never draw 4-stroke altar radical **礻** (**祝 / 神**)!",
+     "who": "brush"
+    },
+    {
+     "id": "colours",
+     "start": 363.407,
+     "end": 373.945,
+     "cap": "**Lǎoshī Lin:** Add colours with **Number + Classifier + Colour + 的 + Noun** — keep **的** after two-character colours (**红色, 蓝色, 白色, 黑色**): **姐姐穿一件红色的毛衣和一条蓝色的牛仔裤。**",
+     "who": "laoshi"
+    },
+    {
+     "id": "worked",
+     "start": 374.245,
+     "end": 385.509,
+     "cap": "**Chloe:** Worked winter outfit: 'In winter he wears a black coat, blue jeans, a hat and a red scarf.' Group **穿** first, then **戴**: **冬天他穿一件黑色的大衣和一条蓝色的牛仔裤，戴一顶帽子和一条红色的围巾。**",
+     "who": "chloe"
+    }
+   ]
+  },
+  {
+   "id": "activities",
+   "title": "Seasonal activities & suitcase packing",
+   "short": "Activities & bag",
+   "card": true,
+   "start": 386.409,
+   "end": 474.707,
+   "lines": [
+    {
+     "id": "trio",
+     "start": 388.209,
+     "end": 401.756,
+     "cap": "**Lǎoshī Lin:** Untangle **带**, **穿**, and **戴**! **带** (dài) and **戴** (dài) are **homophones** — identical sound, totally different characters! **带** = pack or bring in your bag (**带一件羽绒服**, **带一把雨伞**); **穿** = wear clothes/shoes; **戴** = put on accessories!",
+     "who": "laoshi"
+    },
+    {
+     "id": "harbin",
+     "start": 402.056,
+     "end": 412.403,
+     "cap": "**Chloe:** See all three in one December Harbin sentence: **十二月去哈尔滨旅行，行李箱里要带一件羽绒服；到了哈尔滨，要穿羽绒服、戴帽子和手套去堆雪人！** Pack (**带**), dress (**穿**), accessorise (**戴**)!",
+     "who": "chloe"
+    },
+    {
+     "id": "seasons_act",
+     "start": 412.703,
+     "end": 427.615,
+     "cap": "**Bao:** Four-season activities! **春天**: **去公园看花** (blossoms), **去植物园野餐** (Botanic Gardens picnic), **散步**. **夏天**: **去海边游泳**, **吃冰淇淋**. **秋天**: **去爬山** (hike), **看红叶** (**北京香山红叶** in October!), **骑自行车**. **冬天**: **去滑雪** (ski), **滑冰**, **在院子里堆雪人** (build a snowman)!",
+     "who": "bao"
+    },
+    {
+     "id": "stpv",
+     "start": 427.915,
+     "end": 440.011,
+     "cap": "**Brush:** Keep golden **STPV word order** — Time (Season) + Subject + Place + Action! **夏天我常常去圣淘沙游泳。** (In summer I often swim at Sentosa.) **十二月我们全家打算去日本滑雪。** (In December our whole family plans to ski in Japan!)",
+     "who": "brush"
+    },
+    {
+     "id": "serial",
+     "start": 440.311,
+     "end": 449.505,
+     "cap": "**Lǎoshī Lin:** Mandarin uses **serial verbs** — chaining verbs in chronological time order! In **穿羽绒服去滑雪**, step 1 is putting on the jacket (**穿…**), step 2 is going to the slope (**去…**), step 3 is skiing (**滑雪**)!",
+     "who": "laoshi"
+    },
+    {
+     "id": "suitcase",
+     "start": 449.805,
+     "end": 464.483,
+     "cap": "**Bao:** Packing (**收拾行李箱** shōushi xínglǐxiāng) at Changi Airport (**樟宜机场**): **我下个星期去北京旅行，正在收拾行李箱呢。因为北京现在是冬天，所以我带了一件羽绒服、两条牛仔裤、一顶帽子和一双手套。** Notice in June, **北京** needs T-shirts while **悉尼** (Sydney) needs winter coats!",
+     "who": "bao"
+    },
+    {
+     "id": "worked",
+     "start": 464.783,
+     "end": 473.807,
+     "cap": "**Chloe:** Worked autumn sentence: 'In autumn I like wearing a jumper and trainers to go hiking and see red leaves.' → **秋天我喜欢穿一件毛衣和一双运动鞋去爬山、看红叶。**",
+     "who": "chloe"
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "title": "Writing about seasons, climate & outfits",
+   "short": "Top-band writing",
+   "card": true,
+   "start": 474.707,
+   "end": 570.3,
+   "lines": [
+    {
+     "id": "compare",
+     "start": 476.507,
+     "end": 490.032,
+     "cap": "**Lǎoshī Lin:** Compare two IGCSE 0547 answers! Band 3 writes five choppy bursts: **我住在新加坡。新加坡很热。我穿T恤衫。我喜欢冬天。冬天冷。** Band 1 weaves climate, idioms, outfits, comparisons, and plans into smooth prose!",
+     "who": "laoshi"
+    },
+    {
+     "id": "upgrades",
+     "start": 490.332,
+     "end": 505.905,
+     "cap": "**Tone:** Count the Band 1 upgrades: **虽然我住在一年四季如夏的新加坡，每天都穿T恤衫和短裤，但是我最喜欢的季节是冬天！因为北京的冬天常常下大雪，比新加坡凉快得多，所以我十二月打算带羽绒服和围巾去北京滑雪、堆雪人。**",
+     "who": "tone"
+    },
+    {
+     "id": "suiran",
+     "start": 506.205,
+     "end": 518.877,
+     "cap": "**Brush:** Guard Mandarin's **paired connectors** — twin linking words where BOTH halves stay! **虽然** (suīrán, although) MUST partner with **但是** (dànshì) or **可是** (kěshì, but) in clause 2! Never leave **虽然** hanging alone!",
+     "who": "brush"
+    },
+    {
+     "id": "worked",
+     "start": 519.177,
+     "end": 528.521,
+     "cap": "**Chloe:** Worked upgrade: combine 'Singapore does not snow' and 'I like winter best.' → **虽然新加坡不下雪，但是我最喜欢冬天。** (Suīrán Xīnjiāpō bú xià xuě, dànshì wǒ zuì xǐhuan dōngtiān.)",
+     "who": "chloe"
+    },
+    {
+     "id": "blueprint1",
+     "start": 528.821,
+     "end": 542.901,
+     "cap": "**Bao:** Follow our **4-Step Blueprint** (80–130 characters)! **1. Home & Outfit:** **我住在新加坡。新加坡没有冬天，一年四季如夏，每天都很热、很潮湿，所以我平常穿一件T恤衫、一条短裤和一双运动鞋。** **2. Contrast:** **中国的气候跟新加坡很不一样，北京四季分明：春天春暖花开，秋天秋高气爽。**",
+     "who": "bao"
+    },
+    {
+     "id": "blueprint2",
+     "start": 543.201,
+     "end": 557.388,
+     "cap": "**Lǎoshī Lin:** **3. Favourite Season & Outfits:** **虽然新加坡不下雪，但是我最喜欢冬天，因为冬天可以穿漂亮的毛衣和大衣，戴红色的围巾和手套。** **4. Holiday Plan:** **今年十二月放假的时候，我们全家打算去哈尔滨看冰灯、滑雪和堆雪人！**",
+     "who": "laoshi"
+    },
+    {
+     "id": "marks",
+     "start": 557.688,
+     "end": 569.4,
+     "cap": "**Brush:** Top examiner tip! Contrasting **穿** vs **戴**, varied classifiers (**件, 条, 双, 顶, 副**), one 4-character idiom (**四季如夏 / 四季分明 / 春暖花开 / 秋高气爽**), plus **虽然…但是…** and **比** ticks every Language Range box!",
+     "who": "brush"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 570.3,
+   "end": 638.289,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 572.1,
+     "end": 577.241,
+     "cap": "**Lǎoshī Lin:** Before the bell — four visual memory hooks and six classic exam traps that save easy marks!",
+     "who": "laoshi"
+    },
+    {
+     "id": "hooks",
+     "start": 577.541,
+     "end": 591.941,
+     "cap": "**Bao:** Four hooks! **1.** **秋** = grain **禾** + fire **火**, **冬 / 寒** = 2-dot ice **冫**! **2.** Washing-Line Test: 1 piece = **条** (**裤子**), 2 pieces = **双** (**鞋 / 手套**)! **3.** **一顶帽子** sits on your head's peak (**顶**)! **4.** Clothing radical **衤** has **TWO** right strokes for two sleeves!",
+     "who": "bao"
+    },
+    {
+     "id": "t1",
+     "start": 592.241,
+     "end": 599.665,
+     "cap": "**Brush:** Trap 1: writing **一双裤子**, **一双牛仔裤**, or **一双裙子**! Trousers, jeans, and skirts are ONE connected garment — ALWAYS **一条裤子 / 一条牛仔裤 / 一条裙子**!",
+     "who": "brush"
+    },
+    {
+     "id": "t2",
+     "start": 599.965,
+     "end": 607.325,
+     "cap": "**Tone:** Trap 2: swapping **穿** and **戴**! Never write **穿帽子**, **穿眼镜**, **穿围巾**, or **戴运动鞋 / 戴袜子** — garments and footwear take **穿**, accessories take **戴**!",
+     "who": "tone"
+    },
+    {
+     "id": "t3",
+     "start": 607.625,
+     "end": 614.132,
+     "cap": "**Lǎoshī Lin:** Trap 3: jamming **很** into **比** (**北京的冬天比新加坡很冷** ✗ → **比新加坡冷得多** ✓), or placing **都** before **一年四季** (**新加坡一年四季都很热** ✓)!",
+     "who": "laoshi"
+    },
+    {
+     "id": "t4",
+     "start": 614.432,
+     "end": 621.387,
+     "cap": "**Bao:** Trap 4: mixing homophones **带** (pack: **带毛衣**) and **戴** (wear accessory: **戴帽子**), OR confusing **眼镜** (glasses, metal **钅**) with **眼睛** (eyeballs, eye **目**)!",
+     "who": "bao"
+    },
+    {
+     "id": "t5",
+     "start": 621.687,
+     "end": 629.921,
+     "cap": "**Brush:** Trap 5: dropping the 5th stroke on clothing radical **衤** (making altar **礻**) in **衬衫, 裤子, 裙子, 袜子**, OR forgetting **的** after two-character colours (**一件红色的毛衣**)!",
+     "who": "brush"
+    },
+    {
+     "id": "t6",
+     "start": 630.221,
+     "end": 637.389,
+     "cap": "**Chloe:** Trap 6: leaving **虽然…** without **但是 / 可是**, OR writing **我的最喜欢季节** instead of **我最喜欢的季节 / 我最喜欢秋天**!",
+     "who": "chloe"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 638.289,
+   "end": 770.32,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 640.089,
+     "end": 645.508,
+     "cap": "**Chloe:** Five quick-fire questions! Say each Mandarin answer out loud before the ring finishes.",
+     "who": "chloe"
+    },
+    {
+     "id": "q1",
+     "start": 645.808,
+     "end": 652.827,
+     "cap": "**Lǎoshī Lin:** Question 1: Which 4-character idiom (**成语**) means clear autumn skies and crisp air — and how do you say 'neither cold nor hot'?",
+     "who": "laoshi"
+    },
+    {
+     "id": "a1",
+     "start": 657.127,
+     "end": 662.225,
+     "cap": "**Lǎoshī Lin:** **秋高气爽** (qiū gāo qì shuǎng) and **不冷也不热** (bù lěng yě bú rè)! Drop both straight into **我最喜欢秋天**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "q2",
+     "start": 662.525,
+     "end": 670.12,
+     "cap": "**Tone:** Question 2: Fix **北京的冬天比新加坡很冷** (ban **很**!) AND translate 'Beijing's summer is as hot as Singapore's'!",
+     "who": "tone"
+    },
+    {
+     "id": "a2",
+     "start": 674.42,
+     "end": 681.673,
+     "cap": "**Tone:** **北京的冬天比新加坡冷得多** (zero **很**, **得多** after **冷**!) and **北京的夏天跟新加坡一样热！**",
+     "who": "tone"
+    },
+    {
+     "id": "q3",
+     "start": 681.973,
+     "end": 688.885,
+     "cap": "**Brush:** Question 3: Give the exact verb (**穿** or **戴**) AND classifier for (a) blue jeans, (b) a hat, and (c) glasses!",
+     "who": "brush"
+    },
+    {
+     "id": "a3",
+     "start": 693.185,
+     "end": 701.121,
+     "cap": "**Brush:** **穿一条蓝色的牛仔裤** (**条**, NOT **双**!), **戴一顶帽子** (**顶**), and **戴一副眼镜** (**副**, metal **钅** in **镜**)!",
+     "who": "brush"
+    },
+    {
+     "id": "q4",
+     "start": 701.421,
+     "end": 707.587,
+     "cap": "**Bao:** Question 4: What is the difference between **带** and **戴** — and how do you say 'build a snowman' in Mandarin?",
+     "who": "bao"
+    },
+    {
+     "id": "a4",
+     "start": 711.887,
+     "end": 718.031,
+     "cap": "**Bao:** **带** = pack or bring in your suitcase, **戴** = wear an accessory; and 'build a snowman' is **堆雪人** (duī xuěrén)!",
+     "who": "bao"
+    },
+    {
+     "id": "q5",
+     "start": 718.331,
+     "end": 725.883,
+     "cap": "**Chloe:** Question 5: Join 'Singapore does not snow' and 'I like winter best' using Mandarin's required two-part 'although… but…' pair!",
+     "who": "chloe"
+    },
+    {
+     "id": "a5",
+     "start": 730.183,
+     "end": 736.028,
+     "cap": "**Lǎoshī Lin:** **虽然新加坡不下雪，但是我最喜欢冬天。** NEVER leave **虽然** without **但是** or **可是**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "outro",
+     "start": 736.328,
+     "end": 741.533,
+     "cap": "**Lǎoshī Lin:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and seasons and clothing drills.",
+     "who": "laoshi"
+    },
+    {
+     "id": "sting1",
+     "start": 741.833,
+     "end": 759.519,
+     "cap": "**Chloe:** Wait — Suitcase Checklist Version 2.0! **虽然新加坡一年四季如夏，但是北京的冬天比新加坡冷得多！我要带一件羽绒服和一条蓝色的牛仔裤，到了北京穿运动鞋、戴一顶帽子和一条红色的围巾去堆雪人！**",
+     "who": "chloe"
+    },
+    {
+     "id": "sting2",
+     "start": 759.819,
+     "end": 769.12,
+     "cap": "**Bao:** **完美！** (Wánměi — Perfect!) Stamped approved by Tone Patrol! And if Singapore's December monsoon dips to **二十二度** (22°C), I'm definitely **穿一件毛衣** (wearing a jumper) too!",
+     "who": "bao"
+    }
+   ]
+  }
+ ],
+ "total": 770.32
+}

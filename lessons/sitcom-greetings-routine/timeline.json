@@ -1,0 +1,542 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Self-Introduction, Family & Daily Routine",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 64.02,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.36,
+     "cap": "Room M4, Marina Cove School, Singapore. Ten minutes before Year 8 Mandarin.",
+     "who": "narr"
+    },
+    {
+     "id": "speech",
+     "start": 6.66,
+     "end": 17.348,
+     "cap": "**Chloe:** Hear my self-intro! **你好** (nǐ hǎo), Lǎoshī! **我是十三岁**! **我家有四个狗，我不有哥哥**! **我起床在六点半每天早上**!",
+     "who": "chloe"
+    },
+    {
+     "id": "tone",
+     "start": 17.648,
+     "end": 23.28,
+     "cap": "**Tone:** My headphones just popped! Casual **你好** (nǐ hǎo) for a teacher, and forbidden **是** (shì) before your age!",
+     "who": "tone"
+    },
+    {
+     "id": "brush",
+     "start": 23.58,
+     "end": 30.407,
+     "cap": "**Brush:** Worse! Counting dogs with **个** (gè) instead of **只** (zhī), and inventing **不有** — forbidden across all Mandarin!",
+     "who": "brush"
+    },
+    {
+     "id": "bao",
+     "start": 30.707,
+     "end": 36.36,
+     "cap": "**Bao:** Plus you parked the clock time at the end with **在** (zài), just like English! Even the hawker auntie would blink!",
+     "who": "bao"
+    },
+    {
+     "id": "laoshi",
+     "start": 36.66,
+     "end": 46.388,
+     "cap": "**Lǎoshī Lin:** Deep breath, Chloe! From hawker centres to your IGCSE 0547 speaking roleplay, every conversation starts with these clean building blocks.",
+     "who": "laoshi"
+    },
+    {
+     "id": "roadmap",
+     "start": 46.688,
+     "end": 56.48,
+     "cap": "**Chloe:** Five steps to rescue my speech: greetings and identity, family and pets, clock times, school-day routine, and one fluent self-introduction!",
+     "who": "chloe"
+    },
+    {
+     "id": "title",
+     "start": 56.78,
+     "end": 62.22,
+     "cap": "**TONE PATROL** — Episode 1: Self-Introduction, Family & Daily Routine.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "greetings",
+   "title": "Greetings, name, nationality & grade",
+   "short": "Greetings & ID",
+   "card": true,
+   "start": 64.02,
+   "end": 167.807,
+   "lines": [
+    {
+     "id": "greet",
+     "start": 65.82,
+     "end": 77.532,
+     "cap": "**Lǎoshī Lin:** Match your greeting! Use **你好** (nǐ hǎo) for classmates, and respectful **您好** (nín hǎo — heart **心** under **你**) for teachers and elders, plus **早上好**, **下午好**, **晚上好**, **再见**, and **明天见**.",
+     "who": "laoshi"
+    },
+    {
+     "id": "sandhi",
+     "start": 77.832,
+     "end": 93.149,
+     "cap": "**Tone:** Meet **tone sandhi** — neighbouring tones glide in smooth speech! **你好** (nǐ hǎo) is spoken **ní hǎo** while written **nǐ hǎo**. In **不客气** (bú kèqi, you're welcome), **不** rises to **bú** before 4th-tone **客**!",
+     "who": "tone"
+    },
+    {
+     "id": "insitu",
+     "start": 93.449,
+     "end": 109.279,
+     "cap": "**Lǎoshī Lin:** Mandarin uses **in-situ questions** — the question word stays right in the answer's slot! **你叫大卫** → **你叫什么名字？** and **你是新加坡人** → **你是哪国人？** Keep mouth **口** on **哪** (which), never **那** (that)!",
+     "who": "laoshi"
+    },
+    {
+     "id": "surname",
+     "start": 109.579,
+     "end": 121.547,
+     "cap": "**Bao:** Chinese names put the **surname** (**姓** xìng) first, then the given name: **我姓林，叫林美美。** (Wǒ xìng Lín, jiào Lín Měiměi.) Just like Singapore singer **林俊杰** or calling a teacher **陈老师** — never **老师陈**!",
+     "who": "bao"
+    },
+    {
+     "id": "profile",
+     "start": 121.847,
+     "end": 132.961,
+     "cap": "**Chloe:** Add nationality, home, age, and grade: **我是英国人，可是我住在新加坡。** (I'm British, but I live in Singapore.) **我今年十二岁，上八年级。** (I'm 12 this year and in Year 8.)",
+     "who": "chloe"
+    },
+    {
+     "id": "worked",
+     "start": 133.261,
+     "end": 141.88,
+     "cap": "**Lǎoshī Lin:** Worked reply for **陈明** (Chén Míng), age 13, Year 8: **老师您好！我叫陈明，今年十三岁，上八年级。** Respectful greeting, name, age with zero **是**, and Year 8!",
+     "who": "laoshi"
+    },
+    {
+     "id": "shiban",
+     "start": 142.18,
+     "end": 152.143,
+     "cap": "**Brush:** Protect **是** (shì)! Use **是** before **nouns** (**我是学生**, **我是新加坡人**), NEVER before ages (**我十三岁**, not **我是十三岁**) or adjectives (**我很高兴**, not **我是高兴**)!",
+     "who": "brush"
+    },
+    {
+     "id": "particles",
+     "start": 152.443,
+     "end": 166.907,
+     "cap": "**Tone:** Two **particles** (sentence-end markers): **吗** (ma) makes yes/no questions (**你是中国人吗？**) — NEVER mix with **什么 / 几 / 谁 / 哪**! **呢** (ne) bounces back: **我十二岁，你呢？**",
+     "who": "tone"
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "title": "Family members & pets",
+   "short": "Family & Pets",
+   "card": true,
+   "start": 167.807,
+   "end": 265.789,
+   "lines": [
+    {
+     "id": "tree",
+     "start": 169.607,
+     "end": 183.303,
+     "cap": "**Bao:** Mandarin builds age order into family words! **爸爸 / 妈妈** (dad / mum), **哥哥 / 弟弟** (older / younger bro), **姐姐 / 妹妹** (older / younger sis), and Dad's parents **爷爷 / 奶奶** — neutral tone on the second syllable!",
+     "who": "bao"
+    },
+    {
+     "id": "radicals",
+     "start": 183.603,
+     "end": 194.824,
+     "cap": "**Lǎoshī Lin:** Three character clues! **家** (jiā, home) puts a pig (**豕**) under a roof (**宀**). **妹** (mèi, younger sister) pairs **女** (girl) with **未** (not yet grown). And **妈** (mā) pairs **女** with **马** (mǎ) for sound — a **phono-semantic compound**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "classifiers",
+     "start": 195.124,
+     "end": 215.988,
+     "cap": "**Brush:** Slot a **measure word** (**classifier**) between number and noun: **口** (kǒu) for family size (**五口人**), **个** (gè) for individuals (**一个哥哥，两个妹妹**), and **只** (zhī) + **养** for pets (**两只猫，一只狗**)!",
+     "who": "brush"
+    },
+    {
+     "id": "headcount",
+     "start": 216.288,
+     "end": 231.072,
+     "cap": "**Chloe:** Worked family reply: **我家有四口人：爸爸、妈妈、妹妹和我。我家养了一只狗。** Use the listing comma **、** (dùnhào) — and ALWAYS include **和我** ('and me') so your headcount equals 4!",
+     "who": "chloe"
+    },
+    {
+     "id": "meiyou",
+     "start": 231.372,
+     "end": 242.551,
+     "cap": "**Brush:** Trap One: **有** (yǒu, to have) is ALWAYS negated with **没** (méi) → **没有** (méiyǒu)! Say **我没有弟弟** or **我没有哥哥** — **不有** is 100% ungrammatical!",
+     "who": "brush"
+    },
+    {
+     "id": "hetrap",
+     "start": 242.851,
+     "end": 254.904,
+     "cap": "**Lǎoshī Lin:** Trap Two: **和** (hé, and) joins **nouns only** (**爸爸和妈妈**), NEVER two full verb clauses! Never write **我有一个哥哥，和他十五岁** — drop **和** and use a comma (**我有一个哥哥，他十五岁**), or **也** / **还有** before a verb!",
+     "who": "laoshi"
+    },
+    {
+     "id": "pronouns",
+     "start": 255.204,
+     "end": 264.889,
+     "cap": "**Bao:** Writing save: **他** (tā, he) uses person **亻**, while **她** (tā, she) uses female **女**. Identical sound — check the left side for mum or sisters!",
+     "who": "bao"
+    }
+   ]
+  },
+  {
+   "id": "clock",
+   "title": "Telling the clock time",
+   "short": "Clock Times",
+   "card": true,
+   "start": 265.789,
+   "end": 362.577,
+   "lines": [
+    {
+     "id": "ask",
+     "start": 267.589,
+     "end": 276.699,
+     "cap": "**Tone:** **现在几点？** (Xiànzài jǐ diǎn? — What time is it?) Ditch English's '7:30 in the morning'! Mandarin ALWAYS zooms **big to small**: **Day → Part of day → Hour** (**点**) → **Minutes** (**分 / 半 / 刻**)!",
+     "who": "tone"
+    },
+    {
+     "id": "periods",
+     "start": 276.999,
+     "end": 289.713,
+     "cap": "**Lǎoshī Lin:** Flip 'am' and 'pm' to the FRONT! **早上** (zǎoshang, ~6:00–8:59), **上午** (shàngwǔ, ~9:00–11:59), **中午** (zhōngwǔ, ~12:00–12:59), **下午** (xiàwǔ, ~1:00–5:59), and **晚上** (wǎnshang, ~6:00–11:59).",
+     "who": "laoshi"
+    },
+    {
+     "id": "liang",
+     "start": 290.013,
+     "end": 302.707,
+     "cap": "**Brush:** Since **点** (diǎn, o'clock) acts like a measure word, **2:00** is ALWAYS **两点** (liǎng diǎn) — never **二点**! Yet **12:00** stays **十二点** (shí'èr diǎn), and **:20** stays **二十分** (èrshí fēn)!",
+     "who": "brush"
+    },
+    {
+     "id": "quarters",
+     "start": 303.007,
+     "end": 318.324,
+     "cap": "**Tone:** Watch our clock sweep! **6:05** = **六点零五分**. **:15** = **一刻** (yí kè — carved water-clock notch, knife **刂**!). **:30** = **半** (bàn, half — **早上七点半**). **:45** = **三刻** (sān kè) or **差一刻** to the next hour!",
+     "who": "tone"
+    },
+    {
+     "id": "cha",
+     "start": 318.624,
+     "end": 334.923,
+     "cap": "**Chloe:** Watch **差** (chà, short of)! **差 + Minutes + 分 + Next Hour + 点** means **minutes TO that hour**. **差五分八点** subtracts 5 from 8:00 = **7:55** (NOT 8:05!), and **差十分八点** = **7:50** (NOT 8:10!)!",
+     "who": "chloe"
+    },
+    {
+     "id": "worked",
+     "start": 335.223,
+     "end": 350.817,
+     "cap": "**Lǎoshī Lin:** Worked examples! **(1) 2:30 pm**: **下午两点半** (xiàwǔ liǎng diǎn bàn). **(2) 7:50 am**: **早上七点五十分** or **早上差十分八点**. **(3) 3:15 pm**: **下午三点一刻** (xiàwǔ sān diǎn yí kè)!",
+     "who": "laoshi"
+    },
+    {
+     "id": "mrt",
+     "start": 351.117,
+     "end": 361.677,
+     "cap": "**Bao:** On the Singapore MRT from Orchard (**乌节**) to Clementi (**金文泰**), boards show 24-hour digits while commuters speak big-to-small: **每天早上七点一刻** (every morning at 7:15)!",
+     "who": "bao"
+    }
+   ]
+  },
+  {
+   "id": "routine",
+   "title": "School-day routine & STPV order",
+   "short": "Daily Routine",
+   "card": true,
+   "start": 362.577,
+   "end": 461.413,
+   "lines": [
+    {
+     "id": "crash",
+     "start": 364.377,
+     "end": 375.727,
+     "cap": "**Chloe:** My literal English translation **我起床在六点半每天早上** crashed! Native Singapore Mandarin puts time BEFORE the verb: **我每天早上六点半起床。** (Wǒ měitiān zǎoshang liù diǎn bàn qǐchuáng.)",
+     "who": "chloe"
+    },
+    {
+     "id": "train",
+     "start": 376.027,
+     "end": 386.885,
+     "cap": "**Lǎoshī Lin:** Ride the golden **STPV Routine Train**: **Subject + Time (Big → Small) + Place + Action Verb**! Mandarin sets the stage — **who, when, where** — BEFORE filming the action!",
+     "who": "laoshi"
+    },
+    {
+     "id": "zaitrap",
+     "start": 387.185,
+     "end": 403.356,
+     "cap": "**Brush:** NEVER translate English 'at' before a clock time as **在** (zài)! Never write **我在下午五点做作业** or **我做作业下午五点**. Save **在** for **places** (**在家**, **在学校**): **我下午五点在家做作业。**",
+     "who": "brush"
+    },
+    {
+     "id": "morning",
+     "start": 403.656,
+     "end": 415.624,
+     "cap": "**Bao:** Morning routine! **早** (zǎo, early) shows sun **日** over horizon **十**. **起床** (get up), **刷牙洗脸** (brush teeth and wash face — drop 'my'!), and **吃早饭** (eat breakfast — NEVER drop **吃**!): **哥哥早上七点吃早饭。**",
+     "who": "bao"
+    },
+    {
+     "id": "school",
+     "start": 415.924,
+     "end": 430.196,
+     "cap": "**Tone:** School and bedtime! **我们上午八点开始上课** (start class at 8:00 am). **我下午三点半放学，四点回家** (finish at 3:30, home at 4:00 — never **回家家** or **回在家**!). **妹妹晚上九点睡觉** (**睡** = drooping eyes **目 + 垂**!).",
+     "who": "tone"
+    },
+    {
+     "id": "liheci",
+     "start": 430.496,
+     "end": 444.576,
+     "cap": "**Lǎoshī Lin:** Routine actions like **起床** (rise + bed) and **上课** (attend + class) are **separable verb-object pairs** (**离合词** líhécí) — action plus noun glued together. Split them open to insert details: **上中文课** (attend Chinese class) or **睡午觉** (noon nap)!",
+     "who": "laoshi"
+    },
+    {
+     "id": "unscramble",
+     "start": 444.876,
+     "end": 460.513,
+     "cap": "**Chloe:** Worked unscramble! **吃早饭 / 我 / 七点一刻 / 每天早上** → Subject (**我**) + Time (**每天早上七点一刻**) + Verb (**吃早饭**) = **我每天早上七点一刻吃早饭。** And bedtime: **我晚上九点半睡觉。**",
+     "who": "chloe"
+    }
+   ]
+  },
+  {
+   "id": "selfintro",
+   "title": "Putting a full self-introduction together",
+   "short": "Full Intro",
+   "card": true,
+   "start": 461.413,
+   "end": 546.317,
+   "lines": [
+    {
+     "id": "compare",
+     "start": 463.213,
+     "end": 476.077,
+     "cap": "**Lǎoshī Lin:** Compare two introductions! Version 1 repeats **我… 我… 我…** seven times in choppy bursts. Version 2 opens with **大家好！**, links with **可是** (but), **还** (also), and **跟家人一起** (with family), and closes **认识大家我很高兴！**",
+     "who": "laoshi"
+    },
+    {
+     "id": "diet",
+     "start": 476.377,
+     "end": 488.452,
+     "cap": "**Tone:** Mandarin is **topic-prominent** — once you set **我** as the topic, listeners carry it across commas until the subject changes! Use the **Pronoun Diet**: merge choppy **我** clauses smoothly!",
+     "who": "tone"
+    },
+    {
+     "id": "pillars1",
+     "start": 488.752,
+     "end": 502.64,
+     "cap": "**Bao:** Follow the **5-Part Blueprint**! **1. Name**: **大家好！我姓陈，叫陈明。** **2. Profile**: **今年十三岁，是英国人，住在新加坡，上八年级。** **3. Family**: **我家有四口人：爸爸、妈妈、姐姐和我，还养了一只小猫。**",
+     "who": "bao"
+    },
+    {
+     "id": "pillars2",
+     "start": 502.94,
+     "end": 517.169,
+     "cap": "**Chloe:** **4. Routine** in STPV order: **我每天早上六点半起床，七点吃早饭，七点半去上学，下午三点半放学。** **5. Sign-off**: **认识你们我很高兴！你呢？** (Pleased to meet you! What about you?)",
+     "who": "chloe"
+    },
+    {
+     "id": "connectors",
+     "start": 517.469,
+     "end": 531.763,
+     "cap": "**Brush:** Four connectors! **可是 / 但是** (but), **还** (also, before a verb), **先…然后…** (first… then…: **先刷牙洗脸，然后吃早饭**), and **…以后** (after…) — ALWAYS **AFTER** the action: **放学以后**, NEVER **以后放学**!",
+     "who": "brush"
+    },
+    {
+     "id": "upgrade",
+     "start": 532.063,
+     "end": 545.417,
+     "cap": "**Lǎoshī Lin:** Worked upgrade! Merge **我下午三点半放学。我下午四点一刻回家做作业。** → **下午三点半放学以后，我四点一刻回家做作业。** And always tick off every IGCSE prompt bullet!",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 546.317,
+   "end": 617.635,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 548.117,
+     "end": 552.917,
+     "cap": "**Lǎoshī Lin:** Before the bell — five memory hooks and six classic exam traps that save easy marks!",
+     "who": "laoshi"
+    },
+    {
+     "id": "hooks",
+     "start": 553.217,
+     "end": 566.145,
+     "cap": "**Bao:** Five hooks: **您** = heart **心** under **你**; **家** = pig **豕** under roof **宀**; **妹** = **女** + **未**; **早 / 睡** sun and drooping eyes; plus **STPV**!",
+     "who": "bao"
+    },
+    {
+     "id": "t1",
+     "start": 566.445,
+     "end": 575.533,
+     "cap": "**Tone:** Trap 1: putting **是** before age or adjectives, adding **吗** to **什么 / 几 / 哪**, or dropping mouth **口** off **哪** (which) and writing **那** (that)!",
+     "who": "tone"
+    },
+    {
+     "id": "t2",
+     "start": 575.833,
+     "end": 583.705,
+     "cap": "**Brush:** Trap 2: writing **不有** instead of **没有** (méiyǒu), or using **和** (hé) to join two verb clauses — **和** joins nouns only!",
+     "who": "brush"
+    },
+    {
+     "id": "t3",
+     "start": 584.005,
+     "end": 592.432,
+     "cap": "**Bao:** Trap 3: forgetting **和我** ('and me') in **我家有四口人**, or mixing up **他** (he, **亻**) and **她** (she, **女**)!",
+     "who": "bao"
+    },
+    {
+     "id": "t4",
+     "start": 592.732,
+     "end": 603.079,
+     "cap": "**Tone:** Trap 4: saying **二点** instead of **两点**, putting morning or afternoon at the end, or misreading **差十分八点** as 8:10 instead of **7:50**!",
+     "who": "tone"
+    },
+    {
+     "id": "t5",
+     "start": 603.379,
+     "end": 611.037,
+     "cap": "**Chloe:** Trap 5: putting **在** before a clock time, dropping **吃** in **吃早饭**, or writing **回在家** instead of clean **回家**!",
+     "who": "chloe"
+    },
+    {
+     "id": "t6",
+     "start": 611.337,
+     "end": 616.735,
+     "cap": "**Lǎoshī Lin:** Trap 6: putting **以后** (after) BEFORE the event (**以后放学** ✗) instead of AFTER it (**放学以后** ✓)!",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 617.635,
+   "end": 748.492,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 619.435,
+     "end": 624.917,
+     "cap": "**Chloe:** Five quick-fire questions! Say each Mandarin answer out loud before the ring finishes.",
+     "who": "chloe"
+    },
+    {
+     "id": "q1",
+     "start": 625.217,
+     "end": 630.764,
+     "cap": "**Lǎoshī Lin:** Question 1: Greet a teacher politely and say 'I am 13 years old this year' — without the **是** trap!",
+     "who": "laoshi"
+    },
+    {
+     "id": "a1",
+     "start": 635.064,
+     "end": 643.021,
+     "cap": "**Lǎoshī Lin:** **老师您好！我今年十三岁。** (Lǎoshī nín hǎo! Wǒ jīnnián shísān suì.) Heart under **你** for **您好**, and ZERO **是**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "q2",
+     "start": 643.321,
+     "end": 651.407,
+     "cap": "**Brush:** Question 2: Which measure words count family size, siblings, and pets — and how do you say 'I don't have a younger brother'?",
+     "who": "brush"
+    },
+    {
+     "id": "a2",
+     "start": 655.707,
+     "end": 666.011,
+     "cap": "**Brush:** **口** (kǒu), **个** (gè), and **只** (zhī) — plus **我没有弟弟。** (ALWAYS **没有**, never **不有**!)",
+     "who": "brush"
+    },
+    {
+     "id": "q3",
+     "start": 666.311,
+     "end": 673.095,
+     "cap": "**Tone:** Question 3: What digital time is **差五分八点** — and how do you say **2:15 pm** with **刻**?",
+     "who": "tone"
+    },
+    {
+     "id": "a3",
+     "start": 677.395,
+     "end": 685.736,
+     "cap": "**Tone:** **7:55** (5 minutes short of 8!), and **下午两点一刻** (xiàwǔ liǎng diǎn yí kè — big-to-small + **两点** + **一刻**!)",
+     "who": "tone"
+    },
+    {
+     "id": "q4",
+     "start": 686.036,
+     "end": 693.396,
+     "cap": "**Chloe:** Question 4: Fix my Cold Open crash — **我起床在六点半每天早上** — into golden STPV order!",
+     "who": "chloe"
+    },
+    {
+     "id": "a4",
+     "start": 697.696,
+     "end": 703.84,
+     "cap": "**Lǎoshī Lin:** **我每天早上六点半起床。** (Wǒ měitiān zǎoshang liù diǎn bàn qǐchuáng.) Subject + Time + Verb — ZERO **在**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "q5",
+     "start": 704.14,
+     "end": 710.263,
+     "cap": "**Bao:** Question 5: How do you say 'after finishing school' — does **以后** sit before or after **放学**?",
+     "who": "bao"
+    },
+    {
+     "id": "a5",
+     "start": 714.563,
+     "end": 719.021,
+     "cap": "**Bao:** **放学以后** (fàngxué yǐhòu) — **以后** ALWAYS sits **after** the event, never before!",
+     "who": "bao"
+    },
+    {
+     "id": "outro",
+     "start": 719.321,
+     "end": 724.441,
+     "cap": "**Lǎoshī Lin:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and self-introduction drills.",
+     "who": "laoshi"
+    },
+    {
+     "id": "sting1",
+     "start": 724.741,
+     "end": 738.885,
+     "cap": "**Chloe:** Hold on — Version 2.0! **老师您好！我叫克洛伊，今年十三岁，上八年级。我家有四口人，还养了一只小狗。我每天早上六点半起床！**",
+     "who": "chloe"
+    },
+    {
+     "id": "sting2",
+     "start": 739.185,
+     "end": 747.292,
+     "cap": "**Bao:** **完美！** (Wánměi — Perfect!) Stamped approved by Tone Patrol! Now who wants steamed buns at **下午三点半** (3:30 pm)?",
+     "who": "bao"
+    }
+   ]
+  }
+ ],
+ "total": 748.492
+}

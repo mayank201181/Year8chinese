@@ -1,0 +1,500 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Eating Out & Ordering at a Restaurant",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 78.761,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.573,
+     "cap": "Room M4, Marina Cove School, Singapore. Lunchtime restaurant roleplay rehearsal.",
+     "who": "narr"
+    },
+    {
+     "id": "order",
+     "start": 6.873,
+     "end": 22.596,
+     "cap": "**Chloe:** Watch me ace **出去吃饭** (chūqù chīfàn)! **一个中国饭馆**, **四个，请座**! **我想点菜一碗牛肉面**! **酸辣汤很好吃**! **我过敏花生** — waiter, **菜单** please so I can pay!",
+     "who": "chloe"
+    },
+    {
+     "id": "brush",
+     "start": 22.896,
+     "end": 32.901,
+     "cap": "**Brush:** Stop the wok! Counting a restaurant with **个** (gè) instead of **家** (jiā), blunt **四个** instead of polite **四位** (sì wèi), and noun **座** instead of verb **坐**!",
+     "who": "brush"
+    },
+    {
+     "id": "bao",
+     "start": 33.201,
+     "end": 41.415,
+     "cap": "**Bao:** Worse! You kept **菜** (cài) inside **点菜** before naming beef noodles, and called soup **好吃** (hǎochī) instead of **好喝** (hǎohē)! You drink soup in Mandarin!",
+     "who": "bao"
+    },
+    {
+     "id": "tone",
+     "start": 41.715,
+     "end": 50.76,
+     "cap": "**Tone:** My headphones nearly hit the chilli oil! You dropped **对** (duì) from peanut allergy, and shouted **菜单** (càidān, menu) instead of **买单** (mǎidān, the bill)!",
+     "who": "tone"
+    },
+    {
+     "id": "laoshi",
+     "start": 51.06,
+     "end": 60.788,
+     "cap": "**Lǎoshī Lin:** Deep breath, Chloe! From a Singapore **小贩中心** (xiǎofàn zhōngxīn, hawker centre) to an Orchard Road **餐厅** (cāntīng) and IGCSE 0547, **出去吃饭** is pure real-world Mandarin.",
+     "who": "laoshi"
+    },
+    {
+     "id": "roadmap",
+     "start": 61.088,
+     "end": 71.648,
+     "cap": "**Chloe:** Five courses to save my roleplay: arriving and seating, ordering dishes, the five flavours and dietary requests, paying the bill, and a five-star review!",
+     "who": "chloe"
+    },
+    {
+     "id": "title",
+     "start": 71.948,
+     "end": 76.961,
+     "cap": "**TONE PATROL** — Episode 10: Eating Out & Ordering at a Restaurant.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "arriving",
+   "title": "Arriving at a restaurant: 请问几位？菜单",
+   "short": "Arriving & Seating",
+   "card": true,
+   "start": 78.761,
+   "end": 174.909,
+   "lines": [
+    {
+     "id": "venues",
+     "start": 80.561,
+     "end": 99.121,
+     "cap": "**Lǎoshī Lin:** Venues take classifier **家** (jiā): **一家饭馆** (food radical **饣**), **一家餐厅**, **小贩中心** (hawker centre), **食阁** (shígé, food court), and **咖啡店** (kopitiam).",
+     "who": "laoshi"
+    },
+    {
+     "id": "jiawhy",
+     "start": 99.421,
+     "end": 112.136,
+     "cap": "**Bao:** Why use **家** (jiā, family or home) for restaurants? Historically in China, inns, teahouses, and restaurants were family-run businesses in a courtyard — so **一家饭馆** literally meant one family-house restaurant!",
+     "who": "bao"
+    },
+    {
+     "id": "doorway",
+     "start": 112.436,
+     "end": 126.281,
+     "cap": "**Lǎoshī Lin:** **服务员**: **欢迎光临！请问你们有几位？** **客人**: **我们有四位。靠窗户有座位吗？** **有，这边请坐！这是菜单。** Ask **有什么特色菜？** or **扫码点菜** (QR order)!",
+     "who": "laoshi"
+    },
+    {
+     "id": "wei",
+     "start": 126.581,
+     "end": 137.803,
+     "cap": "**Brush:** Hear the respect! **位** (wèi) is the polite classifier for guests — asking **几个？** sounds blunt! Echo **位** back (**我们有四位** or **四个人**), and use **张** for tables: **一张桌子**!",
+     "who": "brush"
+    },
+    {
+     "id": "zuozuo",
+     "start": 138.103,
+     "end": 151.607,
+     "cap": "**Tone:** Spot the twin **zuò** trap! **坐** shows two people (**人人**) on the ground (**土**) — the **verb to sit** (**请坐！**). Add the roof **radical** **广** on top to make **座**, the **noun seat** (**座位** zuòwèi)!",
+     "who": "tone"
+    },
+    {
+     "id": "worked",
+     "start": 151.907,
+     "end": 163.64,
+     "cap": "**Chloe:** Worked lines! 'Waiter, may we look at the menu?' → **服务员，我们可以看菜单吗？** (or softer **看一下菜单**). And to **请问几位？**, reply **四位** or **我们有四位**!",
+     "who": "chloe"
+    },
+    {
+     "id": "hawker",
+     "start": 163.94,
+     "end": 174.009,
+     "cap": "**Bao:** Singapore real-life check! At a **小贩中心** like Lau Pa Sat or Maxwell, no **服务员** asks **请问几位？** — locals reserve a **座位** with a tissue packet (chope!) before queueing (**排队**) at stalls!",
+     "who": "bao"
+    }
+   ]
+  },
+  {
+   "id": "ordering",
+   "title": "Ordering food & drinks: 点菜, 来一碗…, 我要…",
+   "short": "Ordering Dishes",
+   "card": true,
+   "start": 174.909,
+   "end": 261.733,
+   "lines": [
+    {
+     "id": "diancai",
+     "start": 176.709,
+     "end": 195.632,
+     "cap": "**Brush:** **点菜** (diǎncài) is a **separable verb-object compound** (**离合词**): **点** + generic **菜**. Name a dish and DROP **菜**: **我想点北京烤鸭**! Slip **了** inside: **我们已经点了菜**!",
+     "who": "brush"
+    },
+    {
+     "id": "trio",
+     "start": 195.932,
+     "end": 214.087,
+     "cap": "**Lǎoshī Lin:** Three native frames for **你们想点什么？** Polite **我想点一盘西红柿炒鸡蛋** · Hawker **我要一份海南鸡饭和一杯冰绿茶** · Lively **来一碗牛肉面、一盘饺子、两杯苹果汁！**",
+     "who": "laoshi"
+    },
+    {
+     "id": "zailai",
+     "start": 214.387,
+     "end": 223.24,
+     "cap": "**Bao:** Want round two? Put **再** (zài, again or another) right before **来**: **服务员，再来一盘小笼包，再来两碗米饭！** (Bring another plate of soup dumplings and two more bowls of rice!)",
+     "who": "bao"
+    },
+    {
+     "id": "measures",
+     "start": 223.54,
+     "end": 239.945,
+     "cap": "**Brush:** Match every container classifier — and use **两** (liǎng) for two! **一道菜** (course: **四道菜**), **一份** (portion: **一份午餐套餐**), **一碗** (bowl), **一盘** (plate), **两杯** (cups), **一瓶** (bottle), and **一条** (fish: **一条清蒸鱼**)!",
+     "who": "brush"
+    },
+    {
+     "id": "worked",
+     "start": 240.245,
+     "end": 252.725,
+     "cap": "**Chloe:** Worked formula! 'Bring one bowl of beef noodles, one plate of dumplings, and two glasses of iced water.' Lead with **来**, match **一碗 / 一盘 / 两杯**: **来一碗牛肉面、一盘饺子、两杯冰水。**",
+     "who": "chloe"
+    },
+    {
+     "id": "enough",
+     "start": 253.025,
+     "end": 260.833,
+     "cap": "**Tone:** Closing smoothly! When the server asks **还要别的吗？** (Anything else?), smile and say **够了，谢谢！** (Gòu le, xièxie! — That's enough, thank you!)",
+     "who": "tone"
+    }
+   ]
+  },
+  {
+   "id": "flavours",
+   "title": "Five flavours & dietary requests: 酸甜苦辣咸",
+   "short": "Five Flavours",
+   "card": true,
+   "start": 261.733,
+   "end": 349.752,
+   "lines": [
+    {
+     "id": "wheel",
+     "start": 263.533,
+     "end": 281.155,
+     "cap": "**Bao:** **味道怎么样？** Spin **五味** (the Five Flavours) in classic order: **酸** (suān, sour — **酸辣汤**), **甜** (tián, sweet — **酸甜鱼**, sour BEFORE sweet!), **苦** (kǔ, bitter — **黑咖啡 / 苦瓜**), **辣** (là, spicy — **四川火锅又麻又辣**), and **咸** (xián, salty — **汤太咸了**)!",
+     "who": "bao"
+    },
+    {
+     "id": "radicals",
+     "start": 281.455,
+     "end": 298.607,
+     "cap": "**Lǎoshī Lin:** Decode the radicals! **甜** = tongue (**舌**) + sweet (**甘**). **酸** and **醋** (vinegar) start with a fermentation jar (**酉**). **苦** wears herb (**艹**)! Add **清淡** (light, **广东菜**) and **香** (fragrant, **烤鸭真香啊**). Even life's ups and downs are **生活的酸甜苦辣**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "chihao",
+     "start": 298.907,
+     "end": 311.771,
+     "cap": "**Tone:** Trap alert! Solid foods are **好吃** (hǎochī, **饺子很好吃**), while ALL drinks AND soups (**汤** tāng) MUST take **好喝** (hǎohē): **绿茶很好喝**, **鱼汤很好喝**, **酸辣汤很好喝**! Whatever verb you consume it with (**吃 / 喝**) becomes **好 + Verb**!",
+     "who": "tone"
+    },
+    {
+     "id": "diet",
+     "start": 312.071,
+     "end": 326.385,
+     "cap": "**Chloe:** Speak up BEFORE cooking (**忌口**)! **不要太辣 / 不要辣椒**, **少放盐 / 少放油** (keep **放**!), **不要放香菜**, **我吃素，不吃肉**, and drinks: **少糖、不加冰**!",
+     "who": "chloe"
+    },
+    {
+     "id": "allergy",
+     "start": 326.685,
+     "end": 337.053,
+     "cap": "**Brush:** Guard the allergy frame: **Subject + 对 + Allergen + 过敏**! Say **我对花生过敏** (allergic to peanuts) or **我对海鲜过敏** (seafood) — NEVER **我过敏花生**! Anchor **对** (duì) right before the allergen!",
+     "who": "brush"
+    },
+    {
+     "id": "worked",
+     "start": 337.353,
+     "end": 348.852,
+     "cap": "**Lǎoshī Lin:** Worked request! 'Waiter, please don't make the beef noodles too spicy, and don't put coriander in.' Open with **服务员**, set **牛肉面** as topic, then **请不要太辣，也不要放香菜**: **服务员，牛肉面请不要太辣，也不要放香菜。**",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "paying",
+   "title": "Paying the bill & reviews: 服务员，买单！",
+   "short": "Paying the Bill",
+   "card": true,
+   "start": 349.752,
+   "end": 431.689,
+   "lines": [
+    {
+     "id": "bill",
+     "start": 351.552,
+     "end": 363.797,
+     "cap": "**Lǎoshī Lin:** Call **服务员，买单！** (mǎidān) or **结账！** (jiézhàng). **买单** came from Cantonese 'maai daan'! **账** and **贵** share cowrie-shell **贝** (bèi) — ancient money!",
+     "who": "laoshi"
+    },
+    {
+     "id": "paymodes",
+     "start": 364.097,
+     "end": 378.199,
+     "cap": "**Tone:** Ask **请问一共多少钱？** Check 3 modes: **现金** (**我们只收现金**), **刷卡** (**这里可以刷卡吗？**), and **手机支付 / 扫码付钱** (WeChat Pay, Alipay, SGQR PayNow)!",
+     "who": "tone"
+    },
+    {
+     "id": "receipt",
+     "start": 378.499,
+     "end": 399.981,
+     "cap": "**Chloe:** Worked receipt! **四道菜** = **68元**, **两碗米饭** = **4元**, **一壶绿茶** = **12元** → **84元**! Pay **100元** → **16元** change: **一共八十四块，找您十六块。**",
+     "who": "chloe"
+    },
+    {
+     "id": "dabao",
+     "start": 400.281,
+     "end": 411.673,
+     "cap": "**Bao:** Leftovers? Ask **请帮我们打包。** (**打包** dǎbāo = pack leftovers or takeaway in person — origin of Singlish 'dabao'!). App delivery to your home is **点外卖** (diǎn wàimài) — never mix **打包** and **外卖**!",
+     "who": "bao"
+    },
+    {
+     "id": "praise",
+     "start": 411.973,
+     "end": 430.789,
+     "cap": "**Brush:** Praise value with **不但…而且…**: **这家餐厅的菜不但好吃，而且不贵！** **服务员不但很热情，而且上菜很快。** Watch **多音字**: **便宜** = **piányi** (NEVER **biànyi**)!",
+     "who": "brush"
+    }
+   ]
+  },
+  {
+   "id": "review",
+   "title": "Writing a restaurant & hawker review",
+   "short": "5-Star Review",
+   "card": true,
+   "start": 431.689,
+   "end": 524.123,
+   "lines": [
+    {
+     "id": "compare",
+     "start": 433.489,
+     "end": 451.985,
+     "cap": "**Lǎoshī Lin:** Compare two reviews! Student 1 writes **星期六我去饭馆。我吃鸡饭。鸡饭好吃。** Student 2 weaves last Saturday, Orchard Road (**乌节路**), **虽然…但是…** (although… yet…), clean **环境** (vibe), warm **服务员**, and three dishes with **味道好极了！** — instant top band!",
+     "who": "laoshi"
+    },
+    {
+     "id": "blueprint1",
+     "start": 452.285,
+     "end": 475.069,
+     "cap": "**Bao:** **5-Step IGCSE Blueprint**! **1. Scene (STPV)**: **上个星期天中午…东海岸公园的海鲜餐厅** · **2. Vibe**: **虽然排队，但是又大又干净** · **3. Taste**: **蒸鱼清淡，鸡蛋汤又酸又甜，好喝极了！**",
+     "who": "bao"
+    },
+    {
+     "id": "blueprint2",
+     "start": 475.369,
+     "end": 493.439,
+     "cap": "**Chloe:** Finish strong! **4. Price & Pay**: **一共花了八十新币，爸爸用手机付了钱。菜不但美味，而且不太贵。** **5. Verdict**: **全家人对这顿饭都很满意。我非常推荐大家去试试！** Five stars unlocked!",
+     "who": "chloe"
+    },
+    {
+     "id": "youyou",
+     "start": 493.739,
+     "end": 508.949,
+     "cap": "**Brush:** Double up adjectives with **又 + Adj1 + 又 + Adj2** (both… and…): **又便宜又好吃**, **又大又干净**, **又酸又甜**, **又麻又辣**! NEVER write **是便宜和好吃** — zero **是** before adjectives, and **和** joins nouns only!",
+     "who": "brush"
+    },
+    {
+     "id": "upgrade",
+     "start": 509.249,
+     "end": 523.223,
+     "cap": "**Lǎoshī Lin:** Worked upgrade! Link **小贩中心很热闹** and **鸡饭好吃、便宜** with **不但…而且…**: **这个小贩中心非常热闹，这里的鸡饭不但好吃，而且很便宜！** Plus **这家餐厅很干净。** Always check **味道**, **环境**, **服务**, and **推荐**!",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 524.123,
+   "end": 598.427,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 525.923,
+     "end": 530.829,
+     "cap": "**Lǎoshī Lin:** Before the kitchen closes — three visual memory hooks and six classic exam traps!",
+     "who": "laoshi"
+    },
+    {
+     "id": "hooks",
+     "start": 531.129,
+     "end": 546.831,
+     "cap": "**Bao:** Three hooks! **1.** **坐** (people **人人** on ground **土** = sit) vs **座** (roof **广** = seat)! **2.** **甜** (tongue **舌** + **甘**), **酸 / 醋** (wine jar **酉**), **苦** (herb **艹**)! **3.** Start with **菜单** (menu), end with **买单** (bill — plus cowrie shell **贝** in **账 / 贵**)!",
+     "who": "bao"
+    },
+    {
+     "id": "t1",
+     "start": 547.131,
+     "end": 556.091,
+     "cap": "**Brush:** Trap 1: writing **一个饭馆** instead of **一家饭馆**, swapping **请坐** and **座位**, or using blunt **几个** instead of polite **几位**!",
+     "who": "brush"
+    },
+    {
+     "id": "t2",
+     "start": 556.391,
+     "end": 564.071,
+     "cap": "**Tone:** Trap 2: keeping **菜** inside **点菜** before a dish (**我想点菜一盘饺子** ✗) — drop **菜**: **我想点一盘饺子** or **来一盘饺子** ✓!",
+     "who": "tone"
+    },
+    {
+     "id": "t3",
+     "start": 564.371,
+     "end": 573.096,
+     "cap": "**Bao:** Trap 3: calling soup or drinks **好吃** (**酸辣汤很好吃** ✗) — ALL drinks and **汤** take **好喝** ✓! And ALWAYS **酸甜** (sour-sweet), NEVER **甜酸**!",
+     "who": "bao"
+    },
+    {
+     "id": "t4",
+     "start": 573.396,
+     "end": 579.284,
+     "cap": "**Chloe:** Trap 4: dropping **放** (**少盐菜** ✗ → **请少放盐** ✓), or dropping **对** in allergies (**我过敏花生** ✗ → **我对花生过敏** ✓)!",
+     "who": "chloe"
+    },
+    {
+     "id": "t5",
+     "start": 579.584,
+     "end": 587.328,
+     "cap": "**Tone:** Trap 5: mixing **买单** (bill) with **菜单** (menu), **打包** (takeaway) with **外卖** (delivery), or saying **biànyi** instead of **piányi** (**便宜**)!",
+     "who": "tone"
+    },
+    {
+     "id": "t6",
+     "start": 587.628,
+     "end": 597.527,
+     "cap": "**Lǎoshī Lin:** Trap 6: writing **是便宜和好吃** ✗ instead of **又便宜又好吃** / **不但…而且…** ✓ — and forgetting **环境**, **服务**, and **推荐** in IGCSE reviews!",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 598.427,
+   "end": 743.279,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 600.227,
+     "end": 605.709,
+     "cap": "**Chloe:** Five quick-fire questions! Say each Mandarin answer out loud before the ring finishes.",
+     "who": "chloe"
+    },
+    {
+     "id": "q1",
+     "start": 606.009,
+     "end": 615.396,
+     "cap": "**Lǎoshī Lin:** Question 1: Which classifier counts a restaurant, how do you politely reply 'Four people' to **请问几位？**, and is **坐** or **座** the noun 'seat'?",
+     "who": "laoshi"
+    },
+    {
+     "id": "a1",
+     "start": 619.696,
+     "end": 627.483,
+     "cap": "**Lǎoshī Lin:** **一家饭馆** (**家**), **我们有四位** (polite **位**), and **座** (with roof **广**) is the noun **座位**, while **坐** is the verb to sit!",
+     "who": "laoshi"
+    },
+    {
+     "id": "q2",
+     "start": 627.783,
+     "end": 636.892,
+     "cap": "**Brush:** Question 2: Order 'one bowl of beef noodles and two glasses of iced water' with **来** — and what do you drop from **点菜** before a dish?",
+     "who": "brush"
+    },
+    {
+     "id": "a2",
+     "start": 641.192,
+     "end": 649.789,
+     "cap": "**Brush:** **来一碗牛肉面和两杯冰水！** (Use **两** before **杯**!) And drop generic **菜** whenever a specific dish follows **点**!",
+     "who": "brush"
+    },
+    {
+     "id": "q3",
+     "start": 650.089,
+     "end": 656.809,
+     "cap": "**Bao:** Question 3: Name the five flavours in classic Mandarin order, AND choose **好吃** or **好喝** for **酸辣汤** (hot-and-sour soup)!",
+     "who": "bao"
+    },
+    {
+     "id": "a3",
+     "start": 661.109,
+     "end": 667.744,
+     "cap": "**Bao:** **酸甜苦辣咸** (suān tián kǔ là xián — sour, sweet, bitter, spicy, salty), and **酸辣汤很好喝！** (Soups ALWAYS take **好喝**!)",
+     "who": "bao"
+    },
+    {
+     "id": "q4",
+     "start": 668.044,
+     "end": 673.719,
+     "cap": "**Chloe:** Question 4: How do you say 'Not too spicy, put less salt, and I am allergic to peanuts'?",
+     "who": "chloe"
+    },
+    {
+     "id": "a4",
+     "start": 678.019,
+     "end": 684.611,
+     "cap": "**Lǎoshī Lin:** **请不要太辣，少放盐，我对花生过敏。** (Keep **放** in **少放盐**, and anchor **对** before **花生**!)",
+     "who": "laoshi"
+    },
+    {
+     "id": "q5",
+     "start": 684.911,
+     "end": 696.089,
+     "cap": "**Tone:** Question 5: Your meal costs **84元** and you pay **100元** cash. Call for the bill, state your change (**找您…**), and name the word for packing leftovers!",
+     "who": "tone"
+    },
+    {
+     "id": "a5",
+     "start": 700.389,
+     "end": 711.696,
+     "cap": "**Tone:** **服务员，买单！** (or **结账！**), **找您十六块** (100 − 84 = 16!), and **打包** (dǎbāo — takeaway or pack leftovers)!",
+     "who": "tone"
+    },
+    {
+     "id": "outro",
+     "start": 711.996,
+     "end": 717.073,
+     "cap": "**Lǎoshī Lin:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and restaurant roleplay drills.",
+     "who": "laoshi"
+    },
+    {
+     "id": "sting1",
+     "start": 717.373,
+     "end": 734.611,
+     "cap": "**Chloe:** Wait — Version 2.0! **我们有四位，请问可以看菜单吗？来一碗牛肉面、一碗酸辣汤，请不要太辣！我对花生过敏。汤很好喝，服务员，买单！**",
+     "who": "chloe"
+    },
+    {
+     "id": "sting2",
+     "start": 734.911,
+     "end": 742.079,
+     "cap": "**Bao:** **美味！** (Měiwèi — Delicious!) Five stars from Tone Patrol! Now who wants to **打包** (dǎbāo) **海南鸡饭** at the **小贩中心**?",
+     "who": "bao"
+    }
+   ]
+  }
+ ],
+ "total": 743.279
+}

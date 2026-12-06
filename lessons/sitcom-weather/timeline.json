@@ -1,0 +1,563 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Weather & Forecasts",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 66.409,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 10.52,
+     "cap": "Room M4, Marina Cove School, Singapore. Outside, a 32°C Orchard Road afternoon is about to pour — and Chloe is testing her Mandarin TV weather script.",
+     "who": "narr"
+    },
+    {
+     "id": "broadcast",
+     "start": 10.82,
+     "end": 24.431,
+     "cap": "**Chloe:** Live from Weather Studio M4! **今天新加坡是热，是下雨，也大刮风！今天比昨天很热，昨天没下雨了！如果明天下雨，就我带一个雨伞！**",
+     "who": "chloe"
+    },
+    {
+     "id": "tone",
+     "start": 24.731,
+     "end": 30.341,
+     "cap": "**Tone:** Cut! You jammed illegal **是** (shì) before **热** (rè) and **下雨** (xià yǔ), AND parked **大** (dà) outside **刮风** (guā fēng)!",
+     "who": "tone"
+    },
+    {
+     "id": "brush",
+     "start": 30.641,
+     "end": 36.231,
+     "cap": "**Brush:** Worse! Illegal **很** (hěn) inside **比** (bǐ), **了** (le) kept after **没** (méi), AND **就** (jiù) placed BEFORE **我** (wǒ)!",
+     "who": "brush"
+    },
+    {
+     "id": "bao",
+     "start": 36.531,
+     "end": 42.291,
+     "cap": "**Bao:** Plus calling an umbrella **一个雨伞** instead of **一把雨伞** (yì bǎ yǔsǎn)! Even the Orchard Road rain clouds are blinking!",
+     "who": "bao"
+    },
+    {
+     "id": "laoshi",
+     "start": 42.591,
+     "end": 50.953,
+     "cap": "**Lǎoshī Lin:** Deep breath, Chloe! Mandarin weather words belong to clear grammar families — spot the family and you can forecast Singapore, Beijing, and the world.",
+     "who": "laoshi"
+    },
+    {
+     "id": "roadmap",
+     "start": 51.253,
+     "end": 60.384,
+     "cap": "**Chloe:** Five steps to rescue my bulletin: weather types, temperatures and feelings, forecasts with **比**, knock-on plans, and four-city world reports!",
+     "who": "chloe"
+    },
+    {
+     "id": "title",
+     "start": 60.684,
+     "end": 64.609,
+     "cap": "**TONE PATROL** — Episode 3: Weather & Forecasts.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "conditions",
+   "title": "Weather types & verb-object splits",
+   "short": "Weather types",
+   "card": true,
+   "start": 66.409,
+   "end": 155.263,
+   "lines": [
+    {
+     "id": "ask",
+     "start": 68.209,
+     "end": 75.697,
+     "cap": "**Lǎoshī Lin:** Put Time and Place first, then ask **天气怎么样？** (tiānqì zěnmeyàng?): **今天新加坡的天气怎么样？** Mandarin has no dummy English 'it'!",
+     "who": "laoshi"
+    },
+    {
+     "id": "families",
+     "start": 75.997,
+     "end": 87.944,
+     "cap": "**Lǎoshī Lin:** Three grammar families! **1. Sky Nouns** ending in **天** (**晴天** qíngtiān sunny, **阴天** yīntiān overcast) take **是**: **今天是晴天** / **昨天是阴天**. **2. Cloud States** (**多云** duōyún cloudy, **有雾** yǒu wù foggy) drop **是**: **今天上午多云**, **伦敦早上有雾**.",
+     "who": "laoshi"
+    },
+    {
+     "id": "verbobj",
+     "start": 88.244,
+     "end": 102.239,
+     "cap": "**Brush:** **3. Verb-object pairs** — an action verb glued to a noun object! **下雨** (fall + rain), **下雪** (fall + snow), **刮风** (blow + wind), **打雷** (strike + thunder). NEVER add **是**! Say **今天下雨**, never **今天是下雨**!",
+     "who": "brush"
+    },
+    {
+     "id": "split",
+     "start": 102.539,
+     "end": 115.019,
+     "cap": "**Chloe:** That's why **大** (heavy/strong) and **小** (light) jump into the **middle** before the noun! **下大雨** (xià dà yǔ, heavy rain), **下小雨** (drizzle), and **刮大风** (strong wind) — NEVER **大下雨** or **大刮风**!",
+     "who": "chloe"
+    },
+    {
+     "id": "worked",
+     "start": 115.319,
+     "end": 126.433,
+     "cap": "**Lǎoshī Lin:** Worked sentence: 'Today Singapore is raining heavily and has strong winds.' Split both pairs and link with **，也**: **今天新加坡下大雨，也刮大风。** (And light rain is **下小雨**!)",
+     "who": "laoshi"
+    },
+    {
+     "id": "rainroof",
+     "start": 126.733,
+     "end": 135.693,
+     "cap": "**Tone:** Radical Detective! Spot the **Rain Roof** **雨** (yǔ) squashed atop **雪** (snow), **雷** (thunder), **雾** (fog), and **零** (zero) — four drops under one cloud roof!",
+     "who": "tone"
+    },
+    {
+     "id": "sunshade",
+     "start": 135.993,
+     "end": 146.532,
+     "cap": "**Bao:** Spot **晴** vs **阴**! **晴天** has sun **日** on the left (clear sky — never confuse with **请** speech **讠** or **情** heart **忄**!), while **阴天** hides the sun in shade with **月**!",
+     "who": "bao"
+    },
+    {
+     "id": "typhoon",
+     "start": 146.832,
+     "end": 154.363,
+     "cap": "**Bao:** Fun real-world link! Fierce South China Sea storms called **大风** (dà fēng) and **台风** (táifēng) even helped give English the word **typhoon**!",
+     "who": "bao"
+    }
+   ]
+  },
+  {
+   "id": "temperature",
+   "title": "Temperatures, feelings & no 是",
+   "short": "Temp & feelings",
+   "card": true,
+   "start": 155.263,
+   "end": 265.001,
+   "lines": [
+    {
+     "id": "celsius",
+     "start": 157.063,
+     "end": 169.543,
+     "cap": "**Lǎoshī Lin:** China and Singapore measure air temperature (**气温** qìwēn / **温度** wēndù) in degrees Celsius — **度** (dù), formally **摄氏度** (shèshìdù). Positive temps use Number + **度** (**三十度** 30°C, **二十六到三十二度** 26–32°C); 0°C is **零度** (líng dù).",
+     "who": "laoshi"
+    },
+    {
+     "id": "subzero",
+     "start": 169.843,
+     "end": 184.072,
+     "cap": "**Tone:** Below zero? Stack **零下** (língxià, zero-below) + Number + **度**! **−5°C** = **零下五度**, **−10°C** = **零下十度**, **−18°C** = **零下十八度** — like Harbin's Ice and Snow World (**哈尔滨冰雪大世界**), frozen solid below **零下十度**!",
+     "who": "tone"
+    },
+    {
+     "id": "feelings",
+     "start": 184.372,
+     "end": 197.641,
+     "cap": "**Bao:** Six essential feelings! **热** (hot), **冷** (cold), **暖和** (nuǎnhuo, warm), **凉快** (liángkuai, cool), **潮湿** (cháoshī, humid — vs **干燥** gānzào, dry), and **舒服** (shūfu, comfortable). Keep the **neutral tone** (light, unstressed second syllable) in **暖和**, **凉快**, and **舒服**!",
+     "who": "bao"
+    },
+    {
+     "id": "dots",
+     "start": 197.941,
+     "end": 211.872,
+     "cap": "**Brush:** Count **2, 3, 4 Radical Dots**! **2** ice crystals **冫** = freezing (**冷**, **凉** — NEVER 3-dot water!); **3** liquid drops **氵** = moisture (**温**, **潮湿**); **4** fire sparks **灬** = blazing heat (**热**)! More strokes, higher heat!",
+     "who": "brush"
+    },
+    {
+     "id": "noshi",
+     "start": 212.172,
+     "end": 225.975,
+     "cap": "**Lǎoshī Lin:** Golden Rule: Mandarin adjectives are **stative verbs** — they already include 'is'! NEVER write **今天新加坡是热**! Use a **degree adverb** (showing strength): **很热**, **非常冷**, **有点儿冷**, or **太热了！** (Negative **不太热** drops **了**!)",
+     "who": "laoshi"
+    },
+    {
+     "id": "sandhi",
+     "start": 226.275,
+     "end": 237.923,
+     "cap": "**Tone:** Listen closely! In **很冷** (hěn lěng, very cold), two 3rd tones meet, so **tone sandhi** (automatic tone gliding) raises **很** to sound like **hén lěng**, while you still write **hěn lěng**!",
+     "who": "tone"
+    },
+    {
+     "id": "indoor",
+     "start": 238.223,
+     "end": 250.212,
+     "cap": "**Bao:** Classic Singapore contrast: outside on Orchard Road (**乌节路**) it is **三十二度，太热了**, yet MRT air-con blasts **二十度** (**地铁空调太冷了**), while indoor **二十四度很舒服**!",
+     "who": "bao"
+    },
+    {
+     "id": "worked",
+     "start": 250.512,
+     "end": 264.101,
+     "cap": "**Chloe:** Worked example: Harbin today is −12°C and extremely cold → **哈尔滨今天的气温是零下十二度，非常冷。** (**是** links the number **零下十二度**, NEVER **冷**! And −8°C is **零下八度**!)",
+     "who": "chloe"
+    }
+   ]
+  },
+  {
+   "id": "forecasts",
+   "title": "Past, today & tomorrow's forecast",
+   "short": "Forecasts & 比",
+   "card": true,
+   "start": 265.001,
+   "end": 370.004,
+   "lines": [
+    {
+     "id": "notense",
+     "start": 266.801,
+     "end": 279.601,
+     "cap": "**Lǎoshī Lin:** Mandarin verbs NEVER change shape — **下雨** stays **下雨** across yesterday, today, and tomorrow! Pin the **time word near the front** in **big-to-small order** (**明天下午**, NEVER **下午明天**) and add the right marker!",
+     "who": "laoshi"
+    },
+    {
+     "id": "past",
+     "start": 279.901,
+     "end": 293.512,
+     "cap": "**Brush:** For yesterday (**昨天** zuótiān), add **aspect particle** **了** (le — marks a completed event): **昨天下雨了** (27°C). For 'did NOT rain', use **没(有)** and DROP **了**: **昨天没下雨** — NEVER **昨天没下雨了**!",
+     "who": "brush"
+    },
+    {
+     "id": "now",
+     "start": 293.812,
+     "end": 303.092,
+     "cap": "**Bao:** Right now (**现在**)? Wrap the verb in **正在…呢**: **外面正在下大雨呢！** About to happen? Use **(快)要…了**: **看黑云，快要下雨了！** (Look at those dark clouds — it's about to rain!)",
+     "who": "bao"
+    },
+    {
+     "id": "future",
+     "start": 303.392,
+     "end": 317.92,
+     "cap": "**Tone:** For tomorrow (**明天** míngtiān), use **modal verb** **会** (huì — helper verb for natural prediction) or negative **不会** (bú huì): **明天下午会刮大风**, **明天不会下雨**. **会** covers both learned skills and sky patterns!",
+     "who": "tone"
+    },
+    {
+     "id": "bi",
+     "start": 318.22,
+     "end": 330.103,
+     "cap": "**Lǎoshī Lin:** Compare two days with **比** (bǐ): **A + 比 + B + Adjective**! Yesterday was 27°C and today is 31°C, so **今天比昨天热** (Today is hotter than yesterday), or **今天比昨天凉快** (cooler than yesterday)!",
+     "who": "laoshi"
+    },
+    {
+     "id": "nobitrap",
+     "start": 330.403,
+     "end": 342.712,
+     "cap": "**Brush:** HUGE TRAP! NEVER put **很** or **非常** inside a **比** sentence — **今天比昨天很热** is WRONG! Add **一点儿** (a little) or **得多** (much more) **after** the adjective: **明天比今天热一点儿**, **今天比昨天热得多**!",
+     "who": "brush"
+    },
+    {
+     "id": "zhuan",
+     "start": 343.012,
+     "end": 354.831,
+     "cap": "**Tone:** Decode TV and phone-app shorthand! **转** (zhuǎn) means 'turning into' mid-day: **多云转晴** (cloudy turning sunny) and **阴转小雨** (overcast turning to light rain) — four crisp syllables!",
+     "who": "tone"
+    },
+    {
+     "id": "worked",
+     "start": 355.131,
+     "end": 369.104,
+     "cap": "**Chloe:** Worked forecast: 'The weather forecast says tomorrow afternoon it will not rain, and tomorrow will be cooler than today.' → **天气预报说明天下午不会下雨，明天比今天凉快。** Big-to-small time, **不会**, zero **很**!",
+     "who": "chloe"
+    }
+   ]
+  },
+  {
+   "id": "plans",
+   "title": "Weather & knock-on plans",
+   "short": "Plans & gear",
+   "card": true,
+   "start": 370.004,
+   "end": 454.355,
+   "lines": [
+    {
+     "id": "why",
+     "start": 371.804,
+     "end": 381.169,
+     "cap": "**Lǎoshī Lin:** Examiners award higher IGCSE marks as soon as you link weather to real-life decisions — what gear you carry, where you go, or **比赛取消了** (the match was cancelled)!",
+     "who": "laoshi"
+    },
+    {
+     "id": "yinwei",
+     "start": 381.469,
+     "end": 392.371,
+     "cap": "**Brush:** Frame 1 uses **paired connectors** — twin linking words where BOTH halves stay! **因为…，所以…** (yīnwèi…, suǒyǐ… = Because…, therefore…): **因为今天下大雨，所以我们不能在操场上踢足球。**",
+     "who": "brush"
+    },
+    {
+     "id": "ruguo",
+     "start": 392.671,
+     "end": 404.404,
+     "cap": "**Lǎoshī Lin:** Frame 2 builds 'if… then…' plans: **如果…，Subject + 就 + Verb** (rúguǒ…, S + jiù + V): **如果明天下午下雨，我就带一把雨伞。** Sunny plan: **如果明天是晴天，我们就去东海岸公园骑自行车！**",
+     "who": "laoshi"
+    },
+    {
+     "id": "jiulock",
+     "start": 404.704,
+     "end": 418.485,
+     "cap": "**Tone:** WORD-ORDER LOCK! **所以** is a **conjunction** (clause opener), so it sits BEFORE **我们** (**所以我们…**). **就** (jiù) is an **adverb** (like **也** or **常常**), so it MUST follow the subject! Person first, THEN **就**: **我就待在家** ✓ — NEVER **就我待在家** ✗!",
+     "who": "tone"
+    },
+    {
+     "id": "gear",
+     "start": 418.785,
+     "end": 426.188,
+     "cap": "**Bao:** Pack your Singapore kit! **带一把雨伞** (bring an umbrella), **穿一件雨衣** (wear a raincoat), **待在家看书 / 看电影** (stay home and read or watch a film), or **去圣淘沙 / 去海边** (Sentosa or the beach)!",
+     "who": "bao"
+    },
+    {
+     "id": "classifier",
+     "start": 426.488,
+     "end": 439.587,
+     "cap": "**Brush:** Guard **measure word** (counting word) **把** (bǎ) for handles: ALWAYS **一把雨伞** (yì bǎ yǔsǎn), NEVER **一个雨伞**! And untangle three sound-alikes: **带** (dài, bring), **戴** (dài, wear accessories), and **待** (dāi, stay — **待在家**)!",
+     "who": "brush"
+    },
+    {
+     "id": "worked",
+     "start": 439.887,
+     "end": 453.455,
+     "cap": "**Chloe:** Worked Sentosa plan: 'If tomorrow is a sunny day, we will go to the beach.' Sky noun **晴天** takes **是**, and **我们** steps in BEFORE **就**: **如果明天是晴天，我们就去海边。**",
+     "who": "chloe"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "Multi-city weather bulletins",
+   "short": "World forecast",
+   "card": true,
+   "start": 454.355,
+   "end": 542.481,
+   "lines": [
+    {
+     "id": "studio",
+     "start": 456.155,
+     "end": 466.032,
+     "cap": "Live from Weather Studio M4! Decode this four-city **十二月** (December) IGCSE 0547 forecast board: Singapore, Beijing, London, and Sydney.",
+     "who": "narr"
+    },
+    {
+     "id": "cities1",
+     "start": 466.332,
+     "end": 478.513,
+     "cap": "**Bao:** **新加坡** (Xīnjiāpō): **上午多云，下午有雷阵雨，26–32度，很潮湿。** Classic Singapore NEA thundery showers! **北京** (Běijīng): **晴天，刮大风，零下六度到两度，非常干燥。** Sunny, strong wind, −6°C to 2°C, bone dry!",
+     "who": "bao"
+    },
+    {
+     "id": "cities2",
+     "start": 478.813,
+     "end": 492.829,
+     "cap": "**Chloe:** **伦敦** (Lúndūn): **早上有雾，下午阴转小雨，4–9度，有点儿冷。** Foggy morning, overcast turning to drizzle! **悉尼** (Xīní): **晴转多云，21–28度，暖和舒服。** Wait — why is Sydney warm in December?!",
+     "who": "chloe"
+    },
+    {
+     "id": "hemisphere",
+     "start": 493.129,
+     "end": 504.521,
+     "cap": "**Lǎoshī Lin:** Classic IGCSE **Southern Hemisphere trap**! Singapore sits near the equator, while **悉尼** (Sydney) is in the Southern Hemisphere — so **十二月** (December) is SUMMER there, while **北京** and **伦敦** freeze in winter!",
+     "who": "laoshi"
+    },
+    {
+     "id": "gaodi",
+     "start": 504.821,
+     "end": 519.179,
+     "cap": "**Brush:** Power moves! Ranges use **到** (**零下六度到两度**), and **气温** is **高** (high) or **低** (low) — NEVER **大/小**! Compare minimums: 26°C vs −6°C is a 32-degree gap: **北京的最低气温比新加坡低三十二度！**",
+     "who": "brush"
+    },
+    {
+     "id": "advice",
+     "start": 519.479,
+     "end": 529.185,
+     "cap": "**Tone:** Finish with practical advice using **应该** (yīnggāi, should) or **别忘了** (bié wàng le, don't forget): **下午会下雨，出门别忘了带一把雨伞。**",
+     "who": "tone"
+    },
+    {
+     "id": "worked",
+     "start": 529.485,
+     "end": 541.581,
+     "cap": "**Lǎoshī Lin:** Full IGCSE 2-sentence forecast — Fact + Advice: **明天新加坡的气温是二十五到三十一度，上午是晴天，下午会下大雨。出门的时候，你应该带一把雨伞。**",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 542.481,
+   "end": 615.015,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 544.281,
+     "end": 550.489,
+     "cap": "**Lǎoshī Lin:** Before the studio lights dim — four visual memory hooks and six classic exam traps that save easy marks!",
+     "who": "laoshi"
+    },
+    {
+     "id": "hooks",
+     "start": 550.789,
+     "end": 564.4,
+     "cap": "**Bao:** Four hooks! **1.** 2, 3, 4 dots: ice **冫** (**冷/凉**), water **氵** (**温/潮湿**), fire **灬** (**热**)! **2.** **晴** = sun **日**, **阴** = shade **月**! **3.** Rain roof **雨** crowns **雪, 雷, 雾, 零**! **4.** Person BEFORE **就**!",
+     "who": "bao"
+    },
+    {
+     "id": "t1",
+     "start": 564.7,
+     "end": 574.108,
+     "cap": "**Tone:** Trap 1: putting **是** before adjectives (**是热** ✗ → **很热 / 太热了** ✓) or verb-objects (**是下雨** ✗ → **下雨** ✓), or parking **大** outside (**大下雨** ✗ → **下大雨** ✓)!",
+     "who": "tone"
+    },
+    {
+     "id": "t2",
+     "start": 574.408,
+     "end": 582.813,
+     "cap": "**Brush:** Trap 2: confusing **晴** (sun **日**) with **请** (speech **讠**) or **情** (heart **忄**), or writing 3-dot water **氵** instead of 2-dot ice **冫** on **冷** and **凉**!",
+     "who": "brush"
+    },
+    {
+     "id": "t3",
+     "start": 583.113,
+     "end": 590.089,
+     "cap": "**Chloe:** Trap 3: keeping **了** after **没** (**昨天没下雨了** ✗ → **昨天没下雨** ✓), or sneaking **很** into **比** (**今天比昨天很热** ✗ → **今天比昨天热** ✓)!",
+     "who": "chloe"
+    },
+    {
+     "id": "t4",
+     "start": 590.389,
+     "end": 598.027,
+     "cap": "**Brush:** Trap 4: forgetting **所以** after **因为**, or placing **就** before the subject (**就我待在家** ✗ → **我就待在家** ✓)!",
+     "who": "brush"
+    },
+    {
+     "id": "t5",
+     "start": 598.327,
+     "end": 605.964,
+     "cap": "**Bao:** Trap 5: saying **一个雨伞** instead of handle classifier **一把雨伞**, or mixing up **带** (bring), **戴** (wear accessories), and **待** (stay)!",
+     "who": "bao"
+    },
+    {
+     "id": "t6",
+     "start": 606.264,
+     "end": 614.115,
+     "cap": "**Lǎoshī Lin:** Trap 6: describing **气温** as **大/小** instead of **高/低** (**最高气温 / 最低气温**), or missing the Southern Hemisphere trap — **悉尼** is warm in **十二月**!",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 615.015,
+   "end": 741.947,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 616.815,
+     "end": 622.233,
+     "cap": "**Chloe:** Five quick-fire questions! Say each Mandarin answer out loud before the ring finishes.",
+     "who": "chloe"
+    },
+    {
+     "id": "q1",
+     "start": 622.533,
+     "end": 628.912,
+     "cap": "**Lǎoshī Lin:** Question 1: Translate 'Today Singapore is raining heavily and is very hot' — split **下雨** and ban **是**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "a1",
+     "start": 633.212,
+     "end": 639.655,
+     "cap": "**Lǎoshī Lin:** **今天新加坡下大雨，也很热。** (Jīntiān Xīnjiāpō xià dà yǔ, yě hěn rè.) **大** sits inside **下…雨**, and **很** links **热** with ZERO **是**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "q2",
+     "start": 639.955,
+     "end": 647.592,
+     "cap": "**Brush:** Question 2: How do you say **−5°C** in Mandarin, and how many radical dots sit on **冷** (cold) vs **热** (hot)?",
+     "who": "brush"
+    },
+    {
+     "id": "a2",
+     "start": 651.892,
+     "end": 657.865,
+     "cap": "**Brush:** **零下五度** (língxià wǔ dù)! **冷** wears **2 ice dots (冫)** and **热** sits on **4 fire dots (灬)**!",
+     "who": "brush"
+    },
+    {
+     "id": "q3",
+     "start": 658.165,
+     "end": 664.629,
+     "cap": "**Tone:** Question 3: Fix two Cold Open traps — **昨天没下雨了** and **今天比昨天很凉快**!",
+     "who": "tone"
+    },
+    {
+     "id": "a3",
+     "start": 668.929,
+     "end": 675.863,
+     "cap": "**Tone:** **昨天没下雨** (ALWAYS drop **了** with **没**) and **今天比昨天凉快** (NEVER put **很** inside **比**)!",
+     "who": "tone"
+    },
+    {
+     "id": "q4",
+     "start": 676.163,
+     "end": 683.843,
+     "cap": "**Chloe:** Question 4: Translate 'If it rains tomorrow, I will bring an umbrella' — watch **就** position and the handle measure word!",
+     "who": "chloe"
+    },
+    {
+     "id": "a4",
+     "start": 688.143,
+     "end": 695.161,
+     "cap": "**Lǎoshī Lin:** **如果明天下雨，我就带一把雨伞。** (Rúguǒ míngtiān xià yǔ, wǒ jiù dài yì bǎ yǔsǎn.) Subject **我** BEFORE **就**, plus **把**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "q5",
+     "start": 695.461,
+     "end": 703.355,
+     "cap": "**Bao:** Question 5: On a **十二月** (December) map, what does **晴转多云** mean, and why is **悉尼** 28°C while **北京** is −6°C?",
+     "who": "bao"
+    },
+    {
+     "id": "a5",
+     "start": 707.655,
+     "end": 713.415,
+     "cap": "**Bao:** **Sunny turning cloudy** (**转** = turning into), and December is **summer** in Sydney's Southern Hemisphere!",
+     "who": "bao"
+    },
+    {
+     "id": "outro",
+     "start": 713.715,
+     "end": 718.237,
+     "cap": "**Lǎoshī Lin:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and forecast drills.",
+     "who": "laoshi"
+    },
+    {
+     "id": "sting1",
+     "start": 718.537,
+     "end": 730.633,
+     "cap": "**Chloe:** Wait — Broadcast Take Two! **今天新加坡上午是晴天，下午会下大雨，三十一度很潮湿！出门别忘了带一把雨伞！**",
+     "who": "chloe"
+    },
+    {
+     "id": "sting2",
+     "start": 730.933,
+     "end": 740.747,
+     "cap": "**Bao:** **完美！** (Wánměi — Perfect!) Stamped approved by Tone Patrol! Outside is **太热了**, inside air-con at **二十四度很舒服** — warm steamed buns anyone?",
+     "who": "bao"
+    }
+   ]
+  }
+ ],
+ "total": 741.947
+}

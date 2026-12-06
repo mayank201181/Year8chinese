@@ -1,0 +1,542 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Mandarin Sentence Patterns & Connectors",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 76.415,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.597,
+     "cap": "Room M4, Marina Cove School, Singapore. Chloe waves her freshly translated Year 8 weekend essay.",
+     "who": "narr"
+    },
+    {
+     "id": "draft",
+     "start": 7.897,
+     "end": 24.175,
+     "cap": "**Chloe:** Hear my essay! **我打篮球跟朋友在学校星期五下午！** **新加坡比北京很热！** **虽然鸡饭很好吃，很便宜。如果明天晴天，就我们去公园！** **妈妈做晚饭和爸爸洗碗！**",
+     "who": "chloe"
+    },
+    {
+     "id": "tone",
+     "start": 24.475,
+     "end": 31.493,
+     "cap": "**Tone:** Four red arrows on line one! You shoved **when**, **with whom**, and **where** behind the verb instead of setting the stage first!",
+     "who": "tone"
+    },
+    {
+     "id": "brush",
+     "start": 31.793,
+     "end": 40.156,
+     "cap": "**Brush:** Worse! You trapped **很** (hěn) inside a **比** (bǐ) comparison, left **虽然** (suīrán) without **但是** (dànshì), and parked **就** (jiù) before the subject!",
+     "who": "brush"
+    },
+    {
+     "id": "bao",
+     "start": 40.456,
+     "end": 46.792,
+     "cap": "**Bao:** Plus you glued two whole clauses with **和** (hé, and)! Even the hawker centre chicken rice uncle just blinked!",
+     "who": "bao"
+    },
+    {
+     "id": "laoshi",
+     "start": 47.092,
+     "end": 54.751,
+     "cap": "**Lǎoshī Lin:** Deep breath, Chloe! English puts details after the action, whereas Mandarin directs like a film: **Who → When → With Whom → Where → Action**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "roadmap",
+     "start": 55.051,
+     "end": 68.917,
+     "cap": "**Chloe:** Five steps to Cambridge IGCSE 0547 fluency: **STPV** word order, **比 / 没有 / 一样** comparisons, paired connectors, sentence upgraders, and complex IGCSE flow!",
+     "who": "chloe"
+    },
+    {
+     "id": "title",
+     "start": 69.217,
+     "end": 74.615,
+     "cap": "**TONE PATROL** — Episode 11: Mandarin Sentence Patterns & Connectors.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "stpv",
+   "title": "Golden STPV word order",
+   "short": "STPV Order",
+   "card": true,
+   "start": 76.415,
+   "end": 160.488,
+   "lines": [
+    {
+     "id": "director",
+     "start": 78.215,
+     "end": 89.159,
+     "cap": "**Lǎoshī Lin:** Meet **adverbials** — details telling **when**, **with whom**, or **where** an action happens. In Mandarin, every stage detail sits **before the verb**: **Subject + Time + (跟…一起) + (在 + Place) + Verb + Object**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "train",
+     "start": 89.459,
+     "end": 101.875,
+     "cap": "**Tone:** Load Chloe's five blocks onto the **STPV Train**: **我** (Subject) → **星期五下午** (Time) → **跟朋友一起** (With Whom) → **在学校** (Place) → **打篮球** (Verb): **我星期五下午跟朋友一起在学校打篮球。**",
+     "who": "tone"
+    },
+    {
+     "id": "time",
+     "start": 102.175,
+     "end": 112.372,
+     "cap": "**Brush:** Time zooms **big to small** (**星期五下午四点** — Friday → afternoon → 4 o'clock). Place Time after Subject (**我星期天…**) or front it (**星期天我…**) — **NEVER** at the end (**我吃鸡饭星期天** ✗)!",
+     "who": "brush"
+    },
+    {
+     "id": "place",
+     "start": 112.672,
+     "end": 124.043,
+     "cap": "**Bao:** Hawker-centre train: **我星期天中午跟家人一起在小贩中心吃鸡饭。** (Wǒ xīngqītiān zhōngwǔ gēn jiārén yìqǐ zài xiǎofàn zhōngxīn chī jīfàn.) Both **跟…一起** and **在 + Place** MUST precede the verb — like **在东海岸公园骑自行车**!",
+     "who": "bao"
+    },
+    {
+     "id": "transport",
+     "start": 124.343,
+     "end": 132.556,
+     "cap": "**Tone:** Put **transport** before **去** (qù, go)! Say **坐地铁去乌节路** (zuò dìtiě qù Wūjiélù — take MRT go Orchard Road), NEVER **去乌节路坐地铁** — that means going to Orchard Road just to ride trains!",
+     "who": "tone"
+    },
+    {
+     "id": "worked",
+     "start": 132.856,
+     "end": 146.445,
+     "cap": "**Chloe:** Worked translation! Slot When, With whom, and Where before the verb: **姐姐每天晚上跟同学一起在图书馆复习中文。** (Older sister revises Chinese with classmates in the library every evening.) Unscramble: **我星期天上午在家看书。**",
+     "who": "chloe"
+    },
+    {
+     "id": "why",
+     "start": 146.745,
+     "end": 159.588,
+     "cap": "**Lǎoshī Lin:** Mandarin is **topic-prominent**, zooming background before foreground like Year → Month → Day! Hook: **Some Tigers Practise Violin** (**S → T → P → V**). Only result complements follow verbs, like **我把书放在桌子上**.",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "compare",
+   "title": "Comparisons with 比, 没有 & 一样",
+   "short": "Comparisons",
+   "card": true,
+   "start": 160.488,
+   "end": 252.455,
+   "lines": [
+    {
+     "id": "trap",
+     "start": 162.288,
+     "end": 173.573,
+     "cap": "**Lǎoshī Lin:** Spot the error! **新加坡很热** (Singapore is hot) uses **很** (hěn) as a dummy link, yet **新加坡比北京很热** makes natives wince — because **比** (bǐ, compared with) already gives a **comparative** (more-than) scale!",
+     "who": "laoshi"
+    },
+    {
+     "id": "rivals",
+     "start": 173.873,
+     "end": 185.948,
+     "cap": "**Brush:** Historically, **比** (bǐ) shows two people (**匕 + 匕**) standing side by side! **比** and **很** are **Allergic Rivals**: drop **很**, **非常**, and **真** every time — write **新加坡比北京热。** (Xīnjiāpō bǐ Běijīng rè.)",
+     "who": "brush"
+    },
+    {
+     "id": "degree",
+     "start": 186.248,
+     "end": 199.048,
+     "cap": "**Tone:** Measure the gap with **得多** (de duō, much more) or **一点儿** (yìdiǎnr, a bit) **AFTER** the adjective — NEVER before! **新加坡比北京热得多。** **飞机比公共汽车快得多。** And **这条裤子比那条便宜一点儿。**",
+     "who": "tone"
+    },
+    {
+     "id": "geng",
+     "start": 199.348,
+     "end": 210.569,
+     "cap": "**Lǎoshī Lin:** One modifier IS welcome **before** the adjective with **比**: **更** (gèng, even more), when B already has that quality! **今天比昨天更潮湿。** (Today is even more humid than yesterday.)",
+     "who": "laoshi"
+    },
+    {
+     "id": "meiyou",
+     "start": 210.869,
+     "end": 223.392,
+     "cap": "**Bao:** For 'not as … as', use **A + 没有 + B + (那么) + Adj**: **今天没有昨天那么热。** and **上海没有哈尔滨那么冷。** At identical height (165 cm), **我不比你高** is true, while **我没有你高** means strictly shorter!",
+     "who": "bao"
+    },
+    {
+     "id": "yiyang",
+     "start": 223.692,
+     "end": 237.004,
+     "cap": "**Chloe:** For 'as … as' equality, use **A + 跟 / 和 + B + 一样 (+ Adj)**: **哥哥跟爸爸一样高。** (Older brother is as tall as Dad) and **小贩中心跟餐厅一样好吃。** Different? Say **A 跟 B 不一样。**",
+     "who": "chloe"
+    },
+    {
+     "id": "worked",
+     "start": 237.304,
+     "end": 251.555,
+     "cap": "**Lǎoshī Lin:** Worked Flip Check! Compare **大餐厅** (big restaurants) and **小贩中心** (hawker centres) with **贵** (expensive): **(a)** **大餐厅比小贩中心贵得多。** **(b)** Flip A and B: **小贩中心没有大餐厅那么贵。** Same fact!",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "pairs",
+   "title": "Cause, contrast & condition pairs",
+   "short": "Paired Links",
+   "card": true,
+   "start": 252.455,
+   "end": 348.069,
+   "lines": [
+    {
+     "id": "bookends",
+     "start": 254.255,
+     "end": 267.417,
+     "cap": "**Lǎoshī Lin:** English bans 'Because… so' and 'Although… but', yet Mandarin requires **paired connectors** (two-part **conjunctions**)! With many **homophones** (same-sounding words) and no verb endings, bookends create clear **acoustic symmetry**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "yinwei",
+     "start": 267.717,
+     "end": 281.541,
+     "cap": "**Brush:** Pair 1 — Cause → Result: **因为 …，所以 …** (yīnwèi… suǒyǐ… — because…, therefore…). **因为外面下大雨，所以我们待在家。** and **因为今天我发烧了，所以我去看医生。** One shared subject can sit before or after **因为**!",
+     "who": "brush"
+    },
+    {
+     "id": "suiran",
+     "start": 281.841,
+     "end": 294.535,
+     "cap": "**Bao:** Pair 2 — **Concession** (admitting one fact) → Contrast: **虽然 …，但是 / 可是 …** (suīrán… dànshì / kěshì…). **虽然榴莲很贵，但是爸爸很喜欢吃。** and **虽然汉字很难写，但是非常有意思。** NEVER drop **但是**!",
+     "who": "bao"
+    },
+    {
+     "id": "worked",
+     "start": 294.835,
+     "end": 308.275,
+     "cap": "**Chloe:** Worked hawker merge! 'This hawker centre is small' + 'The chicken rice is delicious' → **虽然这个小贩中心很小，但是鸡饭很好吃。** Bookend Check: write **，但是** straight away so you never forget it!",
+     "who": "chloe"
+    },
+    {
+     "id": "ruguo",
+     "start": 308.575,
+     "end": 322.932,
+     "cap": "**Tone:** Pair 3 — Condition → Consequence: **如果 / 要是 …，Subject + 就 + Verb** (rúguǒ / yàoshi… jiù… — if…, then…). **如果明天晴天，我们就去圣淘沙。** and **如果明天不下雨，我们就去东海岸公园！**",
+     "who": "tone"
+    },
+    {
+     "id": "jiutrap",
+     "start": 323.232,
+     "end": 337.44,
+     "cap": "**Brush:** Watch **就** (jiù)! Unlike conjunctions **所以** and **但是**, **就** is an **adverb** (a verb-modifying word) — pin it AFTER the subject and BEFORE the verb! **如果明天下雨，我们就不去公园。** ✓ — NEVER **就我们不去公园** ✗!",
+     "who": "brush"
+    },
+    {
+     "id": "check",
+     "start": 337.74,
+     "end": 347.169,
+     "cap": "**Lǎoshī Lin:** Worked condition check: 'If you are free tomorrow, we will go watch a film' → **如果你明天有空，我们就去看电影。** Pin **就** after **我们** — remember, **Chopsticks Come in Pairs!**",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "upgrade",
+   "title": "Upgrading: 不但…而且, 一边 & 先…再",
+   "short": "Upgraders",
+   "card": true,
+   "start": 348.069,
+   "end": 444.9,
+   "lines": [
+    {
+     "id": "budan",
+     "start": 349.869,
+     "end": 363.267,
+     "cap": "**Lǎoshī Lin:** Count subjects with **不但…而且…** (búdàn… érqiě… — not only…, but also…)! One shared subject leads: **姐姐不但会说中文，而且会说法文。** Two subjects? **不但** leads first: **不但姐姐会说中文，而且弟弟也会说中文。**",
+     "who": "laoshi"
+    },
+    {
+     "id": "budanex",
+     "start": 363.567,
+     "end": 376.879,
+     "cap": "**Bao:** Upgrade flat drafts! Hawker stalls: **新加坡的小贩中心不但便宜，而且很好吃。** Worked MRT merge: **坐地铁不但很快，而且很方便。** Two different subjects: **不但我喜欢吃榴莲，而且爸爸也喜欢吃。**",
+     "who": "bao"
+    },
+    {
+     "id": "hetrap",
+     "start": 377.179,
+     "end": 392.261,
+     "cap": "**Brush:** The #1 English trap: **和** (hé, and) ONLY joins **nouns or pronouns** (**苹果和香蕉**, **我和弟弟**). NEVER glue verbs or clauses with **和**! **我去乌节路和买衣服** ✗ and **妈妈做晚饭和爸爸洗碗** ✗ are wrong — use a comma, **而且**, or **先…再…**!",
+     "who": "brush"
+    },
+    {
+     "id": "yibian",
+     "start": 392.561,
+     "end": 406.407,
+     "cap": "**Tone:** Two **simultaneous** (same-moment) actions! **Subject + 一边 + Verb 1，一边 + Verb 2** (yìbiān… yìbiān…). **一边** means 'one side' — left side does one action while right does another: **哥哥喜欢一边听音乐，一边做作业。** and **奶奶常常一边喝茶，一边跟朋友聊天。**",
+     "who": "tone"
+    },
+    {
+     "id": "yibianrule",
+     "start": 406.707,
+     "end": 419.656,
+     "cap": "**Chloe:** Worked dinner line: **我们一边吃晚饭，一边聊天。** Plus every parent's warning: **别一边看手机，一边吃饭！** Active actions ONLY — never static states like **我一边是学生，一边喜欢运动** ✗!",
+     "who": "chloe"
+    },
+    {
+     "id": "xianzai",
+     "start": 419.956,
+     "end": 433.46,
+     "cap": "**Lǎoshī Lin:** Step-by-step **sequential** (one-after-another) actions: **Subject + 先 + Verb 1，再 / 然后 + Verb 2** (xiān… zài / ránhòu…). Keep Subject BEFORE **先**: **放学以后，我先做作业，再玩电脑游戏。** (NEVER **先我做作业** ✗!) And **先洗手，再吃晚饭。**",
+     "who": "laoshi"
+    },
+    {
+     "id": "mrt",
+     "start": 433.76,
+     "end": 444.0,
+     "cap": "**Bao:** Real Singapore MRT directions blend **先…再…** and serial transport naturally: **你先坐绿线到政府大厦站，再换红线去乌节路。** (First take the Green Line to City Hall, then transfer to the Red Line to Orchard!)",
+     "who": "bao"
+    }
+   ]
+  },
+  {
+   "id": "igcse",
+   "title": "Building IGCSE complex sentences",
+   "short": "IGCSE Flow",
+   "card": true,
+   "start": 444.9,
+   "end": 546.296,
+   "lines": [
+    {
+     "id": "compare",
+     "start": 446.7,
+     "end": 459.287,
+     "cap": "**Lǎoshī Lin:** Candidate A writes six choppy bursts, while Candidate B weaves **five** patterns into two flowing lines: **星期天中午，我跟家人一起坐地铁去小贩中心吃午饭。虽然天气比昨天热一点儿，但是我们都很开心，因为那里的鸡饭不但便宜，而且非常好吃！**",
+     "who": "laoshi"
+    },
+    {
+     "id": "checklist",
+     "start": 459.587,
+     "end": 477.016,
+     "cap": "**Chloe:** Use the **4-Step IGCSE Checklist**! **1. STPV**: **星期六下午，我跟朋友一起在东海岸公园骑自行车。** **2. 比**: **北京的冬天比新加坡冷得多。** **3. 虽然…但是**: **虽然打羽毛球有一点儿累，但是非常有意思。** **4. 不但…而且**: **多吃蔬菜不但好吃，而且对身体很好。**",
+     "who": "chloe"
+    },
+    {
+     "id": "worked",
+     "start": 477.316,
+     "end": 490.585,
+     "cap": "**Bao:** Worked Orchard Road makeover! Line 1 (**如果…就…** + STPV): **明天是星期天，如果不下雨，我就跟妈妈一起去乌节路逛街。** Line 2 (**不但…而且…** + **比…得多**): **那里的商场不但比外面凉快得多，而且买东西非常方便。**",
+     "who": "bao"
+    },
+    {
+     "id": "orpair",
+     "start": 490.885,
+     "end": 503.515,
+     "cap": "**Tone:** Two words for 'or'! Use **或者** (huòzhě) in **statements**: **周末我看书或者听音乐。** Use **还是** (háishi) in **choice questions**: **你看书还是听音乐？** — and NEVER add **吗** at the end!",
+     "who": "tone"
+    },
+    {
+     "id": "adverbs",
+     "start": 503.815,
+     "end": 516.508,
+     "cap": "**Brush:** Obey **S-A-V Glue** (Subject → Adverb → Verb) for short adverbs (**也**, **都**, **常常**, **先**, **再**, **就**)! Never stick **也** at the end like English 'too': **我喜欢吃鸡饭也** ✗ → **我也喜欢吃鸡饭。** ✓",
+     "who": "brush"
+    },
+    {
+     "id": "pacing",
+     "start": 516.808,
+     "end": 531.101,
+     "cap": "**Lǎoshī Lin:** Golden Pacing Rule: aim for **2 to 3 clauses per sentence**, not a 60-character monster! Chinese prose loves classical **paired symmetry** (**对偶** duì'ǒu), alternating STPV sequence, comparison + reason, and concession or addition.",
+     "who": "laoshi"
+    },
+    {
+     "id": "audit",
+     "start": 531.401,
+     "end": 545.396,
+     "cap": "**Chloe:** Final pre-submit checks! **3-Connector Quota**: include **1 comparison** (**比 / 没有 / 一样**) and **2 paired connectors**. **Clause-End Audit**: scan before every **，** and **。** — move any dangling **在学校** or **星期六** before the verb!",
+     "who": "chloe"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 546.296,
+   "end": 621.347,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 548.096,
+     "end": 554.581,
+     "cap": "**Lǎoshī Lin:** Before the bell — four memory hooks and six high-frequency IGCSE exam traps that save easy marks!",
+     "who": "laoshi"
+    },
+    {
+     "id": "hooks",
+     "start": 554.881,
+     "end": 567.404,
+     "cap": "**Bao:** Four hooks! **1.** **Some Tigers Practise Violin** (**S → T → P → V**). **2.** **比** & **很** are **Allergic Rivals**. **3.** **Chopsticks Come in Pairs** (**因为+所以**, **虽然+但是**, **不但+而且**). **4.** **S-A-V Glue** (**就 / 先 / 再 / 也 / 都**).",
+     "who": "bao"
+    },
+    {
+     "id": "t1",
+     "start": 567.704,
+     "end": 576.152,
+     "cap": "**Tone:** Trap 1: putting Time, **在 + Place**, or **跟朋友** after the verb (**我去电影院跟朋友** ✗ → **我跟朋友一起去电影院** ✓), or reversing transport (**我坐公共汽车去圣淘沙** ✓)!",
+     "who": "tone"
+    },
+    {
+     "id": "t2",
+     "start": 576.452,
+     "end": 586.116,
+     "cap": "**Brush:** Trap 2: putting **很** or **非常** with **比** (**新加坡比北京很热** ✗), or putting **一点儿** BEFORE the adjective (**比昨天一点儿冷** ✗ → **比昨天冷一点儿** ✓)!",
+     "who": "brush"
+    },
+    {
+     "id": "t3",
+     "start": 586.416,
+     "end": 596.016,
+     "cap": "**Bao:** Trap 3: dropping **但是 / 可是** after **虽然** (keep both chopsticks!), or putting **就** before the subject (**就我们去海边** ✗ → **我们就去海边** ✓)!",
+     "who": "bao"
+    },
+    {
+     "id": "t4",
+     "start": 596.316,
+     "end": 604.7,
+     "cap": "**Tone:** Trap 4: gluing two clauses with **和** (**妈妈做晚饭和爸爸洗碗** ✗ — **和** joins nouns only!), or parking **也** at the end (**我也喜欢吃鸡饭** ✓)!",
+     "who": "tone"
+    },
+    {
+     "id": "t5",
+     "start": 605.0,
+     "end": 612.787,
+     "cap": "**Chloe:** Trap 5: putting **先** before the subject (**先我做作业** ✗ → **我先做作业** ✓), or misplacing Subject 1 in two-person **不但…而且…** (**不但我去，而且弟弟也去** ✓)!",
+     "who": "chloe"
+    },
+    {
+     "id": "t6",
+     "start": 613.087,
+     "end": 620.447,
+     "cap": "**Lǎoshī Lin:** Trap 6: mixing **或者** (statements) and **还是** (questions), or adding **吗** onto a **还是** choice question (**你想喝茶还是咖啡？** ✓)!",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 621.347,
+   "end": 758.561,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 623.147,
+     "end": 628.629,
+     "cap": "**Chloe:** Five quick-fire questions! Say each Mandarin answer out loud before the ring finishes.",
+     "who": "chloe"
+    },
+    {
+     "id": "q1",
+     "start": 628.929,
+     "end": 634.839,
+     "cap": "**Lǎoshī Lin:** Question 1: Unscramble **看书 / 我 / 星期天上午 / 在家** ('I read books at home on Sunday morning') into golden STPV order!",
+     "who": "laoshi"
+    },
+    {
+     "id": "a1",
+     "start": 639.139,
+     "end": 645.475,
+     "cap": "**Lǎoshī Lin:** **我星期天上午在家看书。** (Wǒ xīngqītiān shàngwǔ zài jiā kàn shū.) Subject + Time + Place + Verb — or front Time: **星期天上午我在家看书。**",
+     "who": "laoshi"
+    },
+    {
+     "id": "q2",
+     "start": 645.775,
+     "end": 653.881,
+     "cap": "**Brush:** Question 2: Fix **新加坡比北京很热** to say 'Singapore is MUCH hotter than Beijing' — and flip it using **没有**!",
+     "who": "brush"
+    },
+    {
+     "id": "a2",
+     "start": 658.181,
+     "end": 666.224,
+     "cap": "**Brush:** **新加坡比北京热得多。** (ZERO **很**, and **得多** goes AFTER **热**!) Flipped: **北京没有新加坡那么热。**",
+     "who": "brush"
+    },
+    {
+     "id": "q3",
+     "start": 666.524,
+     "end": 674.865,
+     "cap": "**Tone:** Question 3: Fix BOTH errors — **如果明天下雨，就我们不去公园** and **虽然汉字很难，很有意思**!",
+     "who": "tone"
+    },
+    {
+     "id": "a3",
+     "start": 679.165,
+     "end": 687.763,
+     "cap": "**Tone:** Pin **就** after **我们** → **如果明天下雨，我们就不去公园。** And restore **但是** → **虽然汉字很难，但是很有意思。**",
+     "who": "tone"
+    },
+    {
+     "id": "q4",
+     "start": 688.063,
+     "end": 695.252,
+     "cap": "**Bao:** Question 4: How do you say 'Not only do I like eating durian, Dad likes eating it too' — does **我** go before or after **不但**?",
+     "who": "bao"
+    },
+    {
+     "id": "a4",
+     "start": 699.552,
+     "end": 707.211,
+     "cap": "**Bao:** **不但我喜欢吃榴莲，而且爸爸也喜欢吃。** Two different subjects (**我** and **爸爸**), so **不但** leads right at the front!",
+     "who": "bao"
+    },
+    {
+     "id": "q5",
+     "start": 707.511,
+     "end": 715.511,
+     "cap": "**Chloe:** Question 5: Which word means 'or' in 'Do you drink tea or coffee?' — **或者** or **还是** — and do you add **吗**?",
+     "who": "chloe"
+    },
+    {
+     "id": "a5",
+     "start": 719.811,
+     "end": 725.699,
+     "cap": "**Lǎoshī Lin:** **还是** (háishi) — **你喝茶还是咖啡？** — with ZERO **吗**! Save **或者** (huòzhě) strictly for statements!",
+     "who": "laoshi"
+    },
+    {
+     "id": "outro",
+     "start": 725.999,
+     "end": 731.033,
+     "cap": "**Lǎoshī Lin:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and sentence-building drills.",
+     "who": "laoshi"
+    },
+    {
+     "id": "sting1",
+     "start": 731.333,
+     "end": 748.997,
+     "cap": "**Chloe:** Hold on — Version 2.0! **星期五下午，我跟朋友一起在学校打篮球。虽然新加坡比北京热得多，但是如果明天晴天，我们就坐地铁去小贩中心吃鸡饭，因为那里的鸡饭不但便宜，而且非常好吃！**",
+     "who": "chloe"
+    },
+    {
+     "id": "sting2",
+     "start": 749.297,
+     "end": 757.361,
+     "cap": "**Bao:** **完美！** (Wánměi — Perfect!) Stamped IGCSE top-band by Tone Patrol! Come on — **先洗手，再吃鸡饭！**",
+     "who": "bao"
+    }
+   ]
+  }
+ ],
+ "total": 758.561
+}

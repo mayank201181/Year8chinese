@@ -1,0 +1,563 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Vegetables, Fruits & Market Shopping",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 68.265,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.384,
+     "cap": "Room M4, Marina Cove School, Singapore. Chloe is rehearsing her Tiong Bahru **巴刹** (bāshā, wet market) roleplay.",
+     "who": "narr"
+    },
+    {
+     "id": "speech",
+     "start": 7.684,
+     "end": 18.948,
+     "cap": "**Chloe:** Watch! **这些草莓是很甜！** **我要二斤番茄** — is **三块五** $3.05? **老板，有点儿便宜吧！** And **打八折** is 80% off!",
+     "who": "chloe"
+    },
+    {
+     "id": "tone",
+     "start": 19.248,
+     "end": 25.179,
+     "cap": "**Tone:** My headphones just popped! Forbidden **是** (shì) before **甜** (tián) — AND calling **便宜** biànyí instead of **piányi**!",
+     "who": "tone"
+    },
+    {
+     "id": "brush",
+     "start": 25.479,
+     "end": 34.012,
+     "cap": "**Brush:** Hold the scale! Say **两斤** (liǎng jīn), NEVER **二斤** before a measure word — and **三块五** is **$3.50**, NOT **$3.05**!",
+     "who": "brush"
+    },
+    {
+     "id": "bao",
+     "start": 34.312,
+     "end": 43.528,
+     "cap": "**Bao:** Plus **有点儿便宜** complains it is 'unfortunately cheap' instead of **便宜一点儿吧** — and **打八折** means PAY 80%, just 20% off!",
+     "who": "bao"
+    },
+    {
+     "id": "laoshi",
+     "start": 43.828,
+     "end": 51.892,
+     "cap": "**Lǎoshī Lin:** Deep breath, Chloe! From Tiong Bahru **巴刹** to Beijing **菜市场**, five crisp skills turn market shopping into fluent Mandarin.",
+     "who": "laoshi"
+    },
+    {
+     "id": "roadmap",
+     "start": 52.192,
+     "end": 61.237,
+     "cap": "**Chloe:** Five market missions: fruits and taste, veg and health, weights and money, smart bargaining, and a full Singapore wet-market dialogue!",
+     "who": "chloe"
+    },
+    {
+     "id": "title",
+     "start": 61.537,
+     "end": 66.465,
+     "cap": "**TONE PATROL** — Episode 8: Vegetables, Fruits & Market Shopping.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "fruits",
+   "title": "Fruits, radicals & taste",
+   "short": "Fruits & Taste",
+   "card": true,
+   "start": 68.265,
+   "end": 169.449,
+   "lines": [
+    {
+     "id": "radicals",
+     "start": 70.065,
+     "end": 83.932,
+     "cap": "**Lǎoshī Lin:** Fruit is **水果** (shuǐguǒ, 'water-fruit')! **Radicals** encode botany: **艹** (plant) crowns **苹果, 草莓, 葡萄, 芒果**; **木** (tree) marks **橙子, 桃子, 木瓜, 榴莲**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "vocab",
+     "start": 84.232,
+     "end": 98.227,
+     "cap": "**Brush:** Use fruit **classifiers** (measure words): **一根 / 一串香蕉**, **一个 / 一块西瓜**, **一盒 / 一颗草莓**, **一串葡萄**, plus King **榴莲** and Queen **山竹**!",
+     "who": "brush"
+    },
+    {
+     "id": "taste",
+     "start": 98.527,
+     "end": 108.105,
+     "cap": "**Bao:** Taste clues! **新鲜** (xīnxiān, fresh — **鲜** = **鱼** fish + **羊** lamb!), **甜** (tián, sweet — **舌** tongue + **甘** sweet!), **酸** (suān, sour), **好吃** (hǎochī, delicious), **多汁** (duōzhī, juicy), and **香** (xiāng, fragrant)!",
+     "who": "bao"
+    },
+    {
+     "id": "stative",
+     "start": 108.405,
+     "end": 123.339,
+     "cap": "**Tone:** Rule One: Mandarin adjectives are **stative verbs** — they already include 'to be'! NEVER put **是** (shì) before an adjective! Say **草莓很甜** (NOT **草莓是甜**) and **柠檬有点儿酸**!",
+     "who": "tone"
+    },
+    {
+     "id": "henwhy",
+     "start": 123.639,
+     "end": 134.604,
+     "cap": "**Lǎoshī Lin:** Why does **西瓜很甜** need **很** (hěn) just for 'Watermelon is sweet'? Bare **西瓜甜** sounds comparative ('sweeter than other fruit')! Soft **很** neutralises that comparison into a calm statement.",
+     "who": "laoshi"
+    },
+    {
+     "id": "youyou",
+     "start": 134.904,
+     "end": 149.219,
+     "cap": "**Chloe:** Pair two qualities with **又…又…** (both … and …) — ZERO **是**! **这盒草莓又新鲜又甜！** (fresh and sweet!), **这个西瓜又大又多汁。** (big and juicy!), **这些芒果又香又甜！** (fragrant and sweet!)",
+     "who": "chloe"
+    },
+    {
+     "id": "worked",
+     "start": 149.519,
+     "end": 159.652,
+     "cap": "**Lǎoshī Lin:** Worked check! 'This bunch of grapes is both fresh and sweet' → **这串葡萄又新鲜又甜。** And 'Watermelon is very sweet' → **西瓜很甜。** (Xīguā hěn tián.)",
+     "who": "laoshi"
+    },
+    {
+     "id": "silkroad",
+     "start": 159.952,
+     "end": 168.549,
+     "cap": "**Bao:** Gourd clue! **瓜** (guā) marks melons: **西瓜** ('western melon') arrived along the Silk Road, while **木瓜** ('tree melon', papaya) hangs straight off a tree trunk!",
+     "who": "bao"
+    }
+   ]
+  },
+  {
+   "id": "veggies",
+   "title": "Vegetables & healthy eating",
+   "short": "Veg & Health",
+   "card": true,
+   "start": 169.449,
+   "end": 255.805,
+   "lines": [
+    {
+     "id": "history",
+     "start": 171.249,
+     "end": 186.097,
+     "cap": "**Lǎoshī Lin:** Both chars of **蔬菜** (shūcài) wear **艹**! Native crops use colours (**青菜**, **白菜** bok choy), Silk Road crops carry **胡 / 西**, and sea arrivals carry **洋 / 番** (**洋葱, 番茄**)!",
+     "who": "laoshi"
+    },
+    {
+     "id": "regional",
+     "start": 186.397,
+     "end": 201.309,
+     "cap": "**Bao:** Dual-vocab superpower! Northern **西红柿** (xīhóngshì) & **土豆** (tǔdòu, 'earth-bean') = Singapore **番茄** (fānqié) & **马铃薯** (mǎlíngshǔ)! IGCSE 0547 uses both!",
+     "who": "bao"
+    },
+    {
+     "id": "core",
+     "start": 201.609,
+     "end": 214.793,
+     "cap": "**Chloe:** Core veg! **黄瓜** (huángguā, cucumber — **一根黄瓜**, 'yellow melon' because ripe ones turn golden!), **炒青菜** (stir-fried greens), **蘑菇** (mógu, mushroom — neutral gu, both **艹**!), and **豆腐** (dòufu, tofu — **一块 / 一盒豆腐**).",
+     "who": "chloe"
+    },
+    {
+     "id": "carrot",
+     "start": 215.093,
+     "end": 222.731,
+     "cap": "**Tone:** Exam alert! NEVER drop **胡** from **胡萝卜** (húluóbo, carrot — neutral bo!). Plain **萝卜** (luóbo) means **white radish**, NOT carrot!",
+     "who": "tone"
+    },
+    {
+     "id": "duochi",
+     "start": 223.031,
+     "end": 237.047,
+     "cap": "**Brush:** Healthy eating (**健康饮食**): put **多** (more) and **少** (less) **BEFORE** the verb as **adverbs** (action modifiers)! Say **多吃青菜** and **少喝可乐** — NEVER **吃多蔬菜**, because **吃多了** means you overate!",
+     "who": "brush"
+    },
+    {
+     "id": "health",
+     "start": 237.347,
+     "end": 244.941,
+     "cap": "**Lǎoshī Lin:** Golden IGCSE essay frame: **Food + 很有营养，对身体很好。** (very nutritious, very good for your health): **胡萝卜和青菜很有营养，对身体很好。**",
+     "who": "laoshi"
+    },
+    {
+     "id": "worked",
+     "start": 245.241,
+     "end": 254.905,
+     "cap": "**Chloe:** Worked check! 'We should eat plenty of veg and fruit, and eat less sugar': **我们应该** + **多吃** (before **吃**!) + **蔬菜和水果，少吃糖。**",
+     "who": "chloe"
+    }
+   ]
+  },
+  {
+   "id": "weights",
+   "title": "Weights (斤/公斤) & money",
+   "short": "Weights & Money",
+   "card": true,
+   "start": 255.805,
+   "end": 370.771,
+   "lines": [
+    {
+     "id": "scale",
+     "start": 257.605,
+     "end": 269.317,
+     "cap": "**Lǎoshī Lin:** Market maths! **一斤** (yì jīn) = **500 g**, so **一公斤** (yì gōngjīn, 1 kg) = **两斤** (liǎng jīn, 2 jin = 1,000 g)! Buying **一公斤** from a per-**斤** sign? ALWAYS multiply by 2!",
+     "who": "laoshi"
+    },
+    {
+     "id": "halves",
+     "start": 269.617,
+     "end": 283.804,
+     "cap": "**Bao:** Watch **半** (bàn, half)! **半斤** = **250 g** (0.5 jin), while **一斤半** puts **半** AFTER **斤** = **750 g** (1.5 jin)! Old Singapore kati (**司马斤**) had 16 taels — inspiring **半斤八两** ('six of one, half a dozen of the other')!",
+     "who": "bao"
+    },
+    {
+     "id": "money",
+     "start": 284.104,
+     "end": 297.8,
+     "cap": "**Lǎoshī Lin:** Written vs spoken money (1 **元** = 10 **角** = 100 **分**)! Price tags write **元 / 角** (**三元五角** = 3.50); speech uses **块 / 毛** (**三块五毛钱**)! China uses **人民币** and Singapore **新币**, yet Singaporeans ALSO say **五块钱** and **三块五**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "shorthand",
+     "start": 298.1,
+     "end": 310.26,
+     "cap": "**Tone:** Huge trap! In speech, **毛** drops: **三块五** = **$3.50** (NEVER $3.05!) and **十二块八** = **$12.80**! For **$2.05**, say **零**: **两块零五分**! And with **钱**, KEEP **毛**: **三块五毛钱**, NEVER **三块五钱**!",
+     "who": "tone"
+    },
+    {
+     "id": "lianger",
+     "start": 310.56,
+     "end": 325.451,
+     "cap": "**Brush:** **两 vs 二**! Use **两** before measure words (**两斤**, **两公斤**, **两块钱**, **两毛**, **两盒草莓**). Keep **二** inside multi-digits (**十二块**, **二十块**) — and at the end of **两块二** ($2.20), where bare '2' reverts to **二**!",
+     "who": "brush"
+    },
+    {
+     "id": "ask",
+     "start": 325.751,
+     "end": 340.428,
+     "cap": "**Chloe:** Ask prices naturally: **请问，苹果多少钱一斤 / 一盒？** or **老板，这个西瓜怎么卖？** Hook: **卖** (mài, 4th tone = sell) piles extra stock **十** on top; **买** (mǎi, 3rd tone = buy) is empty on top!",
+     "who": "chloe"
+    },
+    {
+     "id": "worked1",
+     "start": 340.728,
+     "end": 352.973,
+     "cap": "**Bao:** Sign check! Tag reads **苹果：6.50元 / 斤** — vendor calls **六块五一斤！** Buying **一公斤** (**两斤**)? 2 × 6.50 = **13 yuan** (**十三块钱**)!",
+     "who": "bao"
+    },
+    {
+     "id": "worked2",
+     "start": 353.273,
+     "end": 369.871,
+     "cap": "**Lǎoshī Lin:** Two-item total! Tomatoes **四块钱一斤** (4/jin), strawberries **十二块五一盒** (12.50/punnet). Mum buys **一公斤** tomatoes (2 × 4 = **8**) + **2 punnets** strawberries (2 × 12.50 = **25**). **一共** = 8 + 25 = **33 yuan** (**三十三块钱**)!",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "bargain",
+   "title": "Bargaining, 有点儿 vs 一点儿 & 打折",
+   "short": "Bargaining",
+   "card": true,
+   "start": 370.771,
+   "end": 483.368,
+   "lines": [
+    {
+     "id": "prices",
+     "start": 372.571,
+     "end": 384.965,
+     "cap": "**Bao:** Unlike fixed-price **超市** (supermarkets), wet markets love friendly bargaining! Learn **贵** (guì, expensive — cowrie-shell money radical **贝** underneath!) and **便宜** (piányi, cheap — ALWAYS **piányi**, NEVER biànyí!).",
+     "who": "bao"
+    },
+    {
+     "id": "taile",
+     "start": 385.265,
+     "end": 396.103,
+     "cap": "**Chloe:** React with **太 + Adjective + 了**: **太贵了！** (Too expensive!), **太甜了！** (So sweet!), or enthusiastic **太好吃了！** (So delicious!)",
+     "who": "chloe"
+    },
+    {
+     "id": "contrast",
+     "start": 396.403,
+     "end": 409.309,
+     "cap": "**Lǎoshī Lin:** Sharpest contrast! **有点儿** (yǒudiǎnr) stands **BEFORE** an adjective for a mild **complaint**: **榴莲有点儿贵** or **草莓有点儿酸** — NEVER **有点儿便宜**, because nobody complains something is 'unfortunately cheap'!",
+     "who": "laoshi"
+    },
+    {
+     "id": "request",
+     "start": 409.609,
+     "end": 422.985,
+     "cap": "**Brush:** Put **一点儿** (yìdiǎnr) **AFTER** the adjective to ask politely! Pair compliment, quantity, and gentle **particle** **吧** (ba): **您的草莓真新鲜！我买两盒，便宜一点儿吧！** or **可以便宜一点儿吗？**",
+     "who": "brush"
+    },
+    {
+     "id": "discount",
+     "start": 423.285,
+     "end": 441.568,
+     "cap": "**Tone:** Chinese discount trap (**打折** dǎ zhé)! Mandarin states the **fraction you PAY**, not the per cent off! **打八折** = pay **80%** (**20% OFF**: ¥50 × 0.8 = **¥40**!). **打七折** = × 0.7, **打九折** = × 0.9, **打七五折** = × 0.75!",
+     "who": "tone"
+    },
+    {
+     "id": "checkout",
+     "start": 441.868,
+     "end": 455.009,
+     "cap": "**Lǎoshī Lin:** Checkout loop and **找钱** (zhǎo qián, change — **找** means 'balance the difference'!): **还要别的吗？** → **不要了，够了。一共多少钱？** → **给您二十块钱。** → **一共十八块，找您两块！**",
+     "who": "laoshi"
+    },
+    {
+     "id": "worked",
+     "start": 455.309,
+     "end": 471.203,
+     "cap": "**Chloe:** Worked mango bargain! Mangoes are **十块钱一斤**. Buy **两斤** (20 yuan) and ask **老板，便宜一点儿吧！** Seller agrees: **两斤十八块！** Pay **二十块** → 20 − 18 = **2 yuan** → **找您两块钱！** (**两**, not **二**!)",
+     "who": "chloe"
+    },
+    {
+     "id": "cashless",
+     "start": 471.503,
+     "end": 482.468,
+     "cap": "**Bao:** Cashless bonus! Across Beijing and Chengdu, tiny veg stalls hang WeChat Pay and Alipay QR codes so shoppers pay exact totals like **八块六毛** (¥8.60) in two seconds!",
+     "who": "bao"
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "title": "At a wet market or supermarket",
+   "short": "Wet Market",
+   "card": true,
+   "start": 483.368,
+   "end": 588.135,
+   "lines": [
+    {
+     "id": "basha",
+     "start": 485.168,
+     "end": 500.08,
+     "cap": "**Bao:** Singapore's wet market **巴刹** (bāshā) comes from Malay pasar (Persian bāzār)! Compare lively **巴刹** (Tiong Bahru, Tekka — fresh **青菜**, bargaining) with air-conditioned **超市** (FairPrice — **公斤** tags, **打折** promos)!",
+     "who": "bao"
+    },
+    {
+     "id": "grandma",
+     "start": 500.38,
+     "end": 515.911,
+     "cap": "**Lǎoshī Lin:** Jot a 3-column scratch table (Item | Qty × Price | Subtotal)! Grandma buys **两斤青菜** at **两块五** (2 × 2.50 = **5.00**) + **一斤半西红柿** (1.5 jin!) at **四块** (1.5 × 4.00 = **6.00**). **一共** = 5 + 6 = **11.00** (**十一块钱**)!",
+     "who": "laoshi"
+    },
+    {
+     "id": "turns1",
+     "start": 516.211,
+     "end": 533.875,
+     "cap": "**Chloe:** 6-turn dialogue — Turns 1–3! Buyer: **老板，请问草莓怎么卖？** Seller: **今天的草莓又大又甜，十五块钱一盒！** Buyer: **十五块有点儿贵！我买两盒，便宜一点儿吧。**",
+     "who": "chloe"
+    },
+    {
+     "id": "turns2",
+     "start": 534.175,
+     "end": 548.297,
+     "cap": "**Bao:** Turns 4–6! Seller: **好吧，两盒二十六块！还要别的吗？** Buyer: **再来一串香蕉吧。一共多少钱？** (Brisk verb **来**!) Seller: **香蕉四块，一共三十块。您给五十，找您二十块！** (26 + 4 = 30; 50 − 30 = **20**!)",
+     "who": "bao"
+    },
+    {
+     "id": "worked",
+     "start": 548.597,
+     "end": 564.917,
+     "cap": "**Tone:** Worked exam till! Mum buys **一个西瓜** (**十二块**, 12) + **三斤橙子** (**六块一斤** → 18, minus 2 = **十六块**, 16!). Total = 12 + 16 = **28**. Pay **三十块** → change = 30 − 28 = **2** (**找您两块**)! Check **一共** vs **找多少钱**!",
+     "who": "tone"
+    },
+    {
+     "id": "essay",
+     "start": 565.217,
+     "end": 575.799,
+     "cap": "**Lǎoshī Lin:** Top-band essay frame with **虽然…但是…**: **虽然巴刹没有冷气，有点儿热，但是那里的蔬菜和水果又新鲜又便宜，还可以跟老板讲价！**",
+     "who": "laoshi"
+    },
+    {
+     "id": "qiezi",
+     "start": 576.099,
+     "end": 587.235,
+     "cap": "**Chloe:** Cultural grin! Instead of English 'Cheese!', Mandarin speakers shout **茄子！** (Qiézi! — aubergine!) for photos because qié stretches your mouth into a smile!",
+     "who": "chloe"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 588.135,
+   "end": 666.812,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 589.935,
+     "end": 595.545,
+     "cap": "**Lǎoshī Lin:** Before the market closes — four visual memory hooks and six exam traps that save easy marks!",
+     "who": "laoshi"
+    },
+    {
+     "id": "hooks",
+     "start": 595.845,
+     "end": 609.605,
+     "cap": "**Bao:** Four hooks: **卖** (extra stock **十** on top = sell) vs **买** (buy); **鲜** (**鱼+羊**) and **甜** (**舌+甘**); **贵** (shell **贝**); and Complaint BEFORE (**有点儿贵**), Bargain AFTER (**便宜一点儿吧**)!",
+     "who": "bao"
+    },
+    {
+     "id": "t1",
+     "start": 609.905,
+     "end": 617.991,
+     "cap": "**Tone:** Trap 1: putting **是** before adjectives (**草莓是很甜** ✗ → **草莓很甜 / 又新鲜又甜** ✓), or putting **多** after **吃** (**吃多蔬菜** ✗ → **多吃蔬菜** ✓)!",
+     "who": "tone"
+    },
+    {
+     "id": "t2",
+     "start": 618.291,
+     "end": 629.171,
+     "cap": "**Lǎoshī Lin:** Trap 2: forgetting to double a per-**斤** price for **一公斤** (**1 公斤 = 两斤**!), or mixing **半斤** (250 g) with **一斤半** (750 g)!",
+     "who": "laoshi"
+    },
+    {
+     "id": "t3",
+     "start": 629.471,
+     "end": 639.775,
+     "cap": "**Brush:** Trap 3: misreading **三块五** as $3.05 instead of **$3.50** ($3.05 needs **零**: **三块零五分**), or saying **三块五钱** — keep **毛** before **钱**: **三块五毛钱**!",
+     "who": "brush"
+    },
+    {
+     "id": "t4",
+     "start": 640.075,
+     "end": 647.136,
+     "cap": "**Bao:** Trap 4: using **二** instead of **两** before **斤 / 块 / 盒** (**两斤苹果, 两块钱** ✓), or mispronouncing **便宜** as biànyí instead of **piányi**!",
+     "who": "bao"
+    },
+    {
+     "id": "t5",
+     "start": 647.436,
+     "end": 656.012,
+     "cap": "**Chloe:** Trap 5: saying **有点儿便宜吧** instead of **便宜一点儿吧**, or reading **打八折** as 80% off instead of **pay 80%** (20% off, × 0.8)!",
+     "who": "chloe"
+    },
+    {
+     "id": "t6",
+     "start": 656.312,
+     "end": 665.912,
+     "cap": "**Lǎoshī Lin:** Trap 6: dropping **胡** off **胡萝卜** (making radish **萝卜**!), mixing **买** and **卖** (**卖完了** = sold out!), or writing total **一共** instead of change **找多少钱**!",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 666.812,
+   "end": 801.125,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 668.612,
+     "end": 673.86,
+     "cap": "**Chloe:** Five quick-fire market questions! Say each answer out loud before the ring finishes.",
+     "who": "chloe"
+    },
+    {
+     "id": "q1",
+     "start": 674.16,
+     "end": 679.515,
+     "cap": "**Lǎoshī Lin:** Question 1: Translate 'This punnet of strawberries is both fresh and sweet' — without the **是** trap!",
+     "who": "laoshi"
+    },
+    {
+     "id": "a1",
+     "start": 683.815,
+     "end": 689.404,
+     "cap": "**Lǎoshī Lin:** **这盒草莓又新鲜又甜！** (Zhè hé cǎoméi yòu xīnxiān yòu tián!) Punnet **盒**, **又…又…**, ZERO **是**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "q2",
+     "start": 689.704,
+     "end": 699.816,
+     "cap": "**Brush:** Question 2: How do you say 'eat more vegetables' — does **多** sit before or after **吃**? And what is **西红柿** or **番茄**?",
+     "who": "brush"
+    },
+    {
+     "id": "a2",
+     "start": 704.116,
+     "end": 709.599,
+     "cap": "**Brush:** **多吃蔬菜** (duō chī shūcài — **多** BEFORE **吃**!), and both **西红柿** and **番茄** mean **tomato**!",
+     "who": "brush"
+    },
+    {
+     "id": "q3",
+     "start": 709.899,
+     "end": 718.24,
+     "cap": "**Tone:** Question 3: Apples cost **六块五一斤** (6.50/jin). How much is **一公斤** (1 kg), and what does **三块五** equal?",
+     "who": "tone"
+    },
+    {
+     "id": "a3",
+     "start": 722.54,
+     "end": 733.036,
+     "cap": "**Tone:** **13 yuan** (**十三块钱** — 1 公斤 = **两斤**, 2 × 6.50 = 13!), and **三块五** = **$3.50** (NEVER $3.05)!",
+     "who": "tone"
+    },
+    {
+     "id": "q4",
+     "start": 733.336,
+     "end": 740.184,
+     "cap": "**Bao:** Question 4: How do you politely ask to make it a bit cheaper — and what do you pay for a $50 basket at **打八折**?",
+     "who": "bao"
+    },
+    {
+     "id": "a4",
+     "start": 744.484,
+     "end": 752.591,
+     "cap": "**Bao:** **老板，便宜一点儿吧！** (Lǎobǎn, piányi yìdiǎnr ba!), and **$40** (pay 80%: 50 × 0.8 = 40)!",
+     "who": "bao"
+    },
+    {
+     "id": "q5",
+     "start": 752.891,
+     "end": 761.659,
+     "cap": "**Chloe:** Question 5: You buy **一斤半** (1.5 jin) of mushrooms at **$8/jin** and pay **$20**. What is **一共** (total) and **找钱** (change)?",
+     "who": "chloe"
+    },
+    {
+     "id": "a5",
+     "start": 765.959,
+     "end": 773.02,
+     "cap": "**Lǎoshī Lin:** Total **$12** (**一共十二块** — 1.5 × 8 = 12), and **$8 change** (**找您八块** — 20 − 12 = 8)!",
+     "who": "laoshi"
+    },
+    {
+     "id": "outro",
+     "start": 773.32,
+     "end": 778.589,
+     "cap": "**Lǎoshī Lin:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and wet-market bargaining drills.",
+     "who": "laoshi"
+    },
+    {
+     "id": "sting1",
+     "start": 778.889,
+     "end": 792.991,
+     "cap": "**Chloe:** Hold on — Tiong Bahru Version 2.0! **老板，您的草莓又新鲜又甜！我要两斤西红柿和两盒草莓。便宜一点儿吧！给您五十块！**",
+     "who": "chloe"
+    },
+    {
+     "id": "sting2",
+     "start": 793.291,
+     "end": 799.925,
+     "cap": "**Bao:** **完美！** (Wánměi — Perfect!) Stamped approved by Tone Patrol! Now everyone grin at the fruit stall and shout **茄子！** (Qiézi!)",
+     "who": "bao"
+    }
+   ]
+  }
+ ],
+ "total": 801.125
+}

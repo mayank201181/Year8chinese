@@ -1,0 +1,563 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Two Trousers Too Many",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 49.384,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 0.6,
+     "end": 7.747,
+     "cap": "Room M4, Marina Cove School, Singapore. Chloe is planning a weekend shopping trip in Mandarin — and breaking three grammar laws.",
+     "who": "narr"
+    },
+    {
+     "id": "chloe1",
+     "start": 8.047,
+     "end": 16.089,
+     "cap": "**Chloe:** Easy! On Sunday — **星期七** — I'll buy **两双裤子** (two pairs of trousers), then study Mandarin **在两点**!",
+     "who": "chloe"
+    },
+    {
+     "id": "brush1",
+     "start": 16.389,
+     "end": 24.432,
+     "cap": "**Brush:** STOP THE INK! **星期七** (Day 7) does not exist — and **双** (shuāng) is for two SEPARATE items, never connected trousers!",
+     "who": "brush"
+    },
+    {
+     "id": "tone1",
+     "start": 24.732,
+     "end": 30.663,
+     "cap": "**Tone:** Plus you put time at the end like English — AND wait till you hear when Mandarin uses **二** (èr) instead of **两** (liǎng)!",
+     "who": "tone"
+    },
+    {
+     "id": "bao1",
+     "start": 30.963,
+     "end": 36.595,
+     "cap": "**Bao:** Before Chloe buys two separate trouser legs on Orchard Road, let's fix her calendar and her counting!",
+     "who": "bao"
+    },
+    {
+     "id": "laoshi1",
+     "start": 36.895,
+     "end": 44.255,
+     "cap": "**Lǎoshī Lin:** Today Room M4 unlocks **big-to-small dates**, **二 vs 两**, **visual measure words**, and **point-in-time vs duration**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "title",
+     "start": 44.555,
+     "end": 47.584,
+     "cap": "**TONE PATROL** — Episode 2: Two Trousers Too Many.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "dates",
+   "title": "Big-to-small dates & days",
+   "short": "Dates & days",
+   "card": true,
+   "start": 49.384,
+   "end": 137.256,
+   "lines": [
+    {
+     "id": "bigsmall",
+     "start": 51.184,
+     "end": 60.976,
+     "cap": "**Lǎoshī Lin:** Forget twelve Latin months and seven weekday names! Mandarin zooms **biggest to smallest**: **Year (年) → Month (月) → Date (号 / 日) → Weekday (星期)**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "natday",
+     "start": 61.276,
+     "end": 71.793,
+     "cap": "**Bao:** Singapore's National Day — Sunday, 9th August 2026: **二〇二六年八月九日星期日** (Èr líng èr liù nián bā yuè jiǔ rì xīngqīrì)! Read years digit by digit with **〇 / 零** (líng), like **二〇〇八年** (2008).",
+     "who": "bao"
+    },
+    {
+     "id": "months",
+     "start": 72.093,
+     "end": 83.379,
+     "cap": "**Tone:** Months are 1–12 + **月**: **一月** (Jan), **二月** (Feb — ALWAYS **二**, never **两月**!) to **十二月** (Dec). Ask **今天几月几号？** (spoken **号**, formal **日**) → **今天是十一月十七号** (17th Nov).",
+     "who": "tone"
+    },
+    {
+     "id": "weekdays",
+     "start": 83.679,
+     "end": 91.124,
+     "cap": "**Chloe:** Weekdays run from Monday as Day 1 — **星期一** (xīngqīyī) — to Saturday, **星期六** (xīngqīliù). So why did Brush ban **星期七**?",
+     "who": "chloe"
+    },
+    {
+     "id": "sunday",
+     "start": 91.424,
+     "end": 102.816,
+     "cap": "**Brush:** Sunday is NEVER **星期七**! Use **星期天** (sky day) or **星期日** (sun day). In Singapore you'll also hear **礼拜一 … 礼拜天** (lǐbài, worship) and short **周一 … 周日**!",
+     "who": "brush"
+    },
+    {
+     "id": "timeline",
+     "start": 103.116,
+     "end": 115.063,
+     "cap": "**Lǎoshī Lin:** Step around **今天** (today): **前天** (-2d) → **昨天** (-1d) → **今天** → **明天** (+1d) → **后天** (+2d). Years: **去年** (last), **今年** (this — NEVER **这个年**!), **明年** (next).",
+     "who": "laoshi"
+    },
+    {
+     "id": "puzzle",
+     "start": 115.363,
+     "end": 124.472,
+     "cap": "**Bao:** Calendar puzzle! If **昨天是五月三十一日星期六** (yesterday was Sat, 31st May), May has 31 days, so today rolls into 1st June and Sunday: **今天是六月一号星期天**!",
+     "who": "bao"
+    },
+    {
+     "id": "trap",
+     "start": 124.772,
+     "end": 136.356,
+     "cap": "**Tone:** Listening trap! **昨天是十月十号，明天是我生日** (yesterday was 10th Oct, tomorrow is my birthday) → today is 11th, so birthday is **十月十二号**! And **八月** (Aug) vs **八个月** (8 months)!",
+     "who": "tone"
+    }
+   ]
+  },
+  {
+   "id": "erliang",
+   "title": "Numbers & the 二 vs 两 rule",
+   "short": "二 vs 两",
+   "card": true,
+   "start": 137.256,
+   "end": 236.797,
+   "lines": [
+    {
+     "id": "mystery",
+     "start": 139.056,
+     "end": 148.912,
+     "cap": "**Chloe:** Hang on, Lǎoshī! Tuesday 22nd Feb is **二月二十二号星期二** — **二** (èr) FOUR times! Yet 'two people bought two books' is **两个人买了两本书** — **两** (liǎng) TWICE! Why?",
+     "who": "chloe"
+    },
+    {
+     "id": "rule",
+     "start": 149.212,
+     "end": 160.668,
+     "cap": "**Lǎoshī Lin:** One crisp test! Use **两** (liǎng) when **standalone 2** sits directly before a **measure word** (**两个人, 两本书, 两杯水, 两点, 两个小时**) — or before **千** (**两千**, 2,000; often **两百**, 200).",
+     "who": "laoshi"
+    },
+    {
+     "id": "eruse",
+     "start": 160.968,
+     "end": 171.016,
+     "cap": "**Tone:** Use **二** (èr) everywhere else: counting, **ordinals** (order numbers with **第** dì: **第二** 2nd, **第二天**), dates (**二月, 二号, 星期二**), floors (**二楼**), and bus or room digits (**二十二路**, **二〇二号**)!",
+     "who": "tone"
+    },
+    {
+     "id": "multidigit",
+     "start": 171.316,
+     "end": 183.54,
+     "cap": "**Brush:** Crucial trap! Multi-digit numbers ending in 2 ALWAYS keep **二**, even right before **个** or **本**: **十二个人** (12), **二十本书** (20), **二十二个人** (22) — NEVER **二十两个人**!",
+     "who": "brush"
+    },
+    {
+     "id": "history",
+     "start": 183.84,
+     "end": 194.272,
+     "cap": "**Brush:** Look inside the characters! **二** is two tally strokes for pure numerals, while **两** shows two symmetrical halves on a balance scale — made for counting measured objects!",
+     "who": "brush"
+    },
+    {
+     "id": "counting",
+     "start": 194.572,
+     "end": 204.833,
+     "cap": "**Lǎoshī Lin:** Counting 0–9,999 is clean logic: **十二** for 12 (never **一十二**), **三十五** for 35, and always include **一** before **百** (100) and **千** (1,000): **一百**, **一千**.",
+     "who": "laoshi"
+    },
+    {
+     "id": "zerogap",
+     "start": 205.133,
+     "end": 221.133,
+     "cap": "**Bao:** Keep **零** (líng) over zero gaps! 105 = **一百零五**, 205 = **两百零五**, 101 (**一百零一**) vs 110 (**一百一十**). Skipping **零** turns 105 into **一百五** (150) — costing $45! On phones, **幺** (yāo) replaces **一**: Room 217 = **èr yāo qī**!",
+     "who": "bao"
+    },
+    {
+     "id": "pairs",
+     "start": 221.433,
+     "end": 235.897,
+     "cap": "**Chloe:** Cracked the tricky pairs! February **二月** vs two months **两个月**. Second book **第二本书** vs two books **两本书**. Clock 2:00 **两点** vs decimal 2.5 **二点五**!",
+     "who": "chloe"
+    }
+   ]
+  },
+  {
+   "id": "coremw",
+   "title": "Essential classifiers: 个, 口, 本, 杯, 碗, 盘",
+   "short": "Core classifiers",
+   "card": true,
+   "start": 236.797,
+   "end": 324.604,
+   "lines": [
+    {
+     "id": "whatis",
+     "start": 238.597,
+     "end": 249.328,
+     "cap": "**Lǎoshī Lin:** English says 'a cup of tea' yet drops the unit in 'three books'. Mandarin ALWAYS needs a **measure word** (**量词** liàngcí, or **classifier**): **Number + Measure Word + Noun**! Never **三书** — always **三本书**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "homophone",
+     "start": 249.628,
+     "end": 258.716,
+     "cap": "**Tone:** Classifiers also beat **homophones** (same-sounding words)! Hearing **běn** in **一本书** (yì běn shū) instantly tells you 'one book', not 'one tree' (**一棵树**, yì kē shù)!",
+     "who": "tone"
+    },
+    {
+     "id": "gekou",
+     "start": 259.016,
+     "end": 270.579,
+     "cap": "**Brush:** First two core classifiers! **个** (gè) is the general unit for people, fruit, weeks, and hours (**一个人, 两个苹果, 三个星期**). **口** (kǒu, mouth) counts family members: **我家有四口人**!",
+     "who": "brush"
+    },
+    {
+     "id": "ben",
+     "start": 270.879,
+     "end": 282.271,
+     "cap": "**Brush:** **本** (běn) counts bound spines — books, dictionaries (**词典**), notebooks (**练习本**): **一本书, 两本词典, 三本中文书**. Spot its **radical** (meaning clue): **木** (tree) + root bar = wood pulp bound into a book!",
+     "who": "brush"
+    },
+    {
+     "id": "containers",
+     "start": 282.571,
+     "end": 297.141,
+     "cap": "**Bao:** Hawker-centre containers! **杯** (bēi, wood **木**) = cup (**一杯绿茶, 两杯冰水**); **碗** (wǎn, stone **石**) = bowl (**一碗米饭, 两碗牛肉面, 一碗汤**); **盘** (pán, dish **皿**) = plate (**一盘鸡饭, 两盘饺子**); bonus **瓶** (píng) = bottle (**一瓶水**)!",
+     "who": "bao"
+    },
+    {
+     "id": "hawker",
+     "start": 297.441,
+     "end": 309.26,
+     "cap": "**Bao:** Lunch order! 'One plate of chicken rice, one bowl of soup, two cups of iced tea': **我要一盘鸡饭、一碗汤和两杯冰茶**! Swapping **一杯水** vs **一瓶水** or **一碗饺子** vs **一盘饺子** changes the container!",
+     "who": "bao"
+    },
+    {
+     "id": "sandhi",
+     "start": 309.56,
+     "end": 323.704,
+     "cap": "**Tone:** Ear check — **tone sandhi** (a tone shifting before the next tone)! **一** rises before **个** (**一个**, yí gè) and falls before **杯, 本, 碗, 盘** (**yì bēi / yì běn**). And don't lean on **个** — exams reward exact classifiers!",
+     "who": "tone"
+    }
+   ]
+  },
+  {
+   "id": "shapemw",
+   "title": "Shape & pair classifiers: 件, 条, 双, 只, 张",
+   "short": "Shape & pairs",
+   "card": true,
+   "start": 324.604,
+   "end": 408.721,
+   "lines": [
+    {
+     "id": "puzzle",
+     "start": 326.404,
+     "end": 334.148,
+     "cap": "**Chloe:** Weirdest puzzle yet: why do **trousers (裤子)**, a **fish (鱼)**, a **river (河)**, and **Orchard Road (路)** ALL share the measure word **条** (tiáo)?!",
+     "who": "chloe"
+    },
+    {
+     "id": "visual",
+     "start": 334.448,
+     "end": 340.976,
+     "cap": "**Lǎoshī Lin:** Because Mandarin groups objects by **3D visual shape**, not English idioms! Let's scan an outfit from head to toe!",
+     "who": "laoshi"
+    },
+    {
+     "id": "jian",
+     "start": 341.276,
+     "end": 350.535,
+     "cap": "**Brush:** Top half first! **件** (jiàn) classifies upper-body tops, coats, and jumpers: **一件衬衫** (shirt), **一件毛衣** (jumper), **一件外套** (coat).",
+     "who": "brush"
+    },
+    {
+     "id": "tiao",
+     "start": 350.835,
+     "end": 358.707,
+     "cap": "**Tone:** Down to the legs! **条** (tiáo) classifies anything **long, narrow, flexible, or winding**: **一条裤子** (trousers), **一条裙子** (skirt), **一条鱼** (fish), **一条路** (road), and rivers!",
+     "who": "tone"
+    },
+    {
+     "id": "shuang",
+     "start": 359.007,
+     "end": 372.681,
+     "cap": "**Brush:** At your feet! **双** (shuāng, **又+又**) is for **2 separate items**: **一双鞋** (shoes), **一双袜子** (socks), **一双筷子** (chopsticks). Trousers are ONE piece → **一条裤子**, NEVER **一双裤子**!",
+     "who": "brush"
+    },
+    {
+     "id": "zhi",
+     "start": 372.981,
+     "end": 384.267,
+     "cap": "**Bao:** **只** (zhī) counts small animals and birds — **一只狗** (dog), **一只猫** (cat), **两只小鸟** (two birds) — NEVER fish (**两条鱼**!). And if a puppy hides one trainer, **只** counts ONE odd item: **一只袜子** or **一只鞋**!",
+     "who": "bao"
+    },
+    {
+     "id": "zhang",
+     "start": 384.567,
+     "end": 396.129,
+     "cap": "**Brush:** Finally, **张** (zhāng) classifies **flat surfaces** — sheets AND furniture tops: **一张纸** (paper), **两张电影票** (cinema tickets), **一张桌子** (table), **一张床** (bed). Hook: a bow (**弓**) stretched long (**长**) and flat!",
+     "who": "brush"
+    },
+    {
+     "id": "suitcase",
+     "start": 396.429,
+     "end": 407.821,
+     "cap": "**Chloe:** Packing my suitcase like a pro! **一件衬衫** (1 shirt), **两条裤子** (2 trousers), **一双运动鞋** (1 pair of trainers), **两张电影票** (2 cinema tickets). Top **件**, legs **条**, feet **双**!",
+     "who": "chloe"
+    }
+   ]
+  },
+  {
+   "id": "timedur",
+   "title": "这/那/哪 + MW & time durations",
+   "short": "这/那 & duration",
+   "card": true,
+   "start": 408.721,
+   "end": 499.921,
+   "lines": [
+    {
+     "id": "demons",
+     "start": 410.521,
+     "end": 418.628,
+     "cap": "**Lǎoshī Lin:** Numbers aren't alone! **Demonstratives** (pointing words) — **这** (zhè, this), **那** (nà, that), and **哪** (nǎ, which) — MUST keep the noun's exact measure word too!",
+     "who": "laoshi"
+    },
+    {
+     "id": "demexamples",
+     "start": 418.928,
+     "end": 430.619,
+     "cap": "**Brush:** Never write **这书** or **那衣服**! Say **这本书** (this book), **这本词典** (this dictionary), **那件衬衫** (that shirt), **哪双鞋？** (which shoes?). Spot **哪** (which) by its mouth radical **口**!",
+     "who": "brush"
+    },
+    {
+     "id": "jiduo",
+     "start": 430.919,
+     "end": 441.479,
+     "cap": "**Tone:** For 'how many', **几** (jǐ, 1–10) ALWAYS needs a classifier: **几口人？** (how many family members?). **多少** (duōshao, >10 or any number) makes the classifier optional: **多少(个)学生？**",
+     "who": "tone"
+    },
+    {
+     "id": "geunits",
+     "start": 441.779,
+     "end": 455.176,
+     "cap": "**Lǎoshī Lin:** Separate a **calendar point** from a **duration** (how long an action lasts)! **两点** (2:00) vs **两个小时** (2 hours); **二月** (Feb) vs **两个月** (2 months); **星期二** (Tue) vs **两个星期** (2 weeks)!",
+     "who": "laoshi"
+    },
+    {
+     "id": "selfmeas",
+     "start": 455.476,
+     "end": 465.78,
+     "cap": "**Brush:** Our **self-measuring** trio were ancient measure words themselves — so **年** (year), **天** (day), and **分钟** (minute) take NO **个**: **两年**, **三天**, **五天**, **二十分钟** — NEVER **三个天** or **两个年**!",
+     "who": "brush"
+    },
+    {
+     "id": "filmscript",
+     "start": 466.08,
+     "end": 476.235,
+     "cap": "**Lǎoshī Lin:** Picture a film script! A **point in time** (WHEN?) sits **BEFORE the verb**, with NO **在**: **我上午八点上中文课** (Chinese class at 8:00 am), **我两点学中文**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "duration",
+     "start": 476.535,
+     "end": 484.449,
+     "cap": "**Tone:** A **time duration** (HOW LONG?) sits **AFTER the verb**, right between verb and object: **我每天学一个小时中文** (I study Chinese for 1 hour every day)!",
+     "who": "tone"
+    },
+    {
+     "id": "combo",
+     "start": 484.749,
+     "end": 499.021,
+     "cap": "**Bao:** Put both together! 'How much is that pair of shoes?' → **那双鞋多少钱？** And 'Yesterday I read for 2 hours' → **我昨天看了两个小时书** (**昨天** before, **两个小时** after! Negative **他三天没去上学** jumps before **没**!)",
+     "who": "bao"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 499.921,
+   "end": 576.849,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 501.721,
+     "end": 506.393,
+     "cap": "**Lǎoshī Lin:** Before the bell rings — four memory hooks and six exam traps that save easy marks!",
+     "who": "laoshi"
+    },
+    {
+     "id": "hooks",
+     "start": 506.693,
+     "end": 517.637,
+     "cap": "**Bao:** Four hooks! **双** = two hands holding two separate items. **本** = tree + root bar for bound books. **张** = bow stretched flat. And **年 · 天 · 分钟** fly solo — NO **个**!",
+     "who": "bao"
+    },
+    {
+     "id": "t1",
+     "start": 517.937,
+     "end": 530.588,
+     "cap": "**Tone:** Trap 1: Calendar slips! Sunday is **星期天 / 星期日** (NEVER **星期七**), Feb is **二月** (NEVER **两月**), 'this year' is **今年** (NEVER **这个年**), and watch **昨天 → 明天** shifts!",
+     "who": "tone"
+    },
+    {
+     "id": "t2",
+     "start": 530.888,
+     "end": 539.549,
+     "cap": "**Brush:** Trap 2: Over-using **两**! Multi-digit numbers and **第** ordinals ALWAYS keep **二**: **二十二个人** (22 people) and **第二课** (Lesson 2) — NEVER **二十两个人** or **第两课**!",
+     "who": "brush"
+    },
+    {
+     "id": "t3",
+     "start": 539.849,
+     "end": 547.401,
+     "cap": "**Bao:** Trap 3: Skipping **零** (líng)! 105 is **一百零五** — NEVER **一百五**, which means 150 in casual speech!",
+     "who": "bao"
+    },
+    {
+     "id": "t4",
+     "start": 547.701,
+     "end": 556.789,
+     "cap": "**Chloe:** Trap 4: Shape mix-ups! Trousers take **条** (**一条裤子**, never **一双**), fish take **条** (**两条鱼**, never **两只**), and tickets take flat **张** (**一张票**, never **一本**)!",
+     "who": "chloe"
+    },
+    {
+     "id": "t5",
+     "start": 557.089,
+     "end": 567.735,
+     "cap": "**Brush:** Trap 5: Dropping classifiers after **这 / 那 / 哪**, or mixing **那** (that) with **哪** (which, with **口**)! Always write **这本书** and **那件衣服**, never **这书**!",
+     "who": "brush"
+    },
+    {
+     "id": "t6",
+     "start": 568.035,
+     "end": 575.949,
+     "cap": "**Lǎoshī Lin:** Trap 6: Time slots and **个**! Never write **三个天** or **两个年**, and never mix **两点** (2:00) with **两个小时** (2 hours). **WHEN** before the verb; **HOW LONG** after!",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 576.849,
+   "end": 677.968,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 578.649,
+     "end": 584.303,
+     "cap": "**Chloe:** Five quick-fire questions! Say each Mandarin answer out loud before the timer ring finishes.",
+     "who": "chloe"
+    },
+    {
+     "id": "q1",
+     "start": 584.603,
+     "end": 588.741,
+     "cap": "**Lǎoshī Lin:** Question 1: Say **9th August** (National Day) and **Sunday** in Mandarin!",
+     "who": "laoshi"
+    },
+    {
+     "id": "a1",
+     "start": 593.041,
+     "end": 599.057,
+     "cap": "**Bao:** **八月九日 / 八月九号** (bā yuè jiǔ rì / hào), and **星期天 / 星期日** — never **星期七**!",
+     "who": "bao"
+    },
+    {
+     "id": "q2",
+     "start": 599.357,
+     "end": 603.581,
+     "cap": "**Tone:** Question 2: Choose **二** or **两** for **22 people** and **two months**!",
+     "who": "tone"
+    },
+    {
+     "id": "a2",
+     "start": 607.881,
+     "end": 611.465,
+     "cap": "**Tone:** **二十二个人** (multi-digit keeps **二**!) and **两个月** (standalone 2 + **个** takes **两**!).",
+     "who": "tone"
+    },
+    {
+     "id": "q3",
+     "start": 611.765,
+     "end": 617.909,
+     "cap": "**Brush:** Question 3: Give the classifiers for **2 pairs of trousers**, **2 fish**, and **2 cinema tickets**!",
+     "who": "brush"
+    },
+    {
+     "id": "a3",
+     "start": 622.209,
+     "end": 629.569,
+     "cap": "**Brush:** **两条裤子**, **两条鱼** (long **条** tiáo!), and **两张电影票** (flat **张** zhāng!).",
+     "who": "brush"
+    },
+    {
+     "id": "q4",
+     "start": 629.869,
+     "end": 633.816,
+     "cap": "**Bao:** Question 4: Translate **this dictionary** and **three days** into Mandarin!",
+     "who": "bao"
+    },
+    {
+     "id": "a4",
+     "start": 638.116,
+     "end": 643.449,
+     "cap": "**Chloe:** **这本词典** (zhè běn cídiǎn — keep **本**!) and **三天** (sān tiān — no **个**!).",
+     "who": "chloe"
+    },
+    {
+     "id": "q5",
+     "start": 643.749,
+     "end": 647.845,
+     "cap": "**Lǎoshī Lin:** Question 5: Translate **Yesterday I read a book for two hours** (昨天, 看, 两个小时, 书).",
+     "who": "laoshi"
+    },
+    {
+     "id": "a5",
+     "start": 652.145,
+     "end": 657.735,
+     "cap": "**Lǎoshī Lin:** **我昨天看了两个小时书** — **昨天** before **看**, and **两个小时** after **看了**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "outro",
+     "start": 658.035,
+     "end": 662.024,
+     "cap": "**Chloe:** How many did you get? Now head to **Practise** for the Quick check and skill drills!",
+     "who": "chloe"
+    },
+    {
+     "id": "sting1",
+     "start": 662.324,
+     "end": 669.876,
+     "cap": "**Chloe:** Good news, Lǎoshī! I fixed my weekend list: **一件衬衫**, **一条裤子**, and **一双运动鞋**!",
+     "who": "chloe"
+    },
+    {
+     "id": "sting2",
+     "start": 670.176,
+     "end": 676.768,
+     "cap": "**Bao:** Wait… why did you still write **一双鱼** (a pair of fish)?! Unless you're wearing goldfish as slippers, make it **两条鱼**!",
+     "who": "bao"
+    }
+   ]
+  }
+ ],
+ "total": 677.968
+}

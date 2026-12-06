@@ -1,0 +1,521 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Three Meals a Day & Drinks",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 71.465,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.597,
+     "cap": "Room M4, Marina Cove School, Singapore. Five minutes before lunch break, and Chloe tests her food diary.",
+     "who": "narr"
+    },
+    {
+     "id": "speech",
+     "start": 7.897,
+     "end": 20.804,
+     "cap": "**Chloe:** Hear my diary! **我有早饭在七点，吃面包给早饭！** **我晚饭吃一碗汤，买了一个鱼！** **我是很饿，我要二杯奶茶，吃多蔬菜！**",
+     "who": "chloe"
+    },
+    {
+     "id": "tone",
+     "start": 21.104,
+     "end": 29.957,
+     "cap": "**Tone:** My headphones just popped! Never use **有** (yǒu) for eating breakfast, drop **给** (gěi) for 'for breakfast', and NEVER **吃汤** — Mandarin always DRINKS soup!",
+     "who": "tone"
+    },
+    {
+     "id": "brush",
+     "start": 30.257,
+     "end": 38.364,
+     "cap": "**Brush:** Hold the chopsticks! Whole fish take **条** (tiáo, **一条鱼**), two cups need **两** (**两杯奶茶**, never **二杯**), and **是** is banned before **饿** (è, hungry)!",
+     "who": "brush"
+    },
+    {
+     "id": "bao",
+     "start": 38.664,
+     "end": 46.408,
+     "cap": "**Bao:** Plus putting **多** (duō, more) AFTER **吃** copies English order! Even the kopitiam uncle would blink — say **多吃蔬菜**!",
+     "who": "bao"
+    },
+    {
+     "id": "laoshi",
+     "start": 46.708,
+     "end": 54.857,
+     "cap": "**Lǎoshī Lin:** **你吃饭了吗？** (Nǐ chīfàn le ma? — 'Have you eaten yet?') Food sits at the heart of Chinese and Singaporean life — let's rebuild your **一日三餐** (yī rì sān cān)!",
+     "who": "laoshi"
+    },
+    {
+     "id": "roadmap",
+     "start": 55.157,
+     "end": 65.077,
+     "cap": "**Chloe:** Five menu missions: three meals and staples, meats and cooking radicals, drinks and containers, appetite and table talk, and a balanced healthy diet!",
+     "who": "chloe"
+    },
+    {
+     "id": "title",
+     "start": 65.377,
+     "end": 69.665,
+     "cap": "**TONE PATROL** — Episode 9: Three Meals a Day & Drinks.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "meals",
+   "title": "Three meals & staple foods",
+   "short": "Meals & Staples",
+   "card": true,
+   "start": 71.465,
+   "end": 171.901,
+   "lines": [
+    {
+     "id": "yirisan",
+     "start": 73.265,
+     "end": 86.428,
+     "cap": "**Lǎoshī Lin:** **一日三餐** (yī rì sān cān) pairs time with **饭** (fàn, everyday) or formal **餐** (cān): **早饭/早餐**, **午饭/午餐**, **晚饭/晚餐** (**我早上七点吃早饭**, **我们在学校吃午饭**, **妈妈晚上做晚饭**).",
+     "who": "laoshi"
+    },
+    {
+     "id": "extras",
+     "start": 86.728,
+     "end": 95.645,
+     "cap": "**Bao:** Between meals meet **零食** (snacks), **快餐** (fast food), **甜点** (dessert), and **夜宵** (late-night supper)! Greeting **你吃饭了吗？** warmly asks 'How are you doing?'",
+     "who": "bao"
+    },
+    {
+     "id": "staples",
+     "start": 95.945,
+     "end": 112.223,
+     "cap": "**Lǎoshī Lin:** Meals balance **主食** (staples) + **菜** (dishes). Rice: **米饭、炒饭、蛋炒饭、粥** (**喝粥/吃粥**). Wheat: **面条、包子、馒头、饺子、小笼包**. Breakfast: **面包、鸡蛋、三明治、汉堡包、比萨饼**.",
+     "who": "laoshi"
+    },
+    {
+     "id": "geography",
+     "start": 112.523,
+     "end": 129.12,
+     "cap": "**Bao:** Qinling–Huaihe split northern wheat (**面条、包子、饺子**) from southern rice (**米饭、炒饭、粥**). Singapore serves both — kopitiam **咖椰烤面包** + **鸡蛋** vs Beijing **包子、粥、豆浆**, plus CNY **饺子** (**元宝**)!",
+     "who": "bao"
+    },
+    {
+     "id": "radicals",
+     "start": 129.42,
+     "end": 144.545,
+     "cap": "**Tone:** Check **radicals** (meaning parts)! Food **饣** marks **饭、饺、馒、饼**. **粥** (zhōu) = rice **米** steaming between vapour (**弓+米+弓**)! **米** = rice (**米饭**), **面** = flour (**面包/面条**)!",
+     "who": "tone"
+    },
+    {
+     "id": "nofor",
+     "start": 144.845,
+     "end": 156.877,
+     "cap": "**Brush:** Use the **No-'For' Frame**! NEVER translate 'for breakfast' with **给** (gěi)! Put the meal right before **吃**: **Subject + Meal + 吃 + Food** — **我早饭吃面包和鸡蛋** or **我早饭吃包子**, NEVER **我吃面包给早饭**!",
+     "who": "brush"
+    },
+    {
+     "id": "worked",
+     "start": 157.177,
+     "end": 171.001,
+     "cap": "**Chloe:** Worked example! 'My older brother eats fried rice and dumplings for lunch.' **哥哥** + **午饭** + **吃** + **炒饭和饺子** = **哥哥午饭吃炒饭和饺子。** (Gēge wǔfàn chī chǎofàn hé jiǎozi.) Breakfast: **我早饭吃面包和鸡蛋。**",
+     "who": "chloe"
+    }
+   ]
+  },
+  {
+   "id": "meats",
+   "title": "Meats, seafood & classic dishes",
+   "short": "Meats & Dishes",
+   "card": true,
+   "start": 171.901,
+   "end": 261.456,
+   "lines": [
+    {
+     "id": "animalrou",
+     "start": 173.701,
+     "end": 188.827,
+     "cap": "**Lǎoshī Lin:** English swaps farm animals into unrelated meat words — pig to pork, cow to beef, sheep to mutton! Mandarin is 100% transparent: **Animal + 肉** (ròu, meat)! **猪 → 猪肉** (zhūròu, pork), **牛 → 牛肉** (niúròu, beef — e.g. **牛肉面**), **鸡 → 鸡肉** (jīròu, chicken), **羊 → 羊肉** (yángròu, lamb).",
+     "who": "laoshi"
+    },
+    {
+     "id": "seafood",
+     "start": 189.127,
+     "end": 203.783,
+     "cap": "**Brush:** Seafood (**海鲜**) needs exact **measure words** (**classifiers**)! Whole fish (**鱼**) take **条** (tiáo): **一条鱼** (NEVER **一个鱼**)! Prawns (**虾**): **一只虾** or **一盘虾**.",
+     "who": "brush"
+    },
+    {
+     "id": "umami",
+     "start": 204.083,
+     "end": 217.053,
+     "cap": "**Bao:** Look at **鲜** (xiān, fresh) in **海鲜** & **新鲜**: **鱼** (fish) + **羊** (lamb)! Ancient chefs found fish and lamb together created rich savoury sweetness!",
+     "who": "bao"
+    },
+    {
+     "id": "firerad",
+     "start": 217.353,
+     "end": 233.055,
+     "cap": "**Tone:** Scan **heat radicals**! Left fire **火** (direct heat): **炒** (stir-fry), **烤** (roast/toast), **炸** (deep-fry: **炸鸡**). Bottom **灬** (pot flames): **煮** (boil: **煮面条**) & **蒸** (steam: **蒸鱼、蒸包子**)!",
+     "who": "tone"
+    },
+    {
+     "id": "icons",
+     "start": 233.355,
+     "end": 247.435,
+     "cap": "**Bao:** Two IGCSE cultural icons: Singapore's **海南鸡饭 / 鸡饭** (jīfàn, Hainanese chicken rice) in every **小贩中心**, and **北京烤鸭** (Peking roast duck)! **鸡饭** drops **肉**; **牛肉面** keeps **肉**!",
+     "who": "bao"
+    },
+    {
+     "id": "worked",
+     "start": 247.735,
+     "end": 260.556,
+     "cap": "**Lǎoshī Lin:** Worked decoder! **西红柿炒鸡蛋** = **西红柿** (tomato) + **炒** (stir-fry) + **鸡蛋** (eggs) — **Ingredient A + Verb + Ingredient B**! Sentence: **妈妈晚饭做西红柿炒鸡蛋。**",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "drinks",
+   "title": "Drinks & container classifiers",
+   "short": "Drinks & Cups",
+   "card": true,
+   "start": 261.456,
+   "end": 357.028,
+   "lines": [
+    {
+     "id": "hesoup",
+     "start": 263.256,
+     "end": 275.971,
+     "cap": "**Lǎoshī Lin:** All drinks (**饮料**) + **汤** (soup!) pair with **喝** (hē): **水、冰水、热水、牛奶、豆浆、咖啡、可乐**, and **Fruit + 汁** (**果汁、苹果汁、橙汁**). ALWAYS **喝汤**, NEVER **吃汤**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "tea",
+     "start": 276.271,
+     "end": 290.116,
+     "cap": "**Tone:** Two tea traps! 'Black tea' is **红茶** (hóngchá, amber-red brew)! Plus **奶茶** (bubble tea) and **绿茶** (lǜchá, green tea) — keep the **ü** (type **lv4 cha2**, NEVER **lu cha**)!",
+     "who": "tone"
+    },
+    {
+     "id": "waterrad",
+     "start": 290.416,
+     "end": 302.533,
+     "cap": "**Bao:** Liquid radicals! Three-dot water **氵** marks **汤** (soup), **汁** (juice), **汽水** (fizzy), and **渴** (thirsty). **冰** (ice) drops one dot to **冫** — frozen so solid one drop vanished!",
+     "who": "bao"
+    },
+    {
+     "id": "containers1",
+     "start": 302.833,
+     "end": 318.833,
+     "cap": "**Brush:** Use a **container classifier** between number and noun! **杯** (bēi, cup: **一杯茶、一杯咖啡、两杯奶茶**), **瓶** (píng, bottle: **一瓶水、两瓶可乐**), **碗** (wǎn, bowl: **一碗汤、两碗米饭、一碗面条、一碗粥**)!",
+     "who": "brush"
+    },
+    {
+     "id": "containers2",
+     "start": 319.133,
+     "end": 333.96,
+     "cap": "**Chloe:** Add **盘** (pán, plate: **一盘炒饭、一盘饺子、一盘鸡饭**) and **盒** (hé, carton: **一盒牛奶、两盒果汁**)! **一杯牛奶** is home breakfast; **一盒牛奶** is your school bag!",
+     "who": "chloe"
+    },
+    {
+     "id": "liang",
+     "start": 334.26,
+     "end": 345.631,
+     "cap": "**Brush:** Trigger the **Two = 两 Alarm**! Before ANY classifier, swap **二** (èr) to **两** (liǎng) automatically! Say **两杯奶茶**, **两碗米饭**, and **两瓶水** (liǎng píng shuǐ) — NEVER **二杯** or **二碗**!",
+     "who": "brush"
+    },
+    {
+     "id": "worked",
+     "start": 345.931,
+     "end": 356.128,
+     "cap": "**Lǎoshī Lin:** Worked example! 'Sister drank two glasses of apple juice and one bowl of soup.' **两杯苹果汁** + **一碗汤**, BOTH under **喝** + **了** (completed action): **姐姐喝了两杯苹果汁和一碗汤。** (Jiějie hē le liǎng bēi píngguǒzhī hé yī wǎn tāng.)",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "appetite",
+   "title": "Appetite, lookalikes & table talk",
+   "short": "Hungry & Full",
+   "card": true,
+   "start": 357.028,
+   "end": 442.359,
+   "lines": [
+    {
+     "id": "twins",
+     "start": 358.828,
+     "end": 372.716,
+     "cap": "**Tone:** Radical Twin Split! Students mix up **喝** (hē, drink) and **渴** (kě, thirsty) because both share **曷** on the right! Check the left: **喝** has a **mouth** (**口**) to drink; **渴** has **three drops of water** (**氵**) because you crave water!",
+     "who": "tone"
+    },
+    {
+     "id": "stative",
+     "start": 373.016,
+     "end": 388.717,
+     "cap": "**Lǎoshī Lin:** **饿** (hungry), **渴** (thirsty), and **饱** (full) are **stative adjectives** — NEVER use **是**! State: **我很饿**, **我很渴** (spoken **hén kě**). New feeling: **我饿了！** Full: **我吃饱了！**",
+     "who": "laoshi"
+    },
+    {
+     "id": "foodrad",
+     "start": 389.017,
+     "end": 398.681,
+     "cap": "**Bao:** Double memory hook! Both **饿** (hungry) and **饱** (full) start with food radical **饣** (shí). **饿** = **饣 + 我** ('Food for ME, I'm starving!') and **饱** = **饣 + 包** ('Wrapped full of food!')!",
+     "who": "bao"
+    },
+    {
+     "id": "keepverb",
+     "start": 398.981,
+     "end": 413.232,
+     "cap": "**Brush:** NEVER drop **吃 / 喝**, and NEVER copy English 'have breakfast' with **有** (yǒu, possess)! **我有早饭在七点** means 'I own breakfast' — put time before **吃**: **我早上七点吃了早饭。**",
+     "who": "brush"
+    },
+    {
+     "id": "etiquette",
+     "start": 413.532,
+     "end": 429.233,
+     "cap": "**Bao:** Polite table talk & cutlery! **请慢用！** ('Enjoy your meal'); **我吃饱了，你们慢用！** Cutlery: **一双筷子** (bamboo **⺮** + pair **双**!), **用刀叉** (knife & fork), **用勺子** (spoon).",
+     "who": "bao"
+    },
+    {
+     "id": "worked",
+     "start": 429.533,
+     "end": 441.459,
+     "cap": "**Chloe:** Worked double-fix! Spot BOTH errors in **我是饿，我要有晚饭。** Ban **是** before **饿** → **我饿了**; ban **有** before **晚饭** → **吃晚饭**! Natural Mandarin: **我饿了，我想吃晚饭。** (Wǒ è le, wǒ xiǎng chī wǎnfàn.)",
+     "who": "chloe"
+    }
+   ]
+  },
+  {
+   "id": "healthy",
+   "title": "Describing a balanced diet",
+   "short": "Healthy Diet",
+   "card": true,
+   "start": 442.359,
+   "end": 539.06,
+   "lines": [
+    {
+     "id": "duoshao",
+     "start": 444.159,
+     "end": 458.729,
+     "cap": "**Lǎoshī Lin:** Word-order flip! Put **多** (more) and **少** (less) right BEFORE the verb! **我们应该多吃蔬菜和水果，多喝水。** **我们要少吃快餐和零食，少喝可乐和奶茶。** NEVER **吃多蔬菜**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "plate",
+     "start": 459.029,
+     "end": 475.904,
+     "cap": "**Bao:** Build a **健康饮食** (healthy diet) & **营养均衡** (balanced) plate! Green **多吃**: **蔬菜、水果、米饭、温水**; Mid **适量**: **鱼、鸡肉、牛奶、鸡蛋** (**很有营养**); Red **少吃**: **糖、炸鸡、可乐、奶茶**!",
+     "who": "bao"
+    },
+    {
+     "id": "duishenti",
+     "start": 476.204,
+     "end": 493.953,
+     "cap": "**Brush:** Explain WHY with **对身体好 / 对身体不好** (NEVER **好给身体** or **是好**)! **牛奶、鸡蛋和鱼很有营养，对身体很好。** **炸鸡太油腻，可乐太甜，对身体不好。** Plus **不吃早饭对身体不好**!",
+     "who": "brush"
+    },
+    {
+     "id": "upgrade",
+     "start": 494.253,
+     "end": 506.925,
+     "cap": "**Lǎoshī Lin:** Don't just list six foods in IGCSE writing! Pair **虽然…但是…** (although… however…) & **因为…所以…**: **虽然汉堡包很好吃，但是太油腻了，所以我很少吃。**",
+     "who": "laoshi"
+    },
+    {
+     "id": "nutri",
+     "start": 507.225,
+     "end": 523.908,
+     "cap": "**Tone:** Singapore **Nutri-Grade (A–D)** urges **少喝含糖饮料** (menu **少糖/半糖/无糖** vs sentence **少放糖/少吃糖**)! Plus the proverb: **早饭要吃好，午饭要吃饱，晚饭要吃少**!",
+     "who": "tone"
+    },
+    {
+     "id": "worked",
+     "start": 524.208,
+     "end": 538.16,
+     "cap": "**Chloe:** Worked health check! 'Eating plenty of vegetables and fruit is good for your health.' **多吃蔬菜和水果对身体好。** (Duō chī shūcài hé shuǐguǒ duì shēntǐ hǎo.) 'Drink less cola' = **少喝可乐**!",
+     "who": "chloe"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 539.06,
+   "end": 623.561,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 540.86,
+     "end": 546.62,
+     "cap": "**Lǎoshī Lin:** Before the lunch bell — four visual memory hooks and six classic exam traps that save easy marks!",
+     "who": "laoshi"
+    },
+    {
+     "id": "hooks",
+     "start": 546.92,
+     "end": 559.101,
+     "cap": "**Bao:** Four hooks! **1.** Mouth **口** to **喝** (drink); water **氵** when **渴** (thirsty). **2.** **饿** = **饣 + 我**, **饱** = **饣 + 包**. **3.** **粥** = steaming rice (**弓 + 米 + 弓**). **4.** **早吃好，午吃饱，晚吃少**!",
+     "who": "bao"
+    },
+    {
+     "id": "t1",
+     "start": 559.401,
+     "end": 570.537,
+     "cap": "**Chloe:** Trap 1: Translating 'have breakfast' with **有** (**我有早饭在七点** ✗) or 'for breakfast' with **给** (**给早饭** ✗)! Always **我早上七点吃早饭**, **我早饭吃面包**!",
+     "who": "chloe"
+    },
+    {
+     "id": "t2",
+     "start": 570.837,
+     "end": 578.325,
+     "cap": "**Tone:** Trap 2: Writing **吃汤** (eating soup) or **一个鱼** (**个** for fish)! Always **喝汤** (drink soup) and **一条鱼** (classifier **条**)!",
+     "who": "tone"
+    },
+    {
+     "id": "t3",
+     "start": 578.625,
+     "end": 590.764,
+     "cap": "**Brush:** Trap 3: Using **二** before a classifier (**二杯奶茶** ✗), or dropping **ü** in **绿茶** (**lu cha** ✗)! Always **两** (**两杯奶茶**, **两碗米饭**, **两瓶水**) and **lǜchá** (**lv4 cha2**)!",
+     "who": "brush"
+    },
+    {
+     "id": "t4",
+     "start": 591.064,
+     "end": 600.856,
+     "cap": "**Tone:** Trap 4: Mixing lookalikes **喝** (**口** drink) and **渴** (**氵** thirsty), or sticking **是** before **饿 / 渴** (**我是很饿** ✗)! Always **我很饿 / 我饿了 / 我渴了**!",
+     "who": "tone"
+    },
+    {
+     "id": "t5",
+     "start": 601.156,
+     "end": 611.289,
+     "cap": "**Bao:** Trap 5: Confusing **米饭** (rice), **面条** (noodles), and **面包** (bread), or dropping bamboo **⺮** and pair **双** on chopsticks — always **一双筷子**, NEVER **一个筷子**!",
+     "who": "bao"
+    },
+    {
+     "id": "t6",
+     "start": 611.589,
+     "end": 622.661,
+     "cap": "**Lǎoshī Lin:** Trap 6: Putting **多 / 少** after the verb (**吃多蔬菜** ✗), writing **好给身体** ✗, or listing foods without reasons! Anchor **多 / 少** before the verb, use **对身体好**, and add **因为** or **虽然…但是…**!",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 623.561,
+   "end": 747.571,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 625.361,
+     "end": 630.844,
+     "cap": "**Chloe:** Five quick-fire questions! Say each Mandarin answer out loud before the ring finishes.",
+     "who": "chloe"
+    },
+    {
+     "id": "q1",
+     "start": 631.144,
+     "end": 636.648,
+     "cap": "**Lǎoshī Lin:** Question 1: Translate 'My older brother eats fried rice and dumplings for lunch' — ZERO **给**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "a1",
+     "start": 640.948,
+     "end": 646.431,
+     "cap": "**Lǎoshī Lin:** **哥哥午饭吃炒饭和饺子。** (Gēge wǔfàn chī chǎofàn hé jiǎozi.) Subject + Meal + **吃** + Food!",
+     "who": "laoshi"
+    },
+    {
+     "id": "q2",
+     "start": 646.731,
+     "end": 652.789,
+     "cap": "**Brush:** Question 2: Which classifier counts a whole fish, and how do you say 'drink two bowls of soup'?",
+     "who": "brush"
+    },
+    {
+     "id": "a2",
+     "start": 657.089,
+     "end": 664.983,
+     "cap": "**Brush:** **一条鱼** (classifier **条** tiáo!) and **喝两碗汤** (ALWAYS **喝** for soup and **两** before a classifier!)",
+     "who": "brush"
+    },
+    {
+     "id": "q3",
+     "start": 665.283,
+     "end": 673.197,
+     "cap": "**Tone:** Question 3: Tell apart **喝** and **渴** by their left radicals, and fix BOTH errors in **我是饿，我要有晚饭。**",
+     "who": "tone"
+    },
+    {
+     "id": "a3",
+     "start": 677.497,
+     "end": 686.116,
+     "cap": "**Tone:** **喝** has mouth **口** (drink), **渴** has water **氵** (thirsty)! Fix: **我饿了，我想吃晚饭。** (Zero **是**, **吃** not **有**!)",
+     "who": "tone"
+    },
+    {
+     "id": "q4",
+     "start": 686.416,
+     "end": 692.453,
+     "cap": "**Lǎoshī Lin:** Question 4: Translate 'We should eat more vegetables and drink less cola' — where do **多** and **少** sit?",
+     "who": "laoshi"
+    },
+    {
+     "id": "a4",
+     "start": 696.753,
+     "end": 700.593,
+     "cap": "**Lǎoshī Lin:** Right BEFORE the verb: **我们应该多吃蔬菜，少喝可乐。** (Wǒmen yīnggāi duō chī shūcài, shǎo hē kělè.)",
+     "who": "laoshi"
+    },
+    {
+     "id": "q5",
+     "start": 700.893,
+     "end": 706.675,
+     "cap": "**Bao:** Question 5: How do you say 'good for your health' (never **好给身体**!), and what does **早饭要吃好，午饭要吃饱，晚饭要吃少** mean?",
+     "who": "bao"
+    },
+    {
+     "id": "a5",
+     "start": 710.975,
+     "end": 718.249,
+     "cap": "**Bao:** **对身体好** (duì shēntǐ hǎo) — and 'Eat breakfast well, eat lunch until full, eat a light dinner!'",
+     "who": "bao"
+    },
+    {
+     "id": "outro",
+     "start": 718.549,
+     "end": 723.157,
+     "cap": "**Lǎoshī Lin:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and three-meals drills.",
+     "who": "laoshi"
+    },
+    {
+     "id": "sting1",
+     "start": 723.457,
+     "end": 736.727,
+     "cap": "**Chloe:** Hold on — Meal Diary Version 2.0! **我早上七点吃早饭，午饭吃一盘鸡饭、喝一碗汤，晚饭多吃蔬菜，少喝可乐，对身体很好！**",
+     "who": "chloe"
+    },
+    {
+     "id": "sting2",
+     "start": 737.027,
+     "end": 746.371,
+     "cap": "**Bao:** **完美！** (Wánměi — Perfect!) Stamped approved by Tone Patrol! Now who wants **一盘海南鸡饭** and **一杯少糖绿茶** — **请慢用！**",
+     "who": "bao"
+    }
+   ]
+  }
+ ],
+ "total": 747.571
+}

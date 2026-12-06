@@ -1,0 +1,535 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Hobbies, Sports & Music",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 78.697,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.469,
+     "cap": "Room M4, Marina Cove School, Singapore. CCA Fair sign-up day — ten minutes before Year 8 Mandarin.",
+     "who": "narr"
+    },
+    {
+     "id": "speech",
+     "start": 7.769,
+     "end": 22.596,
+     "cap": "**Chloe:** Hear my CCA card! **我周末喜欢玩篮球和玩足球！弟弟会弹小提琴，我感兴趣对中国音乐！今天发烧不会去游泳，姐姐弹钢琴得非常好！**",
+     "who": "chloe"
+    },
+    {
+     "id": "tone",
+     "start": 22.896,
+     "end": 32.56,
+     "cap": "**Tone:** My headphones just popped! Saying **玩篮球** (wán lánqiú) and **玩足球** (wán zúqiú) makes Chinese listeners laugh — and **弹小提琴** for a violin?!",
+     "who": "tone"
+    },
+    {
+     "id": "brush",
+     "start": 32.86,
+     "end": 42.844,
+     "cap": "**Brush:** Three grammar alarms! Flipping **对中国音乐** after **感兴趣**, saying **不会** when fever stops you today, and gluing **得** (de) onto **钢琴**!",
+     "who": "brush"
+    },
+    {
+     "id": "bao",
+     "start": 43.144,
+     "end": 51.507,
+     "cap": "**Bao:** From East Coast Park cycling (**东海岸公园**) to Tanglin CCAs (**课外活动**), Mandarin thinks like a physicist: every verb matches what your body does!",
+     "who": "bao"
+    },
+    {
+     "id": "laoshi",
+     "start": 51.807,
+     "end": 60.724,
+     "cap": "**Lǎoshī Lin:** Deep breath, Chloe! English dumps basketball, piano, violin, chess, and video games onto 'play'. Mandarin gives every physical motion its own verb!",
+     "who": "laoshi"
+    },
+    {
+     "id": "roadmap",
+     "start": 61.024,
+     "end": 72.245,
+     "cap": "**Chloe:** Five fixes before CCA Fair: sport verbs, music and quiet hobbies, preferences and interest, three 'cans' plus **得**, and Singapore school CCAs!",
+     "who": "chloe"
+    },
+    {
+     "id": "title",
+     "start": 72.545,
+     "end": 76.897,
+     "cap": "**TONE PATROL** — Episode 6: Hobbies, Sports & Music.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "title": "Sports verbs: 打, 踢 & 骑",
+   "short": "Sports Verbs",
+   "card": true,
+   "start": 78.697,
+   "end": 171.005,
+   "lines": [
+    {
+     "id": "wanban",
+     "start": 80.497,
+     "end": 89.372,
+     "cap": "**Lǎoshī Lin:** Raise the **Anti-玩 Shield**! **玩** (wán) only means messing around, toys, or games — **玩电脑游戏**, **玩手机**, **去圣淘沙玩** — NEVER sports!",
+     "who": "laoshi"
+    },
+    {
+     "id": "radicals",
+     "start": 89.672,
+     "end": 104.051,
+     "cap": "**Tone:** Check the **radical** (left-hand meaning clue)! **打** (dǎ, hand **扌**) covers hand/racket sports: **打篮球**, **打羽毛球** (Loh Kean Yew!), **打网球**, **打乒乓球**, **打排球**, **打棒球**, **打太极拳**!",
+     "who": "tone"
+    },
+    {
+     "id": "kickride",
+     "start": 104.351,
+     "end": 119.007,
+     "cap": "**Bao:** Below the waist! **踢** (tī, foot **足**) kicks: **踢足球** (NEVER **打足球**!). **骑** (qí, horse **马**) straddles: **骑自行车**, **骑马**. **滑** (huá, **氵**) glides: **滑冰**, **滑雪**!",
+     "who": "bao"
+    },
+    {
+     "id": "pingpong",
+     "start": 119.307,
+     "end": 130.08,
+     "cap": "**Tone:** Look at **乒** (pīng) and **乓** (pāng) in **乒乓球** (table tennis): drop alternate strokes from **兵** and you see table **丘** with the ball bouncing left (**丿**) and right (**丶**)!",
+     "who": "tone"
+    },
+    {
+     "id": "separable",
+     "start": 130.38,
+     "end": 146.572,
+     "cap": "**Brush:** **Separable verb-object compounds** pack verb + noun: **游泳** (swim), **跑步** (run), **爬山** (hike), **散步** (stroll). NEVER add **做/打**! Split for duration: **游了一个小时泳**, **跑了半个小时步**!",
+     "who": "brush"
+    },
+    {
+     "id": "worked",
+     "start": 146.872,
+     "end": 159.928,
+     "cap": "**Lǎoshī Lin:** Worked **STPV** (Subject+Time+Place+Verb)! East Coast Park cycling: **星期天早上我们一家人去东海岸公园骑自行车。** After school: **我放学以后在学校体育馆打篮球。**",
+     "who": "laoshi"
+    },
+    {
+     "id": "check",
+     "start": 160.228,
+     "end": 170.105,
+     "cap": "**Chloe:** Hands-or-Feet Check! Badminton (racket) → **打羽毛球** (dǎ yǔmáoqiú)! Football (foot) → **踢足球** (tī zúqiú)! Cycling (straddle) → **骑自行车** (qí zìxíngchē)!",
+     "who": "chloe"
+    }
+   ]
+  },
+  {
+   "id": "music",
+   "title": "Music, arts & quiet hobbies",
+   "short": "Music & Arts",
+   "card": true,
+   "start": 171.005,
+   "end": 260.433,
+   "lines": [
+    {
+     "id": "mime",
+     "start": 172.805,
+     "end": 181.659,
+     "cap": "**Lǎoshī Lin:** Musical instruments ban **玩** too! Mime piano, violin, and flute for half a second — your fingers, bow, and mouth pick three different Mandarin verbs!",
+     "who": "laoshi"
+    },
+    {
+     "id": "instmap",
+     "start": 181.959,
+     "end": 198.94,
+     "cap": "**Tone:** **弹** (tán, 2nd tone): **弹钢琴**, **弹吉他**, **弹古筝**! **拉** (lā, pull bow): **拉小提琴** (NEVER **弹小提琴**!), **拉大提琴**, **拉二胡**! **吹** (chuī, **口**): **吹笛子**; drums **打鼓**! Shared **琴** (qín)!",
+     "who": "tone"
+    },
+    {
+     "id": "polyphone",
+     "start": 199.24,
+     "end": 214.685,
+     "cap": "**Tone:** **Polyphone** (one character, two readings)! Read **乐** as **yuè** in **音乐** (yīnyuè), **乐器**, **华乐团** — NOT **lè** (**快乐**, **可乐**)! And **爱好** (hobby) is 4th-tone **àihào**, never **àihǎo**!",
+     "who": "tone"
+    },
+    {
+     "id": "quiet",
+     "start": 214.985,
+     "end": 223.412,
+     "cap": "**Bao:** Creative & quiet hobbies! **唱歌** (sing), **跳舞** (dance), **听音乐** (listen to music), **画画** (draw/paint), **写书法** (calligraphy), **看书 / 阅读** (read), **拍照** (photos), **做饭** (cook)!",
+     "who": "bao"
+    },
+    {
+     "id": "chessgame",
+     "start": 223.712,
+     "end": 238.219,
+     "cap": "**Brush:** Board games take **下** (xià, place pieces): **下棋** (chess — HDB void-deck **下中国象棋**!). Video games FINALLY earn **玩**: **玩电脑游戏** (wán diànnǎo yóuxì)!",
+     "who": "brush"
+    },
+    {
+     "id": "yibian",
+     "start": 238.519,
+     "end": 248.439,
+     "cap": "**Chloe:** Two ongoing hobbies at once? Use **一边 + V1，一边 + V2**: **我喜欢一边听音乐，一边画画。** (paint while listening to music) — or **一边听音乐，一边看书**!",
+     "who": "chloe"
+    },
+    {
+     "id": "worked",
+     "start": 248.739,
+     "end": 259.533,
+     "cap": "**Lǎoshī Lin:** Worked contrast: **姐姐喜欢弹钢琴，弟弟喜欢拉小提琴。** (Sister likes piano, brother likes violin.) **和** (hé) joins nouns ONLY — use a comma between full clauses!",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "prefs",
+   "title": "Preferences, interest & reasons",
+   "short": "Preferences",
+   "card": true,
+   "start": 260.433,
+   "end": 342.757,
+   "lines": [
+    {
+     "id": "ask",
+     "start": 262.233,
+     "end": 268.399,
+     "cap": "**Bao:** Start any hobbies chat with **你的爱好是什么？** (Nǐ de àihào shì shénme? — What is your hobby?) or **你空的时候喜欢做什么？** (What do you like doing in your free time?)",
+     "who": "bao"
+    },
+    {
+     "id": "thermo",
+     "start": 268.699,
+     "end": 279.237,
+     "cap": "**Lǎoshī Lin:** Climb the **Preference Thermometer**! **最喜欢** (zuì xǐhuan, favourite) → **非常喜欢** → **很喜欢** → **喜欢** → polite **不太喜欢** (bú tài xǐhuan) → **不喜欢** → **讨厌** (tǎoyàn, hate)!",
+     "who": "laoshi"
+    },
+    {
+     "id": "zuitrap",
+     "start": 279.537,
+     "end": 290.417,
+     "cap": "**Brush:** Hold the ink! **最** (zuì, most) is already a **superlative** (highest degree)! NEVER stack **很** before **最**: **我很最喜欢游泳** ✗ — write clean **我最喜欢游泳** ✓!",
+     "who": "brush"
+    },
+    {
+     "id": "xingqu",
+     "start": 290.717,
+     "end": 301.277,
+     "cap": "**Lǎoshī Lin:** Top-band IGCSE variety! Use **coverb** **对** (duì, 'towards' — sits BEFORE the feeling): **Subject + 对 + Topic + (很 / 非常 / 不) + 感兴趣**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "xingquex",
+     "start": 301.577,
+     "end": 316.681,
+     "cap": "**Chloe:** **对 + Topic** jumps first: **我对中国音乐很感兴趣。** (NEVER **我感兴趣对中国音乐**!) **弟弟对画画不感兴趣，他对踢足球感兴趣。** (**不感兴趣** vs **没兴趣**!)",
+     "who": "chloe"
+    },
+    {
+     "id": "reasons",
+     "start": 316.981,
+     "end": 328.992,
+     "cap": "**Bao:** Justify with **因为** (because): **很有意思 / 很好玩**, **对身体好 / 很健康**, **可以放松心情**, **可以交很多新朋友**! Negative of **有意思** is ALWAYS **没意思** (boring) — NEVER **不意思**!",
+     "who": "bao"
+    },
+    {
+     "id": "worked",
+     "start": 329.292,
+     "end": 341.857,
+     "cap": "**Lǎoshī Lin:** Worked reason: **我对游泳很感兴趣，因为游泳不但很凉快，而且对身体好。** Rotate **最喜欢**, **非常喜欢**, and **对…很感兴趣** for top marks!",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "modals",
+   "title": "会 vs 能 vs 可以 & Verb + 得",
+   "short": "会·能·可以 & 得",
+   "card": true,
+   "start": 342.757,
+   "end": 437.967,
+   "lines": [
+    {
+     "id": "threecans",
+     "start": 344.557,
+     "end": 356.653,
+     "cap": "**Lǎoshī Lin:** English uses 'can' for swimming, a hurt leg, and museum photos! Mandarin splits them into three **modal verbs** (helping verbs before an action): **会** (huì), **能** (néng), **可以** (kěyǐ)!",
+     "who": "laoshi"
+    },
+    {
+     "id": "doors",
+     "start": 356.953,
+     "end": 374.191,
+     "cap": "**Tone:** **3-B Doors**! **Brain = 会** (skill: **我会游泳 / 不会拉小提琴**). **Body/today = 能** (circumstance: **下雨了，不能去踢足球**). **Boss/rules = 可以** (permission: **这里可以拍照吗？**)",
+     "who": "tone"
+    },
+    {
+     "id": "schooling",
+     "start": 374.491,
+     "end": 385.84,
+     "cap": "**Bao:** **Joseph Schooling Test**! Suppose Olympic swimmer Joseph Schooling has a fever today. He still knows how (**他会游泳**); he just **不能去游泳** today — NEVER **不会去游泳**!",
+     "who": "bao"
+    },
+    {
+     "id": "deintro",
+     "start": 386.14,
+     "end": 399.345,
+     "cap": "**Brush:** Say **how well** someone plays with a **complement of degree** — neutral **得** (de) after a verb + adjective! With no object: **弟弟跑得很快。** (Dìdi pǎo de hěn kuài — runs very fast.)",
+     "who": "brush"
+    },
+    {
+     "id": "detrap",
+     "start": 399.645,
+     "end": 417.693,
+     "cap": "**Brush:** A verb holds ONLY ONE right-hand slot — object OR **得**! **打篮球得很好** / **弹钢琴得非常好** ✗! Fix 1 (Verb-Echo): **姐姐弹钢琴弹得非常好。** Fix 2 (Front object): **姐姐钢琴弹得非常好。**",
+     "who": "brush"
+    },
+    {
+     "id": "worked",
+     "start": 417.993,
+     "end": 427.273,
+     "cap": "**Lǎoshī Lin:** Worked combo: **小明会打篮球，而且打得很好，但是今天他发烧了，不能去。** Skill (**会**), degree (**打得很好**), and fever (**不能去**) in one sentence!",
+     "who": "laoshi"
+    },
+    {
+     "id": "bonus",
+     "start": 427.573,
+     "end": 437.067,
+     "cap": "**Tone:** Bonus **得** polyphone! **要想篮球打得好，你得每天练习！** ('To play well, you must practise daily!') 1st **得** = neutral **de** ('well'); 2nd **得** = 3rd-tone **děi** ('must')!",
+     "who": "tone"
+    }
+   ]
+  },
+  {
+   "id": "cca",
+   "title": "Singapore CCAs & club life",
+   "short": "Singapore CCAs",
+   "card": true,
+   "start": 437.967,
+   "end": 524.428,
+   "lines": [
+    {
+     "id": "clubs",
+     "start": 439.767,
+     "end": 454.017,
+     "cap": "**Bao:** Singapore school **CCAs** — **课外活动** (kèwài huódòng)! Varsity **校队** (**羽毛球队**, **游泳队**), **管弦乐队**, **华乐团** (**拉二胡**, **弹古筝**, **吹笛子**!), **戏剧社**, and **摄影俱乐部**!",
+     "who": "bao"
+    },
+    {
+     "id": "duration",
+     "start": 454.317,
+     "end": 467.096,
+     "cap": "**Lǎoshī Lin:** Keep **when** and **how long** separate! Point-in-time goes BEFORE the verb (**四点练习**). Duration goes AFTER **Verb + 了** and BEFORE object: **我学了五年钢琴** (NEVER **学钢琴五年**!)",
+     "who": "laoshi"
+    },
+    {
+     "id": "doublele",
+     "start": 467.396,
+     "end": 481.519,
+     "cap": "**Brush:** **Double 了** magic! One **了** (**我学了三年钢琴**) may mean you quit! Two **了**s (**我学了三年钢琴了**) guarantee you STILL play! **我从八岁开始学打网球，已经学了五年了。**",
+     "who": "brush"
+    },
+    {
+     "id": "blueprint1",
+     "start": 481.819,
+     "end": 497.691,
+     "cap": "**Chloe:** **5-W CCA Blueprint**! **1. What club (参加)**: **今年我参加了学校的羽毛球队和音乐俱乐部。** **2. When/Who/Where**: **每个星期二和星期四放学以后，我跟队友一起在体育馆练习两个小时。**",
+     "who": "chloe"
+    },
+    {
+     "id": "blueprint2",
+     "start": 497.991,
+     "end": 510.919,
+     "cap": "**Bao:** **3. How long**: **已经学了五年了！** **4. Matches & benefits**: Classifier **场** (chǎng) — **一场校际比赛** (NOT **个**!) + **不但…而且…**: **参加课外活动不但能锻炼身体，而且让我交了很多好朋友！**",
+     "who": "bao"
+    },
+    {
+     "id": "worked",
+     "start": 511.219,
+     "end": 523.528,
+     "cap": "**Lǎoshī Lin:** Worked CCA sentence: **每个星期三下午放学以后，我跟朋友一起在体育馆练习一个小时篮球。** Time → With → Place → Verb + Duration + Object!",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 524.428,
+   "end": 606.86,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 526.228,
+     "end": 532.137,
+     "cap": "**Lǎoshī Lin:** Before CCA Fair opens — four memory hooks and six exam traps that protect easy marks!",
+     "who": "laoshi"
+    },
+    {
+     "id": "hooks",
+     "start": 532.437,
+     "end": 543.317,
+     "cap": "**Bao:** Four hooks! **1.** Hand **扌** in **打** vs Foot **足** in **踢**. **2.** Mime: **弹**, **拉**, **吹**. **3.** **乒** & **乓** on table **丘**. **4.** **3-B Rule**: Brain **会**, Body **能**, Boss **可以**!",
+     "who": "bao"
+    },
+    {
+     "id": "t1",
+     "start": 543.617,
+     "end": 555.948,
+     "cap": "**Tone:** Trap 1: saying **玩篮球**, **玩钢琴**, or **弹小提琴**! Match the physical action: **打篮球**, **踢足球**, **弹钢琴**, and **拉小提琴** — reserve **玩** for **玩电脑游戏**!",
+     "who": "tone"
+    },
+    {
+     "id": "t2",
+     "start": 556.248,
+     "end": 563.672,
+     "cap": "**Tone:** Trap 2: oral-exam polyphones! Pronounce **爱好** as 4th-tone **àihào** (NOT **àihǎo**), and **音乐 / 乐器** as **yīnyuè / yuèqì** (NOT **lè**)!",
+     "who": "tone"
+    },
+    {
+     "id": "t3",
+     "start": 563.972,
+     "end": 577.583,
+     "cap": "**Brush:** Trap 3: writing **很最喜欢**, putting **对中国音乐** AFTER **感兴趣**, or saying **不意思**! Fix: **最喜欢**, **我对中国音乐很感兴趣**, and **没意思** (boring)!",
+     "who": "brush"
+    },
+    {
+     "id": "t4",
+     "start": 577.883,
+     "end": 588.443,
+     "cap": "**Brush:** Trap 4: writing **发烧不会去游泳** instead of **不能去游泳**, or putting **得** after a noun (**打篮球得很好** ✗ → **打篮球打得很好** / **篮球打得很好** ✓)!",
+     "who": "brush"
+    },
+    {
+     "id": "t5",
+     "start": 588.743,
+     "end": 598.279,
+     "cap": "**Chloe:** Trap 5: joining two verb clauses with **和** (**姐姐喜欢画画，和哥哥喜欢踢足球** ✗ — use a comma!), or parking time and place at the end (**我星期六在体育馆打羽毛球** ✓)!",
+     "who": "chloe"
+    },
+    {
+     "id": "t6",
+     "start": 598.579,
+     "end": 605.96,
+     "cap": "**Lǎoshī Lin:** Trap 6: putting duration BEFORE the verb (**我一个小时跑步** ✗ → **我跑了一个小时步** ✓), or counting a match with **个** instead of **场** (**一场足球比赛** ✓)!",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 606.86,
+   "end": 733.6,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 608.66,
+     "end": 614.143,
+     "cap": "**Chloe:** Five quick-fire questions! Say each Mandarin answer out loud before the ring finishes.",
+     "who": "chloe"
+    },
+    {
+     "id": "q1",
+     "start": 614.443,
+     "end": 621.248,
+     "cap": "**Tone:** Question 1: Pick the exact Mandarin verbs for **basketball**, **football**, and **violin** — zero **玩** allowed!",
+     "who": "tone"
+    },
+    {
+     "id": "a1",
+     "start": 625.548,
+     "end": 630.497,
+     "cap": "**Tone:** **打篮球** (dǎ lánqiú, hand **扌**), **踢足球** (tī zúqiú, foot **足**), and **拉小提琴** (lā xiǎotíqín, pull bow **拉**)!",
+     "who": "tone"
+    },
+    {
+     "id": "q2",
+     "start": 630.797,
+     "end": 637.56,
+     "cap": "**Lǎoshī Lin:** Question 2: Translate 'I am very interested in music' using **对…感兴趣** — and give the exact reading of **音乐**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "a2",
+     "start": 641.86,
+     "end": 647.428,
+     "cap": "**Lǎoshī Lin:** **我对音乐很感兴趣。** (Wǒ duì yīnyuè hěn gǎn xìngqù.) **对音乐** sits BEFORE **很感兴趣**, and **音乐** is **yīnyuè** (NOT lè)!",
+     "who": "laoshi"
+    },
+    {
+     "id": "q3",
+     "start": 647.728,
+     "end": 653.424,
+     "cap": "**Bao:** Question 3: Joseph Schooling catches a fever today — does he say **不会游泳** or **不能去游泳**?",
+     "who": "bao"
+    },
+    {
+     "id": "a3",
+     "start": 657.724,
+     "end": 663.377,
+     "cap": "**Bao:** **不能去游泳** (bù néng qù yóuyǒng)! **会** is Brain skill (still there!); **能** is whether today's Body or schedule allows it!",
+     "who": "bao"
+    },
+    {
+     "id": "q4",
+     "start": 663.677,
+     "end": 670.248,
+     "cap": "**Brush:** Question 4: Fix **姐姐弹钢琴得非常好** so degree particle **得** (de) hugs the verb!",
+     "who": "brush"
+    },
+    {
+     "id": "a4",
+     "start": 674.548,
+     "end": 683.039,
+     "cap": "**Brush:** **姐姐弹钢琴弹得非常好** (Verb-Echo) OR **姐姐钢琴弹得非常好** (Front the object) — NEVER **得** after a noun!",
+     "who": "brush"
+    },
+    {
+     "id": "q5",
+     "start": 683.339,
+     "end": 692.704,
+     "cap": "**Lǎoshī Lin:** Question 5: What is the 4-character term for **CCAs**, which counting word goes with a match, and how do you show you STILL play after 5 years?",
+     "who": "laoshi"
+    },
+    {
+     "id": "a5",
+     "start": 697.004,
+     "end": 702.828,
+     "cap": "**Lǎoshī Lin:** **课外活动** (kèwài huódòng), **一场比赛** (yì chǎng bǐsài), and **Double 了**: **已经学了五年了**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "outro",
+     "start": 703.128,
+     "end": 707.48,
+     "cap": "**Lǎoshī Lin:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and hobby drills.",
+     "who": "laoshi"
+    },
+    {
+     "id": "sting1",
+     "start": 707.78,
+     "end": 724.121,
+     "cap": "**Chloe:** CCA Fair Card Version 2.0! **我周末喜欢打篮球和踢足球！弟弟会拉小提琴，我对中国音乐很感兴趣！今天发烧不能去游泳，姐姐弹钢琴弹得非常好！**",
+     "who": "chloe"
+    },
+    {
+     "id": "sting2",
+     "start": 724.421,
+     "end": 732.4,
+     "cap": "**Bao:** **完美！** (Wánměi — Perfect!) Tone Patrol approved! Now let's **骑自行车** to **东海岸公园** (East Coast Park) for satay and coconut water!",
+     "who": "bao"
+    }
+   ]
+  }
+ ],
+ "total": 733.6
+}

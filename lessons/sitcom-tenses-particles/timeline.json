@@ -1,0 +1,549 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Time & Aspect Particles in Mandarin",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 79.529,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.237,
+     "cap": "Room M4, Marina Cove School, Singapore. Rain clouds gather outside while Chloe reads her Mandarin weekly diary.",
+     "who": "narr"
+    },
+    {
+     "id": "diary",
+     "start": 8.537,
+     "end": 25.519,
+     "cap": "**Chloe:** Hear my diary! **昨天我很开心了，因为去年我常常去游泳了！** **昨天我没去了图书馆，也不有零花钱！** **弟弟是在看电视了！** **明天天气打算下雨，下个星期快要考试了！**",
+     "who": "chloe"
+    },
+    {
+     "id": "tone",
+     "start": 25.819,
+     "end": 32.389,
+     "cap": "**Tone:** Hold it! You stamped **了** (le) on static **很开心** and past habit **常常**, AND shoved **是** and **了** into **在看电视**!",
+     "who": "tone"
+    },
+    {
+     "id": "brush",
+     "start": 32.689,
+     "end": 39.303,
+     "cap": "**Brush:** Worse! You wrote **没去了** — mixing **没** (méi) with **了** (le) — AND invented **不有**, banned across all Mandarin!",
+     "who": "brush"
+    },
+    {
+     "id": "bao",
+     "start": 39.603,
+     "end": 45.853,
+     "cap": "**Bao:** Plus clouds cannot **打算** (plan) to rain over Singapore — and check **快要…了** right after **下个星期**!",
+     "who": "bao"
+    },
+    {
+     "id": "laoshi",
+     "start": 46.153,
+     "end": 60.596,
+     "cap": "**Lǎoshī Lin:** Good news, Chloe: Mandarin verbs NEVER **conjugate** (change endings)! **吃** (chī) stays **吃** for eat, ate, eaten, and eating. Instead, Mandarin snaps **time words** and **aspect particles** around the verb, and splits negation between **不** and **没**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "roadmap",
+     "start": 60.896,
+     "end": 72.075,
+     "cap": "**Chloe:** Five steps to rescue my diary: completed and new-state **了**, life-experience **过**, live-camera **正在…呢**, four future markers, and the **不** vs **没** showdown!",
+     "who": "chloe"
+    },
+    {
+     "id": "title",
+     "start": 72.375,
+     "end": 77.729,
+     "cap": "**TONE PATROL** — Episode 12: Time & Aspect Particles in Mandarin.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "le",
+   "title": "Completed action & new state: 了",
+   "short": "Particle 了",
+   "card": true,
+   "start": 79.529,
+   "end": 189.737,
+   "lines": [
+    {
+     "id": "aspect",
+     "start": 81.329,
+     "end": 91.825,
+     "cap": "**Lǎoshī Lin:** **了** (le) is NOT past tense — it is an **aspect particle**! **Tense** asks when on the calendar (**昨天**, **明天**), while **aspect** shows whether one event finished or flipped into a new state!",
+     "who": "laoshi"
+    },
+    {
+     "id": "job1",
+     "start": 92.125,
+     "end": 108.381,
+     "cap": "**Brush:** **Job 1: Completed Action (Verb + 了)**! Slot **了** after the verb and before a **quantified object** (number + **classifier**, Mandarin's counting word + noun): **妈妈昨天买了三斤苹果。** **弟弟吃了八个小笼包。** **我吃了两碗米饭。**",
+     "who": "brush"
+    },
+    {
+     "id": "job2",
+     "start": 108.681,
+     "end": 121.204,
+     "cap": "**Bao:** **Job 2: Change of State (Sentence-final 了)**! Announce a fresh flip: **外面下雨了！** (Started raining!), **我饿了！** (Hungry now!), **我渴了！**, **十点半了！** Compare static **昨天天气很热** with **天热了** (turned hot)!",
+     "who": "bao"
+    },
+    {
+     "id": "already",
+     "start": 121.504,
+     "end": 136.224,
+     "cap": "**Tone:** **已经 … 了** means 'already': **我已经吃晚饭了。** **我已经做完作业了。** Ask **…了吗？** or **…了没有？** — like Singapore's hawker greeting **你吃饱了吗？** Reply **吃饱了！** or **还没吃呢！** (zero **了** with **还没**!).",
+     "who": "tone"
+    },
+    {
+     "id": "nozone1",
+     "start": 136.524,
+     "end": 150.455,
+     "cap": "**Brush:** Guard the **4 NO-了 Zones**! Never add **了** to **(1) habits**, even in the past: **我每天七点起床**, **去年我常常打篮球**, **去年常常游泳**; or **(2) 很 / 非常 + adjectives**: **昨天我很开心**, **昨天天气很热**!",
+     "who": "brush"
+    },
+    {
+     "id": "nozone2",
+     "start": 150.755,
+     "end": 163.555,
+     "cap": "**Lǎoshī Lin:** Zones 3 and 4: zero **了** on **(3) state verbs** like **是**, **有**, **在**, **喜欢**, **觉得**, **希望** (**昨天是星期一**, NEVER **是了**), or **(4) negative past with 没**: **我昨天没看电视** — NEVER **没看了**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "worked",
+     "start": 163.855,
+     "end": 177.295,
+     "cap": "**Chloe:** Worked examples with the **Quantity Magnet**: 'This morning I drank two cups of milk' → **我今天早上喝了两杯牛奶。** And 'Mum bought three shirts yesterday' → **妈妈昨天买了三件衬衫。**",
+     "who": "chloe"
+    },
+    {
+     "id": "futureproof",
+     "start": 177.595,
+     "end": 188.837,
+     "cap": "**Tone:** Proof **了** is NOT past tense? It works in the **future**! **我明天吃了早饭就去学校。** (Tomorrow, right after eating breakfast, I'll go to school.) **了** marks completion — even tomorrow!",
+     "who": "tone"
+    }
+   ]
+  },
+  {
+   "id": "guo",
+   "title": "Life experience: Verb + 过",
+   "short": "Experience 过",
+   "card": true,
+   "start": 189.737,
+   "end": 287.635,
+   "lines": [
+    {
+     "id": "mystery",
+     "start": 191.537,
+     "end": 204.359,
+     "cap": "**Chloe:** Uncle Chen puzzle! Sentence A: **陈叔叔去了北京。** Sentence B: **陈叔叔去过北京。** In only ONE could Uncle Chen still be sitting in a Beijing hotel right now — which one?",
+     "who": "chloe"
+    },
+    {
+     "id": "bridge",
+     "start": 204.659,
+     "end": 217.075,
+     "cap": "**Lǎoshī Lin:** Sentence A (**去了北京**) — **了** only ticks off his trip, so he may still be there! Full verb **过** (guò) means 'cross a bridge'. After a verb, **去过** (qù guo) is a closed **life-experience passport stamp** — he went AND came back!",
+     "who": "laoshi"
+    },
+    {
+     "id": "patterns",
+     "start": 217.375,
+     "end": 229.023,
+     "cap": "**Bao:** Hear 'ever' or 'before' (**以前** yǐqián)? Use **Verb + 过**! **我以前去过长城。** **我以前吃过北京烤鸭。** Ask with **吗** or **没有**: **你吃过北京烤鸭吗？** **我都吃过，可是还没尝过四川火锅！**",
+     "who": "bao"
+    },
+    {
+     "id": "freq",
+     "start": 229.323,
+     "end": 242.976,
+     "cap": "**Tone:** Place frequency counts (**一次**, **两次**) AFTER the place or object: **那部电影我看过两次。** **我去过北京两次。** Watch out: 'twice' is ALWAYS **两次** (liǎng cì), NEVER **二次** — **第二次** means 'the second time'!",
+     "who": "tone"
+    },
+    {
+     "id": "negkeep",
+     "start": 243.276,
+     "end": 259.425,
+     "cap": "**Brush:** Lock in this rule! **没** (méi) has the **water radical 氵** — water extinguishes **了**'s spark (**吃了 → 没吃**, DROP **了**!), while stone bridge **过** survives the water (**去过 → 没去过**, KEEP **过**!).",
+     "who": "brush"
+    },
+    {
+     "id": "snow",
+     "start": 259.725,
+     "end": 273.293,
+     "cap": "**Bao:** Compare **我没去北京** (didn't go that time) with **我没去过北京** (NEVER been!). Pair **从来没…过** (never once): **我没吃过榴莲。** **我以前从来没看过下雪，今年十二月我打算去哈尔滨看雪！**",
+     "who": "bao"
+    },
+    {
+     "id": "worked",
+     "start": 273.593,
+     "end": 286.735,
+     "cap": "**Chloe:** Worked examples! Q: **你去过上海吗？** A: **我没去过上海，但是我去过北京两次。** (Keep **过**; **两次** after **北京**!) And 'I have never seen snow' → **我没看过下雪。** (or **我从来没看过下雪！**)",
+     "who": "chloe"
+    }
+   ]
+  },
+  {
+   "id": "ongoing",
+   "title": "Right now: 正在 / 在 … (呢)",
+   "short": "Ongoing 正在",
+   "card": true,
+   "start": 287.635,
+   "end": 382.929,
+   "lines": [
+    {
+     "id": "twosai",
+     "start": 289.435,
+     "end": 302.853,
+     "cap": "**Lǎoshī Lin:** Compare **在** (zài) in two sentences! Before a **place** (**姐姐在图书馆看书**), **在** is a location **preposition** (linking word meaning 'at/in'). Directly before a **verb** (**姐姐在看书呢**), **在** marks **ongoing action** ('-ing right now')!",
+     "who": "laoshi"
+    },
+    {
+     "id": "frame",
+     "start": 303.153,
+     "end": 318.983,
+     "cap": "**Tone:** Film live with **Subject + 正在 / 在 + Verb + Object + (呢)**! **正** (precisely) + **在** (in) puts you inside the action: **弟弟正在做作业呢。** **妈妈在做晚饭呢。** **外面下雨呢！** Ten minutes after **下雨了！**, shout **外面正在下大雨呢！**",
+     "who": "tone"
+    },
+    {
+     "id": "merge",
+     "start": 319.283,
+     "end": 335.197,
+     "cap": "**Brush:** Ongoing action PLUS a place? Use **Double-在 Deduplication** — fuse **正在 + 在** into ONE **正在**: **姐姐正在图书馆看书呢！** **哥哥正在体育馆打篮球呢！** NEVER write **正在在图书馆**!",
+     "who": "brush"
+    },
+    {
+     "id": "shiban",
+     "start": 335.497,
+     "end": 347.465,
+     "cap": "**Tone:** Two red cards! NEVER translate English 'is / am' as **是** (**弟弟是在看电视** ✗ → **弟弟正在看电视呢** ✓)! And NEVER mix **正在** with completed **了** (**我正在吃饭了** ✗ / **妹妹正在唱歌了** ✗)!",
+     "who": "tone"
+    },
+    {
+     "id": "neg",
+     "start": 347.765,
+     "end": 358.88,
+     "cap": "**Bao:** Negate ongoing actions with **没(在) + Verb** — and **DROP 呢**! **我没在看电视，我在复习中文呢！** **弟弟没在睡觉。** (NEVER **不正在**!)",
+     "who": "bao"
+    },
+    {
+     "id": "worked",
+     "start": 359.18,
+     "end": 373.345,
+     "cap": "**Chloe:** Worked examples! 'Grandpa is drinking tea in the living room right now' → **爷爷正在客厅喝茶呢。** (ONE **正在**, ZERO **是**!) And 'Mum is cooking dinner right now' → **妈妈正在做晚饭呢。**",
+     "who": "chloe"
+    },
+    {
+     "id": "zhe",
+     "start": 373.645,
+     "end": 382.029,
+     "cap": "**Lǎoshī Lin:** Bonus contrast! **他正在穿衬衫呢** means putting on a shirt (active motion), while **他穿着一件白衬衫** uses **着** (zhe) for wearing a white shirt (steady state)!",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "future",
+   "title": "Future markers: 要, 会, 打算, 快要…了",
+   "short": "Future Markers",
+   "card": true,
+   "start": 382.929,
+   "end": 485.776,
+   "lines": [
+    {
+     "id": "clouds",
+     "start": 384.729,
+     "end": 398.532,
+     "cap": "**Bao:** Saying **明天天气打算下雨** ('weather plans to rain') is hilarious — clouds can't plan! Clear time words alone already show future (**我明天去乌节路**), and Mandarin picks its future marker by **who controls the future**!",
+     "who": "bao"
+    },
+    {
+     "id": "hui",
+     "start": 398.832,
+     "end": 412.997,
+     "cap": "**Tone:** **1. Prediction or Promise — 会** (huì)! Use **会** for forecasts and promises: **明天下午会下雨。** **今天晚上会下雨。** **我一定会来！** Negate with **不会**. Like skill **我会游泳**, **会** expresses potential!",
+     "who": "tone"
+    },
+    {
+     "id": "dasuan",
+     "start": 413.297,
+     "end": 428.721,
+     "cap": "**Lǎoshī Lin:** **2. Human Plan — 打算 / 准备** (dǎsuàn / zhǔnbèi): **暑假我打算去上海旅行。** **周末我打算去圣淘沙。** (Softer wish: **想去**.) **3. Scheduled — 要** (yào): **下个星期学校要开运动会。** **我明天要去看牙医。** Negate with **不去** — NOT toddler **不要去**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "imminent",
+     "start": 429.021,
+     "end": 444.019,
+     "cap": "**Brush:** **4. About to Happen Soon — 快要…了 / 快…了**! Use with NO specific time word in front: **快要放假了！** **电影快开始了！** Just like the Singapore MRT warning: **列车快到了，请站在黄线后面！**",
+     "who": "brush"
+    },
+    {
+     "id": "jiuyao",
+     "start": 444.319,
+     "end": 457.481,
+     "cap": "**Tone:** Spot a specific time (**下个星期**, **八点**, **还有五分钟**) before 'about to'? MUST switch to **就要…了** ('Just on schedule!'): **下个星期就要考试了！** **还有五分钟就要上课了！** Final **了** marks the new state arriving!",
+     "who": "tone"
+    },
+    {
+     "id": "scroll",
+     "start": 457.781,
+     "end": 471.093,
+     "cap": "**Bao:** Vertical **Calendar Scroll (上 → 下)**! Past sits above (**上个星期**, **上个月**); future sits below (**下个星期**, **下个月**). Days and years NEVER take **个**: **昨天 / 明天**, **去年 / 明年** — NEVER **上个年 / 下个年**!",
+     "who": "bao"
+    },
+    {
+     "id": "worked",
+     "start": 471.393,
+     "end": 484.876,
+     "cap": "**Chloe:** Three worked wins! Forecast → **会**: **天气预报说明天会是晴天。** Imminent (no time word) → **快要…了**: **快要放假了！** Plan → **打算**: **我下个星期打算学弹吉他。**",
+     "who": "chloe"
+    }
+   ]
+  },
+  {
+   "id": "buvsmei",
+   "title": "Negation showdown: 不 vs 没 / 没有",
+   "short": "不 vs 没",
+   "card": true,
+   "start": 485.776,
+   "end": 585.828,
+   "lines": [
+    {
+     "id": "four",
+     "start": 487.576,
+     "end": 501.891,
+     "cap": "**Lǎoshī Lin:** **不 vs 没 Showdown!** Three wrong, ONE right: **1. 我不有一个哥哥** ✗, **2. 我昨天不去图书馆** ✗, **3. 我昨天没去了图书馆** ✗, **4. 我昨天没去图书馆，明天也不去。** ✓ One master split solves all four!",
+     "who": "laoshi"
+    },
+    {
+     "id": "mei",
+     "start": 502.191,
+     "end": 519.791,
+     "cap": "**Brush:** **TEAM 没 / 没有** (objective reality up to now): **(1) 有** is 100% loyal — ALWAYS **没有**, even tomorrow (**我没有零花钱**, **明天没有课**, NEVER **不有**!), **(2) past actions** (**我昨天没看电视** — DROP **了**!), **(3) 过** experience (**我没去过哈尔滨** — KEEP **过**!), **(4) ongoing** (**弟弟没在睡觉**).",
+     "who": "brush"
+    },
+    {
+     "id": "bu",
+     "start": 520.091,
+     "end": 534.469,
+     "cap": "**Tone:** **TEAM 不** handles everything else! **(1) Habits**: **爸爸平时不喝奶茶**, **我不喝咖啡**. **(2) Future**: **明天我不去游泳** (NEVER **明天没去**!). **(3) Adjectives — EVEN PAST**: **今天不冷**, **昨天不冷**, **昨天不热**! **(4) 是 / 会 / 想 / 喜欢**: **我不是英国人**, **不会下雪**, **我以前不喜欢吃鱼**!",
+     "who": "tone"
+    },
+    {
+     "id": "conglai",
+     "start": 534.769,
+     "end": 545.543,
+     "cap": "**Bao:** Crisp pair! **从来不** (cónglái bù) = never by habit: **爸爸从来不喝可乐**, **从来不抽烟**. **从来没…过** (cónglái méi … guo) = never once experienced: **我从来没看过下雪！**",
+     "who": "bao"
+    },
+    {
+     "id": "sandhi",
+     "start": 545.843,
+     "end": 560.413,
+     "cap": "**Tone:** Bonus **tone sandhi** (automatic pitch glide in speech) for **不**! Normally 4th tone **bù** (**不吃**, **不喝**, **不冷**), EXCEPT before another **4th tone**, where **不** rises to 2nd tone **bú**: **不是** (bú shì), **不去** (bú qù), **不会** (bú huì), **不要** (búyào)!",
+     "who": "tone"
+    },
+    {
+     "id": "worked",
+     "start": 560.713,
+     "end": 575.263,
+     "cap": "**Chloe:** Worked showdown! 'Yesterday I didn't eat breakfast, and tomorrow I won't drink coffee' → **我昨天没吃早饭，明天我不喝咖啡。** And negate **小明昨天去了学校** → **小明昨天没去学校。** (DROP **了**!)",
+     "who": "chloe"
+    },
+    {
+     "id": "story",
+     "start": 575.563,
+     "end": 584.928,
+     "cap": "**Lǎoshī Lin:** Quick Think Deeper nuance: **我昨天没去派对** reports the fact ('didn't go'), while in a story **妈妈让我去，可是我不去** uses **不** for subjective refusal ('I refused to go')!",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 585.828,
+   "end": 670.607,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 587.628,
+     "end": 595.095,
+     "cap": "**Lǎoshī Lin:** Before the bell — four memory hooks and six IGCSE 0547 exam traps that protect easy marks!",
+     "who": "laoshi"
+    },
+    {
+     "id": "hooks",
+     "start": 595.395,
+     "end": 607.875,
+     "cap": "**Bao:** Four hooks: **(1)** Water **氵** in **没** puts out **了** (**没吃**), stone bridge **过** survives (**没去过**); **(2)** **没有** are best mates; **(3)** Calendar scroll **上 → 下** (**去年 / 明年** drop **个**); **(4)** Specific time needs **就** (**就要…了**)!",
+     "who": "bao"
+    },
+    {
+     "id": "t1",
+     "start": 608.175,
+     "end": 620.548,
+     "cap": "**Brush:** Trap 1: picking **没去了** or **没有买了** on grammar MCQs — examiners plant **没 + Verb + 了** on almost every paper! Delete **了**: **没去**, **没买**!",
+     "who": "brush"
+    },
+    {
+     "id": "t2",
+     "start": 620.848,
+     "end": 629.552,
+     "cap": "**Tone:** Trap 2: specific time before **快要…了** (**明天快要下雨了** ✗ / **下星期快要考试了** ✗) — use **明天会下雨** or **下个星期就要考试了**!",
+     "who": "tone"
+    },
+    {
+     "id": "t3",
+     "start": 629.852,
+     "end": 639.047,
+     "cap": "**Lǎoshī Lin:** Trap 3: **以前** word order! Never **以前睡觉我刷牙** — put **以前** AFTER the event: **睡觉以前我刷牙** ('before sleeping I brush my teeth'). Standalone **以前** = 'in the past'!",
+     "who": "laoshi"
+    },
+    {
+     "id": "t4",
+     "start": 639.347,
+     "end": 648.819,
+     "cap": "**Brush:** Trap 4: swapping **不** and **没**! Never **昨天我不看电影** (**昨天我没看电影** ✓), never **明天我没去** (**明天我不去** ✓), and NEVER **不有** (**明天没有空** ✓)!",
+     "who": "brush"
+    },
+    {
+     "id": "t5",
+     "start": 649.119,
+     "end": 658.313,
+     "cap": "**Tone:** Trap 5: adding **吗** to **…了没有？ / …过没有？** (**你吃饭了没有吗？** ✗), mixing **正在** with **了** (**妹妹正在唱歌了** ✗ → **正在唱歌呢** ✓), or inserting **是** (**是在看电视** ✗)!",
+     "who": "tone"
+    },
+    {
+     "id": "t6",
+     "start": 658.613,
+     "end": 669.707,
+     "cap": "**Chloe:** Trap 6: writing **二次** instead of **两次** (**去过两次** ✓; **第二次** = the second time), or **上个年 / 下个年** instead of **去年 / 明年**!",
+     "who": "chloe"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 670.607,
+   "end": 811.811,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 672.407,
+     "end": 677.889,
+     "cap": "**Chloe:** Five quick-fire questions! Say each Mandarin answer out loud before the ring finishes.",
+     "who": "chloe"
+    },
+    {
+     "id": "q1",
+     "start": 678.189,
+     "end": 686.317,
+     "cap": "**Lǎoshī Lin:** Question 1: Fix **昨天我很开心了，因为去年我常常去游泳了** — why must BOTH **了**s disappear?",
+     "who": "laoshi"
+    },
+    {
+     "id": "a1",
+     "start": 690.617,
+     "end": 697.529,
+     "cap": "**Lǎoshī Lin:** **昨天我很开心，因为去年我常常去游泳。** Both **很 + Adjective** and **past habits** (**常常**) sit in the **NO-了 Zone**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "q2",
+     "start": 697.829,
+     "end": 707.109,
+     "cap": "**Brush:** Question 2: Negate BOTH **我去过北京** and **我昨天去了图书馆** — which particle vanishes and which survives?",
+     "who": "brush"
+    },
+    {
+     "id": "a2",
+     "start": 711.409,
+     "end": 720.753,
+     "cap": "**Brush:** **我没去过北京** (KEEP **过** — stone bridge!) and **我昨天没去图书馆** (DROP **了** — water puts out **了**!)",
+     "who": "brush"
+    },
+    {
+     "id": "q3",
+     "start": 721.053,
+     "end": 727.667,
+     "cap": "**Tone:** Question 3: Say 'Older sister is reading in the library right now' — ZERO **是** and NO double **在**!",
+     "who": "tone"
+    },
+    {
+     "id": "a3",
+     "start": 731.967,
+     "end": 738.943,
+     "cap": "**Tone:** **姐姐正在图书馆看书呢。** (Jiějie zhèngzài túshūguǎn kàn shū ne.) One merged **正在**, zero **是**, warm **呢**!",
+     "who": "tone"
+    },
+    {
+     "id": "q4",
+     "start": 739.243,
+     "end": 745.707,
+     "cap": "**Bao:** Question 4: Fix BOTH future errors: **明天天气打算下雨** and **下个星期快要考试了**!",
+     "who": "bao"
+    },
+    {
+     "id": "a4",
+     "start": 750.007,
+     "end": 757.452,
+     "cap": "**Bao:** **明天会下雨** (**会** for weather forecasts!) and **下个星期就要考试了** (**就要…了** after a specific time!)",
+     "who": "bao"
+    },
+    {
+     "id": "q5",
+     "start": 757.752,
+     "end": 766.285,
+     "cap": "**Chloe:** Question 5: Pick **不** or **没** for ALL THREE: 'No time tomorrow', 'Yesterday wasn't hot', and 'Didn't watch TV yesterday'!",
+     "who": "chloe"
+    },
+    {
+     "id": "a5",
+     "start": 770.585,
+     "end": 779.097,
+     "cap": "**Lǎoshī Lin:** **明天我没有空** (**有** ALWAYS **没**!), **昨天不热** (adjectives ALWAYS **不**!), and **我昨天没看电视** (past action **没**, ZERO **了**!)",
+     "who": "laoshi"
+    },
+    {
+     "id": "outro",
+     "start": 779.397,
+     "end": 784.496,
+     "cap": "**Lǎoshī Lin:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and aspect particle drills.",
+     "who": "laoshi"
+    },
+    {
+     "id": "sting1",
+     "start": 784.796,
+     "end": 802.652,
+     "cap": "**Chloe:** Diary Version 2.0! **昨天我很开心，因为去年我常常去游泳。昨天我没去图书馆，也没有零花钱。弟弟正在看电视呢！明天会下雨，下个星期就要考试了！**",
+     "who": "chloe"
+    },
+    {
+     "id": "sting2",
+     "start": 802.952,
+     "end": 810.611,
+     "cap": "**Bao:** **完美！** (Wánměi — Perfect!) Listen — **下雨了！** (It started raining!) Who has **吃过** (chī guo) **小笼包**? Time for hot dumplings!",
+     "who": "bao"
+    }
+   ]
+  }
+ ],
+ "total": 811.811
+}

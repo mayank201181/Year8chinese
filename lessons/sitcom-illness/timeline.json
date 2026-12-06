@@ -1,0 +1,570 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Illness, Body & Seeing the Doctor",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 69.119,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.816,
+     "cap": "Room M4, Marina Cove School, Singapore. After stepping from 32°C Orchard Road heat into an 18°C mall, Chloe is testing her Mandarin sick-leave note.",
+     "who": "narr"
+    },
+    {
+     "id": "text",
+     "start": 10.116,
+     "end": 22.553,
+     "cap": "**Chloe:** Hear my draft! **老师王，你好！我有感冒，也有发烧，我头疼有点儿！我拿药一天三次，医生说我应该喝水多，明天好了不得吃药！**",
+     "who": "chloe"
+    },
+    {
+     "id": "tone",
+     "start": 22.853,
+     "end": 31.152,
+     "cap": "**Tone:** My headphones froze! **老师王** backwards, casual **你好** for a teacher, AND smuggling English 'have' (**有**) into symptoms!",
+     "who": "tone"
+    },
+    {
+     "id": "brush",
+     "start": 31.452,
+     "end": 38.791,
+     "cap": "**Brush:** Worse! You parked **有点儿** and **多** at the end, said **拿药** (collecting pills) instead of **吃药**, AND negated **得** as **不得**!",
+     "who": "brush"
+    },
+    {
+     "id": "bao",
+     "start": 39.091,
+     "end": 43.101,
+     "cap": "**Bao:** Even the clinic auntie would hand you **温水** (wēnshuǐ, warm water) and wonder what hit your grammar!",
+     "who": "bao"
+    },
+    {
+     "id": "laoshi",
+     "start": 43.401,
+     "end": 53.065,
+     "cap": "**Lǎoshī Lin:** Deep breath, Chloe! From a Singapore GP clinic (**诊所**) to your IGCSE 0547 health roleplay, Mandarin health grammar is wonderfully logical.",
+     "who": "laoshi"
+    },
+    {
+     "id": "roadmap",
+     "start": 53.365,
+     "end": 62.027,
+     "cap": "**Chloe:** Five steps to cure it: body parts, symptoms without **有**, visiting the clinic, advice with **应该** and **得** (děi), and a polite **请假条**!",
+     "who": "chloe"
+    },
+    {
+     "id": "title",
+     "start": 62.327,
+     "end": 67.319,
+     "cap": "**TONE PATROL** — Episode 5: Illness, Body & Seeing the Doctor.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "title": "Parts of the body: 身体部位",
+   "short": "Body Parts",
+   "card": true,
+   "start": 69.119,
+   "end": 160.319,
+   "lines": [
+    {
+     "id": "flesh",
+     "start": 70.919,
+     "end": 82.481,
+     "cap": "**Lǎoshī Lin:** Look at **脸** (liǎn, face), **脖子** (bózi, neck), **肚子** (dùzi, tummy), **腿** (tuǐ, leg), and **脚** (jiǎo, foot) — every one hides **月** on the left! Not the moon: it is compressed **肉** (ròu, flesh), a **radical** (meaning clue) for body parts!",
+     "who": "laoshi"
+    },
+    {
+     "id": "head",
+     "start": 82.781,
+     "end": 93.448,
+     "cap": "**Bao:** Scan **身体** (shēntǐ, body/health) top-down! **头** (tóu, head), **头发** (hair), **眼睛** (yǎnjing, eyes — **目** radical), **耳朵** (ears), **鼻子** (nose), **嘴 / 嘴巴** (mouth — **口** radical), **牙 / 牙齿** (teeth), and **嗓子 / 喉咙** (sǎngzi / hóulóng, throat — Singapore loves **喉咙**!).",
+     "who": "bao"
+    },
+    {
+     "id": "limbs",
+     "start": 93.748,
+     "end": 101.577,
+     "cap": "**Chloe:** Moving down torso and limbs: **脖子** (neck), **肩膀** (shoulder), **背** (back), **手** (shǒu, hand), **手臂** (arm), **手指** (finger), **肚子** (tummy), **胃** (stomach organ), **腿** (tuǐ, leg), **膝盖** (knee), and **脚** (jiǎo, foot)!",
+     "who": "chloe"
+    },
+    {
+     "id": "neutral",
+     "start": 101.877,
+     "end": 111.691,
+     "cap": "**Tone:** Ear check! Many body nouns end in a **neutral tone** — a light, unstressed second syllable: **头发** (tóufa), **眼睛** (yǎnjing), **耳朵** (ěrduo), **鼻子** (bízi), **嘴巴** (zuǐba), **嗓子** (sǎngzi), and **肚子** (dùzi)!",
+     "who": "tone"
+    },
+    {
+     "id": "measure",
+     "start": 111.991,
+     "end": 125.559,
+     "cap": "**Brush:** Match each **measure word** (counting word before a noun): **双** for pairs (**一双眼睛 / 手 / 脚**), **只** for one (**一只手 / 耳朵**), **张** for face or mouth (**一张脸 / 嘴**), **颗** for a tooth (**一颗牙**), and **条** for legs (**两条腿** — ALWAYS **两**, never **二**)!",
+     "who": "brush"
+    },
+    {
+     "id": "features",
+     "start": 125.859,
+     "end": 137.272,
+     "cap": "**Lǎoshī Lin:** Describe features with a **Topic-Comment** sentence — state the topic, then describe it, ZERO **是** before adjectives! **妹妹的眼睛很大，头发很长。** (My little sister's eyes are big and her hair is long.)",
+     "who": "laoshi"
+    },
+    {
+     "id": "worked",
+     "start": 137.572,
+     "end": 149.604,
+     "cap": "**Chloe:** Worked example: 'My puppy has two big ears and four short legs.' Use **两 + 只** for ears and **条** for legs, joined by **和**: **我的小狗有两只大耳朵和四条短腿。** And 'two legs'? **两条腿** (liǎng tiáo tuǐ)!",
+     "who": "chloe"
+    },
+    {
+     "id": "xray",
+     "start": 149.904,
+     "end": 159.419,
+     "cap": "**Bao:** Reading X-ray! Roughly 80% of characters pair a meaning **radical** with a sound clue — spot **月** (flesh), **目** (eye), or **口** (mouth) to decode new medical words on sight!",
+     "who": "bao"
+    }
+   ]
+  },
+  {
+   "id": "symptoms",
+   "title": "Symptoms & illnesses: 头疼, 发烧, 感冒",
+   "short": "Symptoms",
+   "card": true,
+   "start": 160.319,
+   "end": 244.287,
+   "lines": [
+    {
+     "id": "ask",
+     "start": 162.119,
+     "end": 168.22,
+     "cap": "**Lǎoshī Lin:** When someone looks pale (**脸色不好** liǎnsè bù hǎo), ask **你怎么了？** (Nǐ zěnme le? — What's wrong?) or the doctor's polite **你哪里不舒服？** (Nǐ nǎlǐ bù shūfu? — Where do you feel unwell?).",
+     "who": "laoshi"
+    },
+    {
+     "id": "noyou",
+     "start": 168.52,
+     "end": 179.507,
+     "cap": "**Tone:** Drop English 'have a...'! Never say **我有头疼和有发烧**! Mandarin symptoms act directly as **verbs** ('I head-ache', 'I emit-heat') — say **我头疼，也发烧了。** (Wǒ tóuténg, yě fāshāo le.) ZERO **有**!",
+     "who": "tone"
+    },
+    {
+     "id": "ache",
+     "start": 179.807,
+     "end": 190.196,
+     "cap": "**Brush:** Pattern 1 for aches: **Subject + Body Part + (很 / 有点儿) + 疼 / 痛**! Body part first, then **疼** (téng) or **痛** (tòng): **我头疼**, **我肚子很疼**, **我嗓子有点儿疼** (Singapore **喉咙痛**), and **弟弟牙疼**!",
+     "who": "brush"
+    },
+    {
+     "id": "youdianr",
+     "start": 190.496,
+     "end": 200.395,
+     "cap": "**Lǎoshī Lin:** Watch **有点儿** (yǒudiǎnr, a little — for slightly unwelcome states)! It ALWAYS sits **BEFORE** the verb or adjective: **有点儿头疼**, **有点儿累**, **有点儿不舒服** — NEVER **我头疼有点儿**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "verbs",
+     "start": 200.695,
+     "end": 212.556,
+     "cap": "**Bao:** Pattern 2 — illness verbs plus **了** (new state, NO **有**!): **生病** (**我生病了，今天不能上学**), **感冒** (**空调太冷，我感冒了**), **发烧** (**他发烧三十八度五** — 38.5°C!), **咳嗽** (cough), **流鼻涕** (runny nose), and **打喷嚏** (sneeze)!",
+     "who": "bao"
+    },
+    {
+     "id": "allergy",
+     "start": 212.856,
+     "end": 220.792,
+     "cap": "**Chloe:** Allergy frame: **A + 对 + B + 过敏** (duì … guòmǐn, allergic to…)! **我对海鲜过敏。** (I'm allergic to seafood.) **我对花生过敏。** (I'm allergic to peanuts.)",
+     "who": "chloe"
+    },
+    {
+     "id": "radical",
+     "start": 221.092,
+     "end": 231.801,
+     "cap": "**Brush:** Radical spotlight! **疒** (bìngzìtóu, sickness radical) wraps **病** (illness), **疼** (ache), and **痛** (pain) — a sick person on a sideways bed with sweat drops, so never confuse **疼** with **冬** (winter) or **冷** (cold)!",
+     "who": "brush"
+    },
+    {
+     "id": "worked",
+     "start": 232.101,
+     "end": 243.387,
+     "cap": "**Lǎoshī Lin:** Worked example: 'Xiaoming caught a cold; he has a fever and a sore throat.' Drop **有**, link with **还**: **小明感冒了，他发烧，还嗓子疼。** And 'I have a tummy ache'? **我肚子疼。**",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "clinic",
+   "title": "Seeing the doctor: 看医生, 吃药, 打针",
+   "short": "At the Clinic",
+   "card": true,
+   "start": 244.287,
+   "end": 348.329,
+   "lines": [
+    {
+     "id": "chiyao",
+     "start": 246.087,
+     "end": 256.263,
+     "cap": "**Chloe:** Dictionary trap! **拿药** (ná yào) only means collecting your bag from the pharmacy counter! Swallowing pills is **吃药** (chī yào — literally 'eat medicine'), or **喝中药** (hē zhōngyào) for liquid herbal medicine!",
+     "who": "chloe"
+    },
+    {
+     "id": "singapore",
+     "start": 256.563,
+     "end": 268.957,
+     "cap": "**Bao:** In Singapore, visit a neighbourhood GP clinic (**诊所** zhěnsuǒ) for an official **MC** (**病假单** bìngjiàdān); in China families often visit a **医院** (yīyuàn, hospital) — or Chinatown's TCM halls (**中药行**) checking pulse (**把脉**), tongue (**看舌头**), and heatiness (**上火**)!",
+     "who": "bao"
+    },
+    {
+     "id": "chain",
+     "start": 269.257,
+     "end": 285.513,
+     "cap": "**Lǎoshī Lin:** Chain clinic steps with **先…然后…最后…**: **1. 去看医生 / 去看病** (surname first: **王医生**, **陈护士**!), **2. 护士量体温** (takes temperature — 2nd tone **liáng**!), **3. 医生检查嗓子** (examines), **4. 打针** (injection) **或者开药** (prescribe), **5. 吃药休息**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "roleplay",
+     "start": 285.813,
+     "end": 299.893,
+     "cap": "**Chloe:** Watch our clinic roleplay! Keep **Golden STPV order** (**Subject + Time + Place + Verb**): **我今天早上在诊所看病** (or **妈妈今天上午带我去医院看病**). And masks ALWAYS take **戴口罩** (dài kǒuzhào — NEVER **穿口罩**)!",
+     "who": "chloe"
+    },
+    {
+     "id": "hooks",
+     "start": 300.193,
+     "end": 310.263,
+     "cap": "**Brush:** Two character hooks! **休** (xiū) in **休息** (rest) shows a person (**亻**) leaning against a tree (**木**)! And **药** (yào, medicine) wears the grass crown (**艹**) over **约** — herbal medicine!",
+     "who": "brush"
+    },
+    {
+     "id": "label",
+     "start": 310.563,
+     "end": 324.621,
+     "cap": "**Tone:** Read a **prescription card** (**吃药说明**)! Time goes before the verb (**饭后吃药** after meals, **饭前吃** before meals, **用温水吃药** with warm water), and dosage zooms **big to small**: **一天三次，一次两片** (ALWAYS **两片**, never **二片**)!",
+     "who": "tone"
+    },
+    {
+     "id": "mathstrap",
+     "start": 324.921,
+     "end": 335.609,
+     "cap": "**Lǎoshī Lin:** IGCSE maths trap! If a label says **一天三次，一次两片**, how many tablets in ONE full day? **3 × 2 = 6** tablets (**六片药**) — NOT 2 and NOT 3! Check per dose (**一次几片**) vs per day (**一天一共几片**)!",
+     "who": "laoshi"
+    },
+    {
+     "id": "worked",
+     "start": 335.909,
+     "end": 347.429,
+     "cap": "**Chloe:** Worked label: 'Take this medicine after meals, twice a day, one tablet each time.' Time first, **两** before **次**, and flat-pill classifier **片**: **这种药饭后吃，一天两次，一次一片。**",
+     "who": "chloe"
+    }
+   ]
+  },
+  {
+   "id": "advice",
+   "title": "Health advice: 应该, 得 (děi), 多喝水, 别…",
+   "short": "Health Advice",
+   "card": true,
+   "start": 348.329,
+   "end": 442.196,
+   "lines": [
+    {
+     "id": "deifaces",
+     "start": 350.129,
+     "end": 363.228,
+     "cap": "**Tone:** Meet the **3 faces of 得**! After a verb: neutral **de** for degree (**打得好**). In **得到** (**dé**): obtain. Right **BEFORE a verb**: 3rd tone **děi**, meaning **must / have to**: **你发烧了，今天得在家休息！** and **我得吃药了。**",
+     "who": "tone"
+    },
+    {
+     "id": "deineg",
+     "start": 363.528,
+     "end": 375.112,
+     "cap": "**Brush:** Never negate **得** (děi) as **不得** — **不得** is formal legal language meaning 'strictly prohibited'! For 'don't have to', ALWAYS use **不用** (búyòng) or **不必** (búbì): **你好了，今天不用吃药。**",
+     "who": "brush"
+    },
+    {
+     "id": "modals",
+     "start": 375.412,
+     "end": 385.097,
+     "cap": "**Lǎoshī Lin:** Pair **得** (děi) with two positive **modal verbs** (helper verbs placed before an action): **应该** (yīnggāi, should — **你应该早点儿睡觉**, negative **不应该**) and **要** (yào, need to — **去诊所要戴口罩**)!",
+     "who": "laoshi"
+    },
+    {
+     "id": "duoshao",
+     "start": 385.397,
+     "end": 396.96,
+     "cap": "**Bao:** Secret weapon of Chinese health advice: **多 + Verb** (more) and **少 + Verb** (less)! Modifiers precede the verb in Mandarin, so **多** and **少** sit **BEFORE** the verb — NEVER **喝水多** or **休息多**!",
+     "who": "bao"
+    },
+    {
+     "id": "warmwater",
+     "start": 397.26,
+     "end": 408.247,
+     "cap": "**Bao:** Number-one caring phrase across Chinese and Singaporean homes: **多喝温水** (duō hē wēnshuǐ — drink more warm water)! Plus **多休息** (rest more), **多吃蔬菜和水果** (more veg and fruit), **少吃糖 / 快餐** (fewer sweets / fast food), and **少玩手机**!",
+     "who": "bao"
+    },
+    {
+     "id": "donts",
+     "start": 408.547,
+     "end": 421.432,
+     "cap": "**Chloe:** Negative warnings sit straight before the verb: friendly **别** (bié), firmer **不要** (búyào), or **不应该** (shouldn't)! **你嗓子疼，别喝冰水！** **发烧的时候不要去踢足球。** **生病的时候不应该熬夜。**",
+     "who": "chloe"
+    },
+    {
+     "id": "contrast",
+     "start": 421.732,
+     "end": 431.908,
+     "cap": "**Tone:** Feel the contrast! **你不用吃药** = 'You don't need to take medicine' (relief — you're recovered!). **你别吃药** = 'Don't take that medicine!' (urgent warning!). One word flips the whole scene!",
+     "who": "tone"
+    },
+    {
+     "id": "worked",
+     "start": 432.208,
+     "end": 441.296,
+     "cap": "**Lǎoshī Lin:** Worked advice for Meimei's sore throat and cough: **你嗓子疼，还咳嗽，应该多喝水，别喝冰可乐。** And 'You should rest more'? **你应该多休息。** (**多** right before **休息**!)",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "note",
+   "title": "Writing a sick-leave note: 请假条",
+   "short": "Sick-Leave Note",
+   "card": true,
+   "start": 442.196,
+   "end": 526.035,
+   "lines": [
+    {
+     "id": "nin",
+     "start": 443.996,
+     "end": 457.5,
+     "cap": "**Lǎoshī Lin:** For an 80–130 character IGCSE **请假条** (qǐngjiàtiáo, sick-leave note), hit 4 parts! Part 1 — **Salutation**: respectful **您** (nín — **你** + heart **心**!) and surname first: **尊敬的王老师，您好！** Never **老师王**!",
+     "who": "laoshi"
+    },
+    {
+     "id": "part2",
+     "start": 457.8,
+     "end": 473.715,
+     "cap": "**Chloe:** Part 2 — **Symptoms & Cause** using **paired connectors** (two-part links like **因为…所以…** and **不但…而且…**): **因为昨天晚上我突然发烧三十八度五，而且一直咳嗽、嗓子疼，所以我今天不能来学校上课。**",
+     "who": "chloe"
+    },
+    {
+     "id": "part3",
+     "start": 474.015,
+     "end": 485.172,
+     "cap": "**Bao:** Part 3 — **Clinic Visit & Advice**: **今天早上妈妈带我去家附近的诊所看医生。医生给我开了感冒药，说我得在家多喝温水、好好休息两天。**",
+     "who": "bao"
+    },
+    {
+     "id": "part4",
+     "start": 485.472,
+     "end": 498.421,
+     "cap": "**Brush:** Part 4 — **Leave Request & Sign-off** with **向 + Person + 请假** (always **两天**, never **二天**!): **我想向您请两天病假。谢谢您的理解！** Close: **祝好！ / 您的学生：小明 / 十一月十七日**.",
+     "who": "brush"
+    },
+    {
+     "id": "pasttrap",
+     "start": 498.721,
+     "end": 506.423,
+     "cap": "**Brush:** Past-tense guard! **没** (méi) NEVER teams up with completed-action **了**! Write **我昨天没去学校** — NEVER **我昨天没去了学校**!",
+     "who": "brush"
+    },
+    {
+     "id": "reply",
+     "start": 506.723,
+     "end": 515.427,
+     "cap": "**Bao:** Replying to a sick friend? Send warmth: **听到你生病了，我很难过。你要按时吃药，好好休息！祝你早日康复！** (Zhù nǐ zǎorì kāngfù! — Get well soon!)",
+     "who": "bao"
+    },
+    {
+     "id": "upgrade",
+     "start": 515.727,
+     "end": 525.135,
+     "cap": "**Lǎoshī Lin:** Worked top-grade upgrade to Teacher Li: **李老师，您好！因为我今天感冒了，头很疼，所以我不能去学校上课，想向您请一天病假。**",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 526.035,
+   "end": 598.952,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 527.835,
+     "end": 532.869,
+     "cap": "**Lǎoshī Lin:** Before the bell — four visual memory hooks and six classic exam traps to protect your marks!",
+     "who": "laoshi"
+    },
+    {
+     "id": "hooks",
+     "start": 533.169,
+     "end": 543.452,
+     "cap": "**Bao:** Four hooks: **月** on body words is **肉** (flesh); **疒** in **病 / 疼 / 痛** is a sideways sickbed; **休** is a person by a tree and **药** wears a grass crown; and **得** before a verb is **děi** ('must')!",
+     "who": "bao"
+    },
+    {
+     "id": "t1",
+     "start": 543.752,
+     "end": 552.221,
+     "cap": "**Tone:** Trap 1: adding **有** before symptoms (**我有感冒 / 发烧** ✗) or putting **有点儿** at the end (**头疼有点儿** ✗) — drop **有**, put **有点儿** BEFORE: **我感冒了，有点儿头疼**!",
+     "who": "tone"
+    },
+    {
+     "id": "t2",
+     "start": 552.521,
+     "end": 560.244,
+     "cap": "**Brush:** Trap 2: saying **拿药** for swallowing pills, or **穿口罩** for a face mask — ALWAYS **吃药** (chī yào) and **戴口罩** (dài kǒuzhào)!",
+     "who": "brush"
+    },
+    {
+     "id": "t3",
+     "start": 560.544,
+     "end": 570.4,
+     "cap": "**Bao:** Trap 3: dosage maths and **二** vs **两**! **一天三次，一次两片** = **6 tablets** (**六片药**, 3 × 2 = 6), and ALWAYS **两片 / 两天**, never **二片 / 二天**!",
+     "who": "bao"
+    },
+    {
+     "id": "t4",
+     "start": 570.7,
+     "end": 579.191,
+     "cap": "**Tone:** Trap 4: parking **多 / 少** at the end (**喝水多 / 休息多** ✗) or negating **得** as **不得** — ALWAYS **多喝水，多休息**, and negate **得** with **不用**!",
+     "who": "tone"
+    },
+    {
+     "id": "t5",
+     "start": 579.491,
+     "end": 589.24,
+     "cap": "**Chloe:** Trap 5: using **你** or **老师王** in a **请假条**, or confusing **医院** (hospital), **医生** (doctor), and **医药** (medicine) — always write **王老师，您好！**",
+     "who": "chloe"
+    },
+    {
+     "id": "t6",
+     "start": 589.54,
+     "end": 598.052,
+     "cap": "**Lǎoshī Lin:** Trap 6: scrambling STPV (**我看病在诊所今天早上** ✗) or keeping **了** after **没** (**没去了学校** ✗) — write **我今天早上在诊所看病** and **我昨天没去学校**!",
+     "who": "laoshi"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 598.952,
+   "end": 719.655,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 600.752,
+     "end": 606.192,
+     "cap": "**Chloe:** Five quick-fire questions! Say each Mandarin answer out loud before the ring finishes.",
+     "who": "chloe"
+    },
+    {
+     "id": "q1",
+     "start": 606.492,
+     "end": 611.569,
+     "cap": "**Lǎoshī Lin:** Question 1: Why does **月** appear on **肚子** and **腿** — and how do you say 'two legs'?",
+     "who": "laoshi"
+    },
+    {
+     "id": "a1",
+     "start": 615.869,
+     "end": 621.117,
+     "cap": "**Lǎoshī Lin:** **月** comes from **肉** (flesh!), and 'two legs' is **两条腿** (liǎng tiáo tuǐ — **两** + **条**)!",
+     "who": "laoshi"
+    },
+    {
+     "id": "q2",
+     "start": 621.417,
+     "end": 626.559,
+     "cap": "**Tone:** Question 2: Translate 'I caught a cold and I have a tummy ache' — without the **有** trap!",
+     "who": "tone"
+    },
+    {
+     "id": "a2",
+     "start": 630.859,
+     "end": 636.427,
+     "cap": "**Tone:** **我感冒了，肚子疼。** (Wǒ gǎnmào le, dùzi téng.) Verbs directly, **疼** after **肚子** — ZERO **有**!",
+     "who": "tone"
+    },
+    {
+     "id": "q3",
+     "start": 636.727,
+     "end": 645.132,
+     "cap": "**Bao:** Question 3: A label says **饭后吃药，一天三次，一次两片**. When do you take it, and how many tablets per day?",
+     "who": "bao"
+    },
+    {
+     "id": "a3",
+     "start": 649.432,
+     "end": 655.32,
+     "cap": "**Bao:** After meals (**饭后**), and **3 × 2 = 6** tablets (**六片药**) per day — using **吃药**!",
+     "who": "bao"
+    },
+    {
+     "id": "q4",
+     "start": 655.62,
+     "end": 662.916,
+     "cap": "**Brush:** Question 4: Fix **你应该喝水多，今天不得吃药** ('should drink more water; don't have to take medicine')!",
+     "who": "brush"
+    },
+    {
+     "id": "a4",
+     "start": 667.216,
+     "end": 674.341,
+     "cap": "**Brush:** **你应该多喝水，今天不用吃药。** (**多** BEFORE **喝**, and **不用** negates **得** děi!)",
+     "who": "brush"
+    },
+    {
+     "id": "q5",
+     "start": 674.641,
+     "end": 680.785,
+     "cap": "**Chloe:** Question 5: Politely ask Teacher Wang for two days' sick leave, and wish a friend 'Get well soon!'",
+     "who": "chloe"
+    },
+    {
+     "id": "a5",
+     "start": 685.085,
+     "end": 691.229,
+     "cap": "**Lǎoshī Lin:** **王老师，您好！我想向您请两天病假。** — and for a friend: **祝你早日康复！** (Zhù nǐ zǎorì kāngfù!)",
+     "who": "laoshi"
+    },
+    {
+     "id": "outro",
+     "start": 691.529,
+     "end": 696.436,
+     "cap": "**Lǎoshī Lin:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and clinic roleplay drills.",
+     "who": "laoshi"
+    },
+    {
+     "id": "sting1",
+     "start": 696.736,
+     "end": 710.283,
+     "cap": "**Chloe:** Hold on — Version 2.0 sick note! **王老师，您好！因为我感冒了，发烧，有点儿头疼，所以我今天不能上课，想向您请一天病假。我按时吃药，也多喝温水！**",
+     "who": "chloe"
+    },
+    {
+     "id": "sting2",
+     "start": 710.583,
+     "end": 718.455,
+     "cap": "**Bao:** **早日康复！** (Zǎorì kāngfù — Get well soon!) Stamped approved! Now sip your **温水** — and pack a jacket for the 18°C Orchard Road mall!",
+     "who": "bao"
+    }
+   ]
+  }
+ ],
+ "total": 719.655
+}
