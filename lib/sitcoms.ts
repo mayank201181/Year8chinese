@@ -8,6 +8,7 @@ export interface SitcomInfo {
   dek: string;
   minutes: number;
   chapters: number;
+  youtubeId?: string;
 }
 
 export const SITCOMS: Record<string, SitcomInfo> = {
@@ -17,7 +18,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Self-Introduction & Routine",
     "dek": "Chloe smuggles English word order into Room M4, so Lǎoshī Lin, Tone, Brush, and Bao rebuild Mandarin greetings, family classifiers, clock times, daily routines, and a fluent self-introduction — eight scenes.",
     "minutes": 12,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "6NwJIVFq-7Y"
   },
   "time-measure-words": {
     "href": "/lessons/sitcom-time-measure-words.html",
@@ -25,7 +27,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Two Trousers Too Many",
     "dek": "Chloe plans a shopping trip on Sunday the seventh to buy a pair of trousers, Brush stages a classifier rescue, and Room M4 unlocks big-to-small dates, the 二 (èr) vs 两 (liǎng) rule, visual measure words, and duration syntax — eight scenes.",
     "minutes": 11,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "-sUx_zzMb0o"
   },
   "weather": {
     "href": "/lessons/sitcom-weather.html",
@@ -33,7 +36,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Weather & Forecasts",
     "dek": "Chloe launches Weather Studio M4 and crashes into illegal 是, upside-down 比 comparisons, and misbehaving umbrellas, so Lǎoshī Lin, Tone, Brush, and Bao rebuild Mandarin weather families, sub-zero temperatures, multi-day forecasts, knock-on plans, and four-city world bulletins — eight scenes.",
     "minutes": 12,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "BH1w9BW-M-U"
   },
   "seasons": {
     "href": "/lessons/sitcom-seasons.html",
@@ -41,7 +45,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Four Seasons & Clothing",
     "dek": "Chloe packs a chaotic suitcase for Beijing and crashes into illegal 很 with 比, swapped 穿 and 戴, and 一双裤子, so Lǎoshī Lin, Tone, Brush, and Bao unlock all four seasons, Singapore-versus-Beijing climates, five clothing classifiers, winter packing plans, and top-band essays — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "sWTq_26-QPo"
   },
   "illness": {
     "href": "/lessons/sitcom-illness.html",
@@ -49,7 +54,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Illness & Seeing the Doctor",
     "dek": "Chloe steps from 32°C Orchard Road into an icy 18°C mall and drafts a sick note in literal English, so Lǎoshī Lin, Tone, Brush, and Bao rebuild Mandarin body parts, symptoms without 有, clinic prescriptions, health advice with 应该 and 得 (děi), and a polite 请假条 — eight scenes.",
     "minutes": 12,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "hJy_I58hvlQ"
   },
   "hobbies": {
     "href": "/lessons/sitcom-hobbies.html",
@@ -57,7 +63,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Hobbies, Sports & Music",
     "dek": "Chloe signs up for CCA Fair using English 'play' for every sport and instrument, so Lǎoshī Lin, Tone, Brush, and Bao sort Mandarin motion verbs, preferences, three 'cans', degree complements, and Singapore CCAs — eight scenes.",
     "minutes": 12,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "qPUgpTn1hC8"
   },
   "leisure-plans": {
     "href": "/lessons/sitcom-leisure-plans.html",
@@ -65,7 +72,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Leisure & Weekend Plans",
     "dek": "Chloe sends a Friday weekend invite full of English word order and clashing past and future markers, so Lǎoshī Lin, Tone, Brush, and Bao rebuild Mandarin leisure activities, frequency adverbs, future plans, polite invitations, and weekend contrasts — eight scenes.",
     "minutes": 12,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "vYO8hZfOw4s"
   },
   "vegetables-fruits": {
     "href": "/lessons/sitcom-vegetables-fruits.html",
@@ -73,7 +81,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Vegetables, Fruits & Market",
     "dek": "Chloe turns a Tiong Bahru wet-market roleplay into a pricing disaster, so Lǎoshī Lin, Tone, Brush, and Bao unlock fruit and vegetable radicals, 斤 vs 公斤 weights, spoken money, smart bargaining, and full Singapore market dialogues — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "z3H_5apvr-w"
   },
   "three-meals": {
     "href": "/lessons/sitcom-three-meals.html",
@@ -81,7 +90,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Three Meals & Drinks",
     "dek": "Chloe orders soup with the wrong verb and puts 'more' after the verb, so Lǎoshī Lin, Tone, Brush, and Bao serve up three daily meals, meats and fire radicals, container classifiers, appetite traps, and a balanced healthy diet — eight scenes.",
     "minutes": 12,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "E2WAJoMGKbo"
   },
   "eating-out": {
     "href": "/lessons/sitcom-eating-out.html",
@@ -89,7 +99,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Eating Out & Ordering",
     "dek": "Chloe turns a Mandarin restaurant roleplay in Room M4 into culinary chaos, so Lǎoshī Lin, Tone, Brush, and Bao serve up seating etiquette, ordering patterns, the five flavours, bill-paying phrases, and a five-star IGCSE review — eight scenes.",
     "minutes": 12,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "HMCXCQTYc14"
   },
   "sentence-patterns": {
     "href": "/lessons/sitcom-sentence-patterns.html",
@@ -97,7 +108,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Sentence Patterns & Connectors",
     "dek": "Chloe translates her weekend essay straight from English into Room M4, so Lǎoshī Lin, Tone, Brush, and Bao rebuild golden STPV word order, crisp 比 and 没有 comparisons, paired connectors, and top-band IGCSE complex sentences — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "4uusKFyhIbA"
   },
   "tenses-particles": {
     "href": "/lessons/sitcom-tenses-particles.html",
@@ -105,6 +117,7 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Time & Aspect Particles",
     "dek": "Chloe tries to stamp English past tense onto Mandarin in Room M4, so Lǎoshī Lin, Tone, Brush, and Bao unlock completed 了, life-experience 过, live-camera 正在…呢, four future markers, and the 不 vs 没 negation showdown — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "-LV1tEcZ3lk"
   }
 };
